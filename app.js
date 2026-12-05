@@ -12,10 +12,9 @@
   const heroDestination = $('#heroDestination');
   const quickDesc = $('#quickDesc');
 
-  const speechSupported = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
   const speaker = {
-    state: 'idle', chunks: [], index: 0, token: 0, engine: 'native',
-    button: null, stopButton: null, status: null, audio: null, text: '', fallbackTimer: null
+    state: 'idle', chunks: [], index: 0, token: 0,
+    button: null, stopButton: null, status: null, audio: null
   };
 
   const destinations = Array.isArray(window.DESTINATIONS) ? window.DESTINATIONS : [];
@@ -141,19 +140,6 @@
     return card;
   }
 
-  function getChineseVoices() {
-    if (!speechSupported) return [];
-    return (window.speechSynthesis.getVoices() || []).filter(function (voice) { return /^zh/i.test(voice.lang); });
-  }
-
-  function pickVoice() {
-    if (!speechSupported) return null;
-    const voices = getChineseVoices();
-    return voices.find(function (voice) { return /^zh[-_]?CN/i.test(voice.lang); })
-      || voices[0]
-      || null;
-  }
-
   function setSpeakStatus(message) {
     if (speaker.status) speaker.status.textContent = message;
   }
@@ -228,21 +214,14 @@
   }
 
   function resetSpeech() {
-    if (speechSupported) window.speechSynthesis.cancel();
     speaker.token += 1;
-    if (speaker.fallbackTimer) {
-      clearTimeout(speaker.fallbackTimer);
-      speaker.fallbackTimer = null;
-    }
     clearCloudAudio();
     speaker.chunks = [];
     speaker.index = 0;
     if (speaker.state !== 'idle') {
       speaker.state = 'idle';
       syncSpeechButtons();
-      setSpeakStatus(speaker.engine === 'cloud'
-        ? '云端语音播报 · 景点简介与文物资料'
-        : '朗读景点简介、亮点与文物资料');
+      setSpeakStatus('云端语音播报 · 景点简介与文物资料');
     }
     speaker.button = null;
     speaker.stopButton = null;
@@ -250,10 +229,6 @@
 
   function finishSpeech(message) {
     speaker.token += 1;
-    if (speaker.fallbackTimer) {
-      clearTimeout(speaker.fallbackTimer);
-      speaker.fallbackTimer = null;
-    }
     clearCloudAudio();
     speaker.chunks = [];
     speaker.index = 0;
@@ -265,7 +240,7 @@
   }
 
   function playCloudChunk() {
-    if (speaker.engine !== 'cloud' || speaker.state !== 'playing') return;
+    if (speaker.state !== 'playing') return;
     if (speaker.index >= speaker.chunks.length) {
       finishSpeech();
       return;
@@ -287,91 +262,37 @@
     }
   }
 
-  function chooseEngine() {
-    if (!speechSupported || !getChineseVoices().length) return 'cloud';
-    return 'native';
-  }
-
-  function speakNext() {
-    if (!speechSupported || speaker.state !== 'playing') return;
-    if (speaker.index >= speaker.chunks.length) {
-      finishSpeech();
-      return;
-    }
-    const token = speaker.token;
-    const utterance = new window.SpeechSynthesisUtterance(speaker.chunks[speaker.index++]);
-    utterance.lang = 'zh-CN';
-    utterance.rate = 1;
-    const voice = pickVoice();
-    if (voice) utterance.voice = voice;
-    utterance.onstart = function () {
-      if (token !== speaker.token) return;
-      if (speaker.fallbackTimer) {
-        clearTimeout(speaker.fallbackTimer);
-        speaker.fallbackTimer = null;
-      }
-      setSpeakStatus('正在朗读（本地语音）…');
-    };
-    utterance.onend = function () { if (token === speaker.token) speakNext(); };
-    utterance.onerror = function (event) {
-      if (token !== speaker.token) return;
-      if (event.error === 'interrupted' || event.error === 'canceled') return;
-      startSpeech(speaker.text, speaker.button, speaker.stopButton, 'cloud');
-    };
-    window.speechSynthesis.speak(utterance);
-  }
-
-  function startSpeech(text, button, stopButton, engine) {
+  function startSpeech(text, button, stopButton) {
     resetSpeech();
-    speaker.text = text;
-    speaker.engine = engine || chooseEngine();
-    speaker.chunks = splitForSpeech(text, speaker.engine === 'cloud' ? 80 : 120);
+    speaker.chunks = splitForSpeech(text, 80);
     if (!speaker.chunks.length) return;
     speaker.index = 0;
     speaker.state = 'playing';
     speaker.button = button;
     speaker.stopButton = stopButton;
     syncSpeechButtons();
-    if (speaker.engine === 'cloud') {
-      setSpeakStatus('正在连接云端语音…');
-      playCloudChunk();
-      return;
-    }
-    setSpeakStatus('正在启动本地语音…');
-    window.speechSynthesis.speak(new window.SpeechSynthesisUtterance(''));
-    speakNext();
-    speaker.fallbackTimer = setTimeout(function () {
-      if (speaker.state !== 'playing' || speaker.engine !== 'native') return;
-      startSpeech(speaker.text, speaker.button, speaker.stopButton, 'cloud');
-    }, 1200);
+    setSpeakStatus('正在连接云端语音…');
+    playCloudChunk();
   }
 
   function toggleSpeech(item, button, stopButton, statusNode) {
     if (statusNode) speaker.status = statusNode;
     if (speaker.state !== 'idle' && speaker.button !== button) {
-      startSpeech(buildSpeechText(item), button, stopButton, chooseEngine());
+      startSpeech(buildSpeechText(item), button, stopButton);
       return;
     }
     if (speaker.state === 'idle') {
-      startSpeech(buildSpeechText(item), button, stopButton, chooseEngine());
+      startSpeech(buildSpeechText(item), button, stopButton);
     } else if (speaker.state === 'playing') {
-      if (speaker.engine === 'cloud') {
-        if (speaker.audio) speaker.audio.pause();
-      } else if (speechSupported) {
-        window.speechSynthesis.pause();
-      }
+      if (speaker.audio) speaker.audio.pause();
       speaker.state = 'paused';
       syncSpeechButtons();
     } else {
-      if (speaker.engine === 'cloud') {
-        if (speaker.audio) {
-          const playing = speaker.audio.play();
-          if (playing && typeof playing.catch === 'function') playing.catch(function () {});
-        } else {
-          playCloudChunk();
-        }
-      } else if (speechSupported) {
-        window.speechSynthesis.resume();
+      if (speaker.audio) {
+        const playing = speaker.audio.play();
+        if (playing && typeof playing.catch === 'function') playing.catch(function () {});
+      } else {
+        playCloudChunk();
       }
       speaker.state = 'playing';
       syncSpeechButtons();
@@ -385,9 +306,7 @@
     const stopButton = el('button', 'speak-stop', '停止');
     stopButton.type = 'button';
     stopButton.hidden = true;
-    const tip = el('span', 'speak-tip', speechSupported && getChineseVoices().length
-      ? '本地语音优先，不可用时自动切换云端语音'
-      : '云端语音播报 · 简介与文物资料');
+    const tip = el('span', 'speak-tip', '云端语音播报 · 简介与文物资料');
 
     button.addEventListener('click', function () {
       toggleSpeech(item, button, stopButton, tip);
@@ -860,16 +779,6 @@
   if (!destinations.length) {
     showStatus('目的地清单未加载，请确认 destinations.js 与页面在同一目录。');
     return;
-  }
-
-  if (speechSupported) {
-    window.speechSynthesis.addEventListener('voiceschanged', function () {
-      if (speaker.state === 'idle') {
-        setSpeakStatus(getChineseVoices().length
-          ? '本地语音优先，不可用时自动切换云端语音'
-          : '云端语音播报 · 景点简介与文物资料');
-      }
-    });
   }
 
   renderDestinationMenu();
