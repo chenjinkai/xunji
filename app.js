@@ -116,7 +116,7 @@
     head.appendChild(el('span', 'relic-no', String(index + 1).padStart(2, '0')));
 
     const titleWrap = el('div');
-    titleWrap.appendChild(el('h3', 'relic-title', relic.name || '未命名文物'));
+    titleWrap.appendChild(el('h3', 'relic-title', relic.name || '未命名看点'));
     const tags = el('div', 'tag-row');
     (relic.tags || []).forEach(function (tag) { tags.appendChild(el('span', 'tag', tag)); });
     titleWrap.appendChild(tags);
@@ -170,7 +170,7 @@
   }
 
   function buildSpeechText(item) {
-    const kind = item.type === 'relic' ? '文物' : item.type === 'spot' ? '小景点' : '景点';
+    const kind = item.type ? '看点' : '景点';
     const parts = [kind + '：' + (item.name || '') + '。'];
     if (item.level) parts.push('级别：' + item.level + '。');
     if (item.location) parts.push('位置：' + item.location + '。');
@@ -183,10 +183,10 @@
     if (highlights.length) parts.push('亮点：' + highlights.join('，') + '。');
 
     const spots = item.subspots || [];
-    if (spots.length) parts.push('小景点包括：' + spots.map(function (s) { return s.name; }).join('，') + '。');
     const relics = item.relics || [];
-    if (relics.length) {
-      parts.push('代表文物共 ' + relics.length + ' 件，包括：' + relics.map(function (r) { return r.name; }).join('，') + '。');
+    if (spots.length || relics.length) {
+      const names = spots.concat(relics).map(function (s) { return s.name; });
+      parts.push('主要看点共 ' + names.length + ' 处，包括：' + names.join('，') + '。');
     }
     const figures = item.figures || [];
     if (figures.length) parts.push('相关人物：' + figures.map(function (f) { return f.name; }).join('，') + '。');
@@ -221,7 +221,7 @@
     if (speaker.state !== 'idle') {
       speaker.state = 'idle';
       syncSpeechButtons();
-      setSpeakStatus('云端语音播报 · 景点简介与文物资料');
+      setSpeakStatus('云端语音播报 · 景点简介与看点资料');
     }
     speaker.button = null;
     speaker.stopButton = null;
@@ -306,7 +306,7 @@
     const stopButton = el('button', 'speak-stop', '停止');
     stopButton.type = 'button';
     stopButton.hidden = true;
-    const tip = el('span', 'speak-tip', '云端语音播报 · 简介与文物资料');
+    const tip = el('span', 'speak-tip', '云端语音播报 · 简介与看点资料');
 
     button.addEventListener('click', function () {
       toggleSpeech(item, button, stopButton, tip);
@@ -430,7 +430,7 @@
 
     const aside = el('aside', 'spot-aside');
     aside.appendChild(el('div', 'aside-count', String(relicCount)));
-    aside.appendChild(el('div', 'aside-label', '项小景点与文物'));
+    aside.appendChild(el('div', 'aside-label', '项看点'));
     aside.appendChild(el('div', 'aside-divider'));
     [
       ['所在地', spot.location],
@@ -486,7 +486,6 @@
 
 
     }
-    figure.appendChild(el('span', 'child-kind', item.type === 'relic' ? '文物' : '小景点'));
     return figure;
   }
 
@@ -525,46 +524,30 @@
   function createCollectionHeading(count, limit) {
     const heading = el('div', 'section-heading collection-heading');
     const left = el('div');
-    left.appendChild(el('h3', '', '小景点与文物'));
-    left.appendChild(el('p', '', '小景点与文物同列展示，均可查看介绍图并语音播报'));
+    left.appendChild(el('h3', '', '主要看点'));
+    left.appendChild(el('p', '', '景点内的建筑、文物与故事，均可查看介绍图并语音播报'));
     heading.appendChild(left);
 
     const controls = el('div', 'collection-controls');
-    const chips = el('div', 'filter-chips');
-    [
-      { key: 'all', label: '全部' },
-      { key: 'spot', label: '小景点' },
-      { key: 'relic', label: '文物' }
-    ].forEach(function (filter) {
-      const button = el('button', 'filter-chip' + (filter.key === 'all' ? ' is-active' : ''), filter.label);
-      button.type = 'button';
-      button.dataset.filter = filter.key;
-      chips.appendChild(button);
-    });
-    controls.appendChild(chips);
-
     const countNode = el('span', 'heading-count', '共 ' + count + ' 项 · 上限 ' + limit + ' 项');
     controls.appendChild(countNode);
     heading.appendChild(controls);
-    return { heading: heading, chips: chips, countNode: countNode };
+    return { heading: heading, countNode: countNode };
   }
 
-  function renderChildList(container, items, filter, countNode, limit) {
+  function renderChildList(container, items, countNode, limit) {
     stopCarousel('child');
     container.innerHTML = '';
-    const shown = filter === 'all'
-      ? items
-      : items.filter(function (item) { return item.type === filter; });
-    countNode.textContent = '显示 ' + shown.length + ' / ' + items.length + ' 项 · 上限 ' + limit + ' 项';
+    countNode.textContent = '共 ' + items.length + ' 项 · 上限 ' + limit + ' 项';
 
-    if (!shown.length) {
+    if (!items.length) {
       const note = el('div', 'empty-state');
-      note.appendChild(el('h2', '', '暂无该分类内容'));
-      note.appendChild(el('p', '', '换一个分类看看吧。'));
+      note.appendChild(el('h2', '', '暂无看点'));
+      note.appendChild(el('p', '', '换个景点看看吧。'));
       container.appendChild(note);
       return;
     }
-    shown.forEach(function (item, index) { container.appendChild(createChildCard(item, index)); });
+    items.forEach(function (item, index) { container.appendChild(createChildCard(item, index)); });
   }
 
   function showSpot(spot) {
@@ -582,19 +565,10 @@
     const list = el('div', 'child-list');
     detail.appendChild(list);
 
-    const applyFilter = function (filter) {
-      Array.prototype.forEach.call(collectionView.chips.querySelectorAll('.filter-chip'), function (button) {
-        button.classList.toggle('is-active', button.dataset.filter === filter);
-      });
-      renderChildList(list, collection.items, filter, collectionView.countNode, collection.limit);
-    };
-    Array.prototype.forEach.call(collectionView.chips.querySelectorAll('.filter-chip'), function (button) {
-      button.addEventListener('click', function () { applyFilter(button.dataset.filter); });
-    });
-    applyFilter('all');
+    renderChildList(list, collection.items, collectionView.countNode, collection.limit);
 
     const foot = el('div', 'detail-foot');
-    foot.appendChild(el('span', '', '资料来自内置' + (currentDestination ? currentDestination.name : '') + '景点文物知识库 · 静态页面演示'));
+    foot.appendChild(el('span', '', '资料来自内置' + (currentDestination ? currentDestination.name : '') + '景点知识库 · 静态页面演示'));
     const topButton = el('button', '', '返回顶部 ↑');
     topButton.type = 'button';
     topButton.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
@@ -659,7 +633,7 @@
 
     $('#statSpots').textContent = spots.length;
     $('#statRelics').textContent = spots.reduce(function (sum, spot) {
-      return sum + (spot.relics || []).length;
+      return sum + (spot.subspots || []).length + (spot.relics || []).length;
     }, 0);
   }
 
@@ -682,7 +656,7 @@
 
     currentDestinationLabel.textContent = data.name;
     heroDestination.textContent = data.name;
-    quickDesc.textContent = data.name + '热门景点索引，点击即可进入景点介绍与文物清单。';
+    quickDesc.textContent = data.name + '热门景点索引，点击即可进入景点介绍与主要看点。';
 
     renderDestinationMenu();
     renderChips();
