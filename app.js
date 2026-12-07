@@ -15,7 +15,7 @@
   const speaker = {
     state: 'idle', chunks: [], index: 0, token: 0,
     button: null, stopButton: null, status: null,
-    audio: null, utterance: null, engine: null, fallbackUsed: false, nativeWatchdog: null
+    utterance: null, watchdog: null
   };
 
   const destinations = Array.isArray(window.DESTINATIONS) ? window.DESTINATIONS : [];
@@ -32,6 +32,12 @@
     if (className) node.className = className;
     if (text !== undefined && text !== null) node.textContent = text;
     return node;
+  }
+
+  function visibleTags(tags) {
+    return (Array.isArray(tags) ? tags : []).filter(function (tag) {
+      return String(tag).trim() !== '小景点';
+    });
   }
 
   function getMeta(id) {
@@ -113,9 +119,12 @@
 
     const titleWrap = el('div');
     titleWrap.appendChild(el('h3', 'relic-title', relic.name || '未命名看点'));
-    const tags = el('div', 'tag-row');
-    (relic.tags || []).forEach(function (tag) { tags.appendChild(el('span', 'tag', tag)); });
-    titleWrap.appendChild(tags);
+    const tagList = visibleTags(relic.tags);
+    if (tagList.length) {
+      const tags = el('div', 'tag-row');
+      tagList.forEach(function (tag) { tags.appendChild(el('span', 'tag', tag)); });
+      titleWrap.appendChild(tags);
+    }
     head.appendChild(titleWrap);
     card.appendChild(head);
 
@@ -178,7 +187,7 @@
     if (item.era) parts.push('年代：' + item.era + '。');
     const intro = item.desc || item.intro;
     if (intro) parts.push('简介：' + intro);
-    const tags = item.tags || [];
+    const tags = visibleTags(item.tags);
     if (tags.length) parts.push('标签：' + tags.join('，') + '。');
     const highlights = item.highlights || [];
     if (highlights.length) parts.push('亮点：' + highlights.join('，') + '。');
@@ -217,25 +226,6 @@
     return typeof window !== 'undefined' && 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
   }
 
-  function isMobile() {
-    return /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || '');
-  }
-
-  function getAudioElement() {
-    if (!speaker.audio) {
-      const audio = document.createElement('audio');
-      audio.preload = 'auto';
-      audio.setAttribute('playsinline', '');
-      audio.setAttribute('webkit-playsinline', '');
-      audio.style.display = 'none';
-      audio.addEventListener('ended', handleAudioEnded);
-      audio.addEventListener('error', handleAudioError);
-      document.body.appendChild(audio);
-      speaker.audio = audio;
-    }
-    return speaker.audio;
-  }
-
   function pickChineseVoice() {
     const voices = speechSupported() ? (window.speechSynthesis.getVoices() || []) : [];
     return voices.find(function (voice) { return /^zh/i.test(voice.lang); })
@@ -243,19 +233,12 @@
       || null;
   }
 
-  function clearCloudAudio() {
-    const audio = speaker.audio;
-    if (!audio) return;
-    try { audio.pause(); } catch (error) { /* 忽略清理异常 */ }
-  }
-
   function clearNativeSpeech() {
-    if (speaker.nativeWatchdog) {
-      clearTimeout(speaker.nativeWatchdog);
-      speaker.nativeWatchdog = null;
+    if (speaker.watchdog) {
+      clearTimeout(speaker.watchdog);
+      speaker.watchdog = null;
     }
-    if (!speechSupported()) return;
-    if (speaker.utterance || speaker.engine === 'native') {
+    if (speechSupported() && (speaker.utterance || speaker.state !== 'idle')) {
       try { window.speechSynthesis.cancel(); } catch (error) { /* 忽略清理异常 */ }
     }
     speaker.utterance = null;
@@ -263,8 +246,6 @@
 
   function resetSpeech() {
     speaker.token += 1;
-    speaker.engine = null;
-    clearCloudAudio();
     clearNativeSpeech();
     speaker.chunks = [];
     speaker.index = 0;
@@ -279,8 +260,6 @@
 
   function finishSpeech(message) {
     speaker.token += 1;
-    speaker.engine = null;
-    clearCloudAudio();
     clearNativeSpeech();
     speaker.chunks = [];
     speaker.index = 0;
@@ -291,72 +270,14 @@
     speaker.stopButton = null;
   }
 
-  function fallbackToNativeSpeech() {
-    if (!speechSupported() || speaker.fallbackUsed) {
-      finishSpeech('语音播放失败，请检查网络或浏览器设置');
-      return;
-    }
-    speaker.fallbackUsed = true;
-    speaker.index = Math.max(0, speaker.index - 1);
-    speaker.engine = 'native';
-    clearCloudAudio();
-    playNativeChunk();
-  }
-
-  function fallbackToCloudSpeech() {
-    if (speaker.fallbackUsed) {
-      finishSpeech('语音播放失败，请检查网络或浏览器设置');
-      return;
-    }
-    speaker.fallbackUsed = true;
-    speaker.index = Math.max(0, speaker.index - 1);
-    speaker.engine = 'cloud';
-    clearNativeSpeech();
-    playCloudChunk();
-  }
-
-  function handleAudioEnded() {
-    if (speaker.state !== 'playing' || speaker.engine !== 'cloud') return;
-    playCloudChunk();
-  }
-
-  function handleAudioError(event) {
-    if (speaker.state !== 'playing' || speaker.engine !== 'cloud') return;
-    if (event && event.target && event.target.error && event.target.error.code === 1) return;
-    fallbackToNativeSpeech();
-  }
-
-  function playCloudChunk() {
+  function playSpeechChunk() {
     if (speaker.state !== 'playing') return;
     if (speaker.index >= speaker.chunks.length) {
       finishSpeech();
       return;
     }
-    const token = speaker.token;
-    const text = speaker.chunks[speaker.index++];
-    const audio = getAudioElement();
-    const src = 'https://fanyi.baidu.com/gettts?lan=zh&text=' + encodeURIComponent(text) + '&spd=5&source=web';
-    speaker.engine = 'cloud';
-    audio.src = src;
-    setSpeakStatus('正在朗读（云端语音）…');
-    let playing;
-    try {
-      playing = audio.play();
-    } catch (error) {
-      fallbackToNativeSpeech();
-      return;
-    }
-    if (playing && typeof playing.catch === 'function') {
-      playing.catch(function () {
-        if (token === speaker.token && speaker.engine === 'cloud' && audio.src === src) fallbackToNativeSpeech();
-      });
-    }
-  }
-
-  function playNativeChunk() {
-    if (speaker.state !== 'playing') return;
-    if (speaker.index >= speaker.chunks.length) {
-      finishSpeech();
+    if (!speechSupported()) {
+      finishSpeech('当前浏览器不支持语音朗读');
       return;
     }
     const token = speaker.token;
@@ -369,39 +290,37 @@
     let started = false;
     utterance.onstart = function () { started = true; };
     utterance.onend = function () {
-      if (speaker.nativeWatchdog) { clearTimeout(speaker.nativeWatchdog); speaker.nativeWatchdog = null; }
-      if (token === speaker.token) playNativeChunk();
+      if (speaker.watchdog) { clearTimeout(speaker.watchdog); speaker.watchdog = null; }
+      if (token === speaker.token) playSpeechChunk();
     };
     utterance.onerror = function (event) {
-      if (speaker.nativeWatchdog) { clearTimeout(speaker.nativeWatchdog); speaker.nativeWatchdog = null; }
+      if (speaker.watchdog) { clearTimeout(speaker.watchdog); speaker.watchdog = null; }
       if (token !== speaker.token || event.error === 'interrupted' || event.error === 'canceled') return;
-      fallbackToCloudSpeech();
+      finishSpeech('语音播放失败，请检查系统语音设置');
     };
     speaker.utterance = utterance;
-    speaker.engine = 'native';
     setSpeakStatus('正在朗读（本机语音）…');
     window.speechSynthesis.speak(utterance);
-    speaker.nativeWatchdog = setTimeout(function () {
-      if (!started && token === speaker.token && speaker.engine === 'native') {
-        speaker.index = Math.max(0, speaker.index - 1);
-        fallbackToCloudSpeech();
-      }
+    speaker.watchdog = setTimeout(function () {
+      if (!started && token === speaker.token) finishSpeech('语音播放失败，请检查系统语音设置');
     }, 3000);
   }
 
   function startSpeech(text, button, stopButton) {
     resetSpeech();
+    if (!speechSupported()) {
+      setSpeakStatus('当前浏览器不支持语音朗读');
+      return;
+    }
     speaker.chunks = splitForSpeech(text, 80);
     if (!speaker.chunks.length) return;
     speaker.index = 0;
     speaker.state = 'playing';
     speaker.button = button;
     speaker.stopButton = stopButton;
-    speaker.fallbackUsed = false;
     syncSpeechButtons();
     setSpeakStatus('正在连接语音…');
-    if (isMobile() && speechSupported()) playNativeChunk();
-    else playCloudChunk();
+    playSpeechChunk();
   }
 
   function toggleSpeech(item, button, stopButton, statusNode) {
@@ -413,24 +332,11 @@
     if (speaker.state === 'idle') {
       startSpeech(buildSpeechText(item), button, stopButton);
     } else if (speaker.state === 'playing') {
-      if (speaker.engine === 'native') {
-        if (speechSupported()) window.speechSynthesis.pause();
-      } else if (speaker.audio) {
-        speaker.audio.pause();
-      }
+      if (speechSupported()) window.speechSynthesis.pause();
       speaker.state = 'paused';
       syncSpeechButtons();
     } else {
-      if (speaker.engine === 'native') {
-        if (speechSupported()) window.speechSynthesis.resume();
-      } else if (speaker.audio) {
-        const playing = speaker.audio.play();
-        if (playing && typeof playing.catch === 'function') {
-          playing.catch(function () { fallbackToNativeSpeech(); });
-        }
-      } else {
-        playCloudChunk();
-      }
+      if (speechSupported()) window.speechSynthesis.resume();
       speaker.state = 'playing';
       syncSpeechButtons();
     }
@@ -637,9 +543,12 @@
 
     const titleWrap = el('div');
     titleWrap.appendChild(el('h3', 'child-title', item.name || '未命名条目'));
-    const tags = el('div', 'tag-row');
-    (item.tags || []).forEach(function (tag) { tags.appendChild(el('span', 'tag', tag)); });
-    titleWrap.appendChild(tags);
+    const tagList = visibleTags(item.tags);
+    if (tagList.length) {
+      const tags = el('div', 'tag-row');
+      tagList.forEach(function (tag) { tags.appendChild(el('span', 'tag', tag)); });
+      titleWrap.appendChild(tags);
+    }
     head.appendChild(titleWrap);
     body.appendChild(head);
 
