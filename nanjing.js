@@ -4409,3 +4409,16 @@ window.DESTINATION_DATA.nanjing = {
       }
     ]
   };
+
+window.DESTINATION_DATA.nanjing.featuredSpots = [
+  { name: "中山陵", featured: false },
+  { name: "明孝陵", featured: true },
+  { name: "夫子庙-秦淮河风光带", featured: true },
+  { name: "南京博物院", featured: false },
+  { name: "牛首山文化旅游区", featured: false },
+  { name: "玄武湖公园", featured: false },
+  { name: "古鸡鸣寺", featured: false },
+  { name: "南京总统府", featured: false },
+  { name: "老门东", featured: false },
+  { name: "红山森林动物园", featured: false }
+];

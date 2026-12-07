@@ -78,3 +78,23 @@ OSError: [Errno 98] Address already in use
 127.0.0.1 - - [06/Dec/2026 22:32:06] "GET /nanjing.js HTTP/1.1" 200 -
 127.0.0.1 - - [06/Dec/2026 22:32:07] code 404, message File not found
 127.0.0.1 - - [06/Dec/2026 22:32:07] "GET /favicon.ico HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [07/Dec/2026 11:26:48] "GET /index.html HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [07/Dec/2026 11:27:15] "GET / HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [07/Dec/2026 11:27:15] "GET /styles.css HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [07/Dec/2026 11:27:15] "GET /destinations.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [07/Dec/2026 11:27:15] "GET /app.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [07/Dec/2026 11:27:15] "GET /nanjing.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [07/Dec/2026 11:27:15] "GET /assets/nanjing-bg.webp HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [07/Dec/2026 11:27:15] code 404, message File not found
+::ffff:127.0.0.1 - - [07/Dec/2026 11:27:15] "GET /favicon.ico HTTP/1.1" 404 -
+::ffff:127.0.0.1 - - [07/Dec/2026 11:27:18] "GET /xian.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [07/Dec/2026 11:27:18] "GET /assets/xian-bg.webp HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [07/Dec/2026 12:11:49] "GET / HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [07/Dec/2026 12:11:49] "GET /styles.css HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [07/Dec/2026 12:11:49] "GET /destinations.js HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [07/Dec/2026 12:11:49] "GET /app.js HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [07/Dec/2026 12:11:49] "GET /xian.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [07/Dec/2026 12:11:49] "GET /assets/nanjing-bg.webp HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [07/Dec/2026 12:11:49] "GET /assets/xian-bg.webp HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [07/Dec/2026 13:07:51] "GET /nanjing.js HTTP/1.1" 304 -
+::ffff:127.0.0.1 - - [07/Dec/2026 13:08:13] "GET /assets/xian-bg.webp HTTP/1.1" 304 -
