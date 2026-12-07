@@ -171,6 +171,11 @@
   }
 
   function buildSpeechText(item) {
+    function end(text) {
+      const value = String(text || '').trim();
+      if (!value) return '';
+      return /[。！？!?]$/.test(value) ? value : value + '。';
+    }
     const kind = item.type ? '看点' : '景点';
     const parts = [kind + '：' + (item.name || '') + '。'];
     if (item.level) parts.push('级别：' + item.level + '。');
@@ -190,9 +195,19 @@
       parts.push('主要看点共 ' + names.length + ' 处，包括：' + names.join('，') + '。');
     }
     const figures = item.figures || [];
-    if (figures.length) parts.push('相关人物：' + figures.map(function (f) { return f.name; }).join('，') + '。');
+    if (figures.length) {
+      const figureText = figures.map(function (f) {
+        return end((f.name || '未署名') + (f.role ? '，' + f.role : '') + '。' + (f.note || ''));
+      }).join('');
+      parts.push('相关人物：' + figureText);
+    }
     const stories = item.stories || [];
-    if (stories.length) parts.push('相关故事：' + stories.map(function (s) { return s.title; }).join('，') + '。');
+    if (stories.length) {
+      const storyText = stories.map(function (s) {
+        return end((s.title || '故事') + '。' + (s.detail || ''));
+      }).join('');
+      parts.push('背后的故事：' + storyText);
+    }
     return parts.join('');
   }
 
