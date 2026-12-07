@@ -578,6 +578,7 @@ h1, h2, h3 { margin: 0; font-family: "Songti SC", "STSong", "Noto Serif SC", ser
 .speak-bar-compact .speak-btn,
 .speak-bar-compact .speak-stop { padding: 6px 12px; font-size: 11px; }
 .speak-bar-compact .speak-tip { font-size: 10px; }
+.speak-bar-compact + .relic-extra { margin-top: 18px; }
 
 .collection-heading { align-items: flex-end; flex-wrap: wrap; }
 .collection-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }

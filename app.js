@@ -14,7 +14,8 @@
 
   const speaker = {
     state: 'idle', chunks: [], index: 0, token: 0,
-    button: null, stopButton: null, status: null, audio: null
+    button: null, stopButton: null, status: null,
+    audio: null, utterance: null, engine: null, fallbackUsed: false, nativeWatchdog: null
   };
 
   const destinations = Array.isArray(window.DESTINATIONS) ? window.DESTINATIONS : [];
@@ -202,26 +203,65 @@
     if (speaker.stopButton) speaker.stopButton.hidden = speaker.state === 'idle';
   }
 
+  function speechSupported() {
+    return typeof window !== 'undefined' && 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+  }
+
+  function isMobile() {
+    return /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || '');
+  }
+
+  function getAudioElement() {
+    if (!speaker.audio) {
+      const audio = document.createElement('audio');
+      audio.preload = 'auto';
+      audio.setAttribute('playsinline', '');
+      audio.setAttribute('webkit-playsinline', '');
+      audio.style.display = 'none';
+      audio.addEventListener('ended', handleAudioEnded);
+      audio.addEventListener('error', handleAudioError);
+      document.body.appendChild(audio);
+      speaker.audio = audio;
+    }
+    return speaker.audio;
+  }
+
+  function pickChineseVoice() {
+    const voices = speechSupported() ? (window.speechSynthesis.getVoices() || []) : [];
+    return voices.find(function (voice) { return /^zh/i.test(voice.lang); })
+      || voices.find(function (voice) { return /Chinese|Mandarin|中文/i.test(voice.name); })
+      || null;
+  }
+
   function clearCloudAudio() {
-    if (!speaker.audio) return;
     const audio = speaker.audio;
-    speaker.audio = null;
-    try {
-      audio.pause();
-      audio.removeAttribute('src');
-      audio.load();
-    } catch (error) { /* 忽略清理异常 */ }
+    if (!audio) return;
+    try { audio.pause(); } catch (error) { /* 忽略清理异常 */ }
+  }
+
+  function clearNativeSpeech() {
+    if (speaker.nativeWatchdog) {
+      clearTimeout(speaker.nativeWatchdog);
+      speaker.nativeWatchdog = null;
+    }
+    if (!speechSupported()) return;
+    if (speaker.utterance || speaker.engine === 'native') {
+      try { window.speechSynthesis.cancel(); } catch (error) { /* 忽略清理异常 */ }
+    }
+    speaker.utterance = null;
   }
 
   function resetSpeech() {
     speaker.token += 1;
+    speaker.engine = null;
     clearCloudAudio();
+    clearNativeSpeech();
     speaker.chunks = [];
     speaker.index = 0;
     if (speaker.state !== 'idle') {
       speaker.state = 'idle';
       syncSpeechButtons();
-      setSpeakStatus('云端语音播报 · 景点简介与看点资料');
+      setSpeakStatus('语音播报 · 景点简介与看点资料');
     }
     speaker.button = null;
     speaker.stopButton = null;
@@ -229,7 +269,9 @@
 
   function finishSpeech(message) {
     speaker.token += 1;
+    speaker.engine = null;
     clearCloudAudio();
+    clearNativeSpeech();
     speaker.chunks = [];
     speaker.index = 0;
     speaker.state = 'idle';
@@ -237,6 +279,41 @@
     setSpeakStatus(message || '朗读完毕');
     speaker.button = null;
     speaker.stopButton = null;
+  }
+
+  function fallbackToNativeSpeech() {
+    if (!speechSupported() || speaker.fallbackUsed) {
+      finishSpeech('语音播放失败，请检查网络或浏览器设置');
+      return;
+    }
+    speaker.fallbackUsed = true;
+    speaker.index = Math.max(0, speaker.index - 1);
+    speaker.engine = 'native';
+    clearCloudAudio();
+    playNativeChunk();
+  }
+
+  function fallbackToCloudSpeech() {
+    if (speaker.fallbackUsed) {
+      finishSpeech('语音播放失败，请检查网络或浏览器设置');
+      return;
+    }
+    speaker.fallbackUsed = true;
+    speaker.index = Math.max(0, speaker.index - 1);
+    speaker.engine = 'cloud';
+    clearNativeSpeech();
+    playCloudChunk();
+  }
+
+  function handleAudioEnded() {
+    if (speaker.state !== 'playing' || speaker.engine !== 'cloud') return;
+    playCloudChunk();
+  }
+
+  function handleAudioError(event) {
+    if (speaker.state !== 'playing' || speaker.engine !== 'cloud') return;
+    if (event && event.target && event.target.error && event.target.error.code === 1) return;
+    fallbackToNativeSpeech();
   }
 
   function playCloudChunk() {
@@ -247,19 +324,59 @@
     }
     const token = speaker.token;
     const text = speaker.chunks[speaker.index++];
-    const audio = new Audio('https://fanyi.baidu.com/gettts?lan=zh&text=' + encodeURIComponent(text) + '&spd=5&source=web');
-    speaker.audio = audio;
+    const audio = getAudioElement();
+    const src = 'https://fanyi.baidu.com/gettts?lan=zh&text=' + encodeURIComponent(text) + '&spd=5&source=web';
+    speaker.engine = 'cloud';
+    audio.src = src;
     setSpeakStatus('正在朗读（云端语音）…');
-    audio.onended = function () { if (token === speaker.token) playCloudChunk(); };
-    audio.onerror = function () {
-      if (token === speaker.token) finishSpeech('云端语音加载失败，请检查网络后重试');
-    };
-    const playing = audio.play();
+    let playing;
+    try {
+      playing = audio.play();
+    } catch (error) {
+      fallbackToNativeSpeech();
+      return;
+    }
     if (playing && typeof playing.catch === 'function') {
       playing.catch(function () {
-        if (token === speaker.token) finishSpeech('音频播放被阻止，请再次点击朗读');
+        if (token === speaker.token && speaker.engine === 'cloud' && audio.src === src) fallbackToNativeSpeech();
       });
     }
+  }
+
+  function playNativeChunk() {
+    if (speaker.state !== 'playing') return;
+    if (speaker.index >= speaker.chunks.length) {
+      finishSpeech();
+      return;
+    }
+    const token = speaker.token;
+    const text = speaker.chunks[speaker.index++];
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = 'zh-CN';
+    const voice = pickChineseVoice();
+    if (voice) utterance.voice = voice;
+    utterance.rate = 0.95;
+    let started = false;
+    utterance.onstart = function () { started = true; };
+    utterance.onend = function () {
+      if (speaker.nativeWatchdog) { clearTimeout(speaker.nativeWatchdog); speaker.nativeWatchdog = null; }
+      if (token === speaker.token) playNativeChunk();
+    };
+    utterance.onerror = function (event) {
+      if (speaker.nativeWatchdog) { clearTimeout(speaker.nativeWatchdog); speaker.nativeWatchdog = null; }
+      if (token !== speaker.token || event.error === 'interrupted' || event.error === 'canceled') return;
+      fallbackToCloudSpeech();
+    };
+    speaker.utterance = utterance;
+    speaker.engine = 'native';
+    setSpeakStatus('正在朗读（本机语音）…');
+    window.speechSynthesis.speak(utterance);
+    speaker.nativeWatchdog = setTimeout(function () {
+      if (!started && token === speaker.token && speaker.engine === 'native') {
+        speaker.index = Math.max(0, speaker.index - 1);
+        fallbackToCloudSpeech();
+      }
+    }, 3000);
   }
 
   function startSpeech(text, button, stopButton) {
@@ -270,9 +387,11 @@
     speaker.state = 'playing';
     speaker.button = button;
     speaker.stopButton = stopButton;
+    speaker.fallbackUsed = false;
     syncSpeechButtons();
-    setSpeakStatus('正在连接云端语音…');
-    playCloudChunk();
+    setSpeakStatus('正在连接语音…');
+    if (isMobile() && speechSupported()) playNativeChunk();
+    else playCloudChunk();
   }
 
   function toggleSpeech(item, button, stopButton, statusNode) {
@@ -284,13 +403,21 @@
     if (speaker.state === 'idle') {
       startSpeech(buildSpeechText(item), button, stopButton);
     } else if (speaker.state === 'playing') {
-      if (speaker.audio) speaker.audio.pause();
+      if (speaker.engine === 'native') {
+        if (speechSupported()) window.speechSynthesis.pause();
+      } else if (speaker.audio) {
+        speaker.audio.pause();
+      }
       speaker.state = 'paused';
       syncSpeechButtons();
     } else {
-      if (speaker.audio) {
+      if (speaker.engine === 'native') {
+        if (speechSupported()) window.speechSynthesis.resume();
+      } else if (speaker.audio) {
         const playing = speaker.audio.play();
-        if (playing && typeof playing.catch === 'function') playing.catch(function () {});
+        if (playing && typeof playing.catch === 'function') {
+          playing.catch(function () { fallbackToNativeSpeech(); });
+        }
       } else {
         playCloudChunk();
       }
@@ -306,7 +433,7 @@
     const stopButton = el('button', 'speak-stop', '停止');
     stopButton.type = 'button';
     stopButton.hidden = true;
-    const tip = el('span', 'speak-tip', '云端语音播报 · 简介与看点资料');
+    const tip = el('span', 'speak-tip', '语音播报 · 简介与看点资料');
 
     button.addEventListener('click', function () {
       toggleSpeech(item, button, stopButton, tip);
