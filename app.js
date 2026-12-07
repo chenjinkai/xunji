@@ -85,27 +85,22 @@
     fold.appendChild(summary);
 
     const body = el('div', 'fold-body');
-    items.forEach(function (item) { body.appendChild(renderItem(item)); });
+    items.forEach(function (item, index) { body.appendChild(renderItem(item, index)); });
     fold.appendChild(body);
     return fold;
   }
 
   function createFigureItem(figure) {
     const item = el('div', 'figure-item');
-    item.appendChild(el('div', 'figure-avatar', String(figure.name || '人').charAt(0)));
-
-    const content = el('div');
     const title = el('div', 'figure-name', figure.name || '未署名');
     if (figure.role) title.appendChild(el('span', 'figure-role', figure.role));
-    content.appendChild(title);
-    if (figure.note) content.appendChild(el('p', '', figure.note));
-    item.appendChild(content);
+    item.appendChild(title);
+    if (figure.note) item.appendChild(el('p', '', figure.note));
     return item;
   }
 
-  function createStoryItem(story, index) {
+  function createStoryItem(story) {
     const item = el('div', 'story-item');
-    item.dataset.index = String(index + 1);
     item.appendChild(el('div', 'story-title', story.title || '故事'));
     if (story.detail) item.appendChild(el('p', '', story.detail));
     return item;

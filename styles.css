@@ -698,37 +698,12 @@ h1, h2, h3 { margin: 0; font-family: "Songti SC", "STSong", "Noto Serif SC", ser
 .fold-count { margin-left: auto; color: var(--muted); font-size: 10px; font-weight: 400; }
 .fold-body { padding: 14px; }
 
-.figure-item { display: flex; gap: 11px; padding: 9px 0; }
-.figure-item + .figure-item { border-top: 1px dashed var(--line); }
-.figure-avatar {
-  flex: 0 0 auto;
-  display: grid;
-  place-items: center;
-  width: 30px; height: 30px;
-  border-radius: 50%;
-  background: linear-gradient(135deg, var(--accent), var(--gold));
-  color: #fff;
-  font-family: "Songti SC", "STSong", serif;
-  font-size: 13px;
-}
+.figure-item, .story-item { padding: 9px 0 12px; }
+.figure-item + .figure-item, .story-item + .story-item { border-top: 1px dashed var(--line); padding-top: 12px; }
 .figure-name { font-size: 12px; font-weight: 600; }
 .figure-role { margin-left: 6px; color: var(--muted); font-size: 10px; font-weight: 400; }
 .figure-item p { margin: 3px 0 0; color: var(--ink-soft); font-size: 11.5px; line-height: 1.65; }
 
-.story-item { position: relative; padding: 4px 0 12px 26px; }
-.story-item + .story-item { border-top: 1px dashed var(--line); padding-top: 12px; }
-.story-item::before {
-  content: attr(data-index);
-  position: absolute;
-  left: 0; top: 6px;
-  display: grid; place-items: center;
-  width: 17px; height: 17px;
-  border-radius: 50%;
-  background: var(--gold-light);
-  color: var(--accent-deep);
-  font-size: 9px;
-  font-weight: 700;
-}
 .story-title { font-size: 12px; font-weight: 600; }
 .story-item p { margin: 3px 0 0; color: var(--ink-soft); font-size: 11.5px; line-height: 1.65; }
 
