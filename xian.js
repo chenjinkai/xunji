@@ -2087,7 +2087,10 @@ window.DESTINATION_DATA.xian.spots.push(
     {
       "name": "灌汤包子",
       "tags": [],
-      "desc": "皮薄馅嫩含汤；以牛羊肉和羊骨汤制作"
+      "desc": "皮薄馅嫩含汤；以牛羊肉和羊骨汤制作",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/9358d109b3de9c82d1585fab97d9970a19d8bc3ee5c4"
+      ]
     },
     {
       "name": "高家大院",
@@ -2987,6 +2990,9 @@ window.DESTINATION_DATA.xian.spotImages = {
   "牛羊肉泡馍": [
     "https://bkimg.cdn.bcebos.com/pic/3812b31bb051f8198618c10d21ed5ded2e738bd4497b"
   ],
+  "灌汤包子": [
+    "https://bkimg.cdn.bcebos.com/pic/9358d109b3de9c82d1585fab97d9970a19d8bc3ee5c4"
+  ],
   "高家大院": [
     "https://bkimg.cdn.bcebos.com/pic/9e3df8dcd100baa1cd11be4b985eae12c8fcc2ce80a6"
   ],
@@ -3072,30 +3078,30 @@ window.DESTINATION_DATA.xian.spotImages = {
     "https://bkimg.cdn.bcebos.com/pic/738b4710b912c8fcc3ce4e3edf548545d688d53f8bb3"
   ],
   "华清宫": [
-    "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb",
-    "https://bkimg.cdn.bcebos.com/pic/e7cd7b899e510fb360173255de33c895d0430ce1",
-    "https://bkimg.cdn.bcebos.com/pic/a8014c086e061d950a7be62a58ac1dd162d9f2d35cd2"
+    "https://bkimg.cdn.bcebos.com/pic/730e0cf3d7ca7bcb0a46c9a850507c63f6246a6002b8",
+    "https://bkimg.cdn.bcebos.com/pic/d1160924ab18972bfce6831ee4cd7b899f510a01",
+    "https://bkimg.cdn.bcebos.com/pic/eac4b74543a98226e3e2cfca8882b9014a90eb38"
   ],
   "御汤遗址博物馆": [
-    "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb"
+    "https://bkimg.cdn.bcebos.com/pic/902397dda144ad340bada04dd9a20cf430ad85ed"
   ],
   "莲花汤": [
-    "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb"
+    "https://bkimg.cdn.bcebos.com/pic/730e0cf3d7ca7bcb0a46c9a850507c63f6246a6002b8"
   ],
   "海棠汤": [
-    "https://bkimg.cdn.bcebos.com/pic/e1fe9925bc315c6034a87241dbeddc1349540923d953"
+    "https://bkimg.cdn.bcebos.com/pic/730e0cf3d7ca7bcb0a46c9a850507c63f6246a6002b8"
   ],
   "飞霜殿": [
-    "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb"
+    "https://bkimg.cdn.bcebos.com/pic/6d81800a19d8bc3e236f21008b8ba61ea9d34590"
   ],
   "朝元阁": [
-    "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb"
+    "https://bkimg.cdn.bcebos.com/pic/730e0cf3d7ca7bcb0a46c9a850507c63f6246a6002b8"
   ],
   "长生殿": [
-    "https://bkimg.cdn.bcebos.com/pic/9825bc315c6034a8ebe16f46ce134954082376f2"
+    "https://bkimg.cdn.bcebos.com/pic/730e0cf3d7ca7bcb0a46c9a850507c63f6246a6002b8"
   ],
   "梨园遗址": [
-    "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb"
+    "https://bkimg.cdn.bcebos.com/pic/730e0cf3d7ca7bcb0a46c9a850507c63f6246a6002b8"
   ],
   "西安博物院": [
     "https://bkimg.cdn.bcebos.com/pic/ac345982b2b7d0a20cf46f1032bc61094b36adaf2cb8",
@@ -3255,9 +3261,6 @@ window.DESTINATION_DATA.xian.spotImages = {
   ],
   "三清殿遗址": [
     "https://bkimg.cdn.bcebos.com/pic/96dda144ad345982b6b78c8902f431adcbef84ef"
-  ],
-  "灌汤包子": [
-    "https://bkimg.cdn.bcebos.com/pic/9358d109b3de9c82d1585fab97d9970a19d8bc3ee5c4"
   ]
 };
 
