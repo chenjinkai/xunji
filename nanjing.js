@@ -4422,3 +4422,584 @@ window.DESTINATION_DATA.nanjing.featuredSpots = [
   { name: "老门东", featured: false },
   { name: "红山森林动物园", featured: false }
 ];
+
+/* === feature-spots:auto:start === */
+// 由 destination-spot-list skill 自动生成：网络爬取景点、看点与图片，请勿手工编辑
+window.DESTINATION_DATA.nanjing.spotImages = {
+  "南京博物院": [
+    "https://bkimg.cdn.bcebos.com/pic/c2fdfc039245d6889ceb0662a1c27d1ed31b240e",
+    "https://bkimg.cdn.bcebos.com/pic/7a899e510fb30f2428dda210ca95d143ad4b0359",
+    "https://bkimg.cdn.bcebos.com/pic/7e3e6709c93d70cf2b1332eafadcd100bba12b6f"
+  ],
+  "历史馆": [
+    "https://bkimg.cdn.bcebos.com/pic/c2fdfc039245d6889ceb0662a1c27d1ed31b240e"
+  ],
+  "民国馆": [
+    "https://bkimg.cdn.bcebos.com/pic/7a899e510fb30f2428dda210ca95d143ad4b0359"
+  ],
+  "特展馆": [
+    "https://bkimg.cdn.bcebos.com/pic/7e3e6709c93d70cf2b1332eafadcd100bba12b6f"
+  ],
+  "竹林七贤与荣启期砖画": [
+    "https://bkimg.cdn.bcebos.com/pic/7dd98d1001e93901213f5972f9b443e736d12f2e387c"
+  ],
+  "西汉金兽": [
+    "https://bkimg.cdn.bcebos.com/pic/d058ccbf6c81800a19d82275456f24fa828ba61ee90f"
+  ],
+  "明洪武釉里红岁寒三友纹梅瓶": [
+    "https://bkimg.cdn.bcebos.com/pic/54fbb2fb43166d224f4a0490bd791ef7905298227426"
+  ],
+  "明孝陵": [
+    "https://bkimg.cdn.bcebos.com/pic/6f061d950a7b02087bf43554a881e5d3572c11df6277",
+    "https://bkimg.cdn.bcebos.com/pic/08f790529822720e0cf38bbdb1931d46f21fbe097d79",
+    "https://bkimg.cdn.bcebos.com/pic/b58f8c5494eef01f3a299f8c2aa68e25bc315c60d77b"
+  ],
+  "神道石象路": [
+    "https://bkimg.cdn.bcebos.com/pic/bf096b63f6246b60e0d1d74de7f81a4c510fa228"
+  ],
+  "方城明楼": [
+    "https://bkimg.cdn.bcebos.com/pic/e850352ac65c1038534346a3394c8413b07eca802306"
+  ],
+  "梅花山": [
+    "https://bkimg.cdn.bcebos.com/pic/0df3d7ca7bcb0a464f5dc3c26263f6246a60afca"
+  ],
+  "大明孝陵神功圣德碑": [
+    "https://bkimg.cdn.bcebos.com/pic/d788d43f8794a4c2dd11f74f02f41bd5ad6e39a7"
+  ],
+  "方城明楼与宝顶": [
+    "https://bkimg.cdn.bcebos.com/pic/e850352ac65c1038534346a3394c8413b07eca802306"
+  ],
+  "夫子庙秦淮风光带": [
+    "https://bkimg.cdn.bcebos.com/pic/9f2f070828381f30e924479eab5a5b086e061d955aca"
+  ],
+  "大成殿": [
+    "https://bkimg.cdn.bcebos.com/pic/b21c8701a18b87d6c023b6ce010828381e30fdfa"
+  ],
+  "天下文枢牌坊": [
+    "https://bkimg.cdn.bcebos.com/pic/b8014a90f603738dc437b5abbe1bb051f819ec3e"
+  ],
+  "明远楼": [
+    "https://bkimg.cdn.bcebos.com/pic/cb8065380cd79123d487857cae345982b2b78056"
+  ],
+  "天下文枢牌坊与照壁": [
+    "https://bkimg.cdn.bcebos.com/pic/9f2f070828381f30e924479eab5a5b086e061d955aca"
+  ],
+  "江南贡院明远楼": [
+    "https://bkimg.cdn.bcebos.com/pic/cb8065380cd79123d487857cae345982b2b78056"
+  ],
+  "南京城墙·中华门": [
+    "https://bkimg.cdn.bcebos.com/pic/fcfaaf51f3deb48fafa5f225f91f3a292cf57878",
+    "https://bkimg.cdn.bcebos.com/pic/48540923dd54564e8d58a83db8de9c82d1584ff0"
+  ],
+  "中华门瓮城": [
+    "https://bkimg.cdn.bcebos.com/pic/4ec2d5628535e5dd99cd94b670c6a7efcf1b62f1"
+  ],
+  "台城段": [
+    "https://bkimg.cdn.bcebos.com/pic/11385343fbf2b2119313074b5edc72380cd79123203b"
+  ],
+  "玄武门": [
+    "https://bkimg.cdn.bcebos.com/pic/7c1ed21b0ef41bd5aaac62805eda81cb38db3dc2"
+  ],
+  "明城砖与『物勒工名』": [
+    "https://bkimg.cdn.bcebos.com/pic/0d338744ebf81a4c510f6111ac767759252dd52a08ec"
+  ],
+  "台城段与后湖城墙": [
+    "https://bkimg.cdn.bcebos.com/pic/11385343fbf2b2119313074b5edc72380cd79123203b"
+  ],
+  "牛首山文化旅游区": [
+    "https://bkimg.cdn.bcebos.com/pic/5ab5c9ea15ce36d3d539004cb0aa2d87e950352a1b0f"
+  ],
+  "佛顶宫": [
+    "https://bkimg.cdn.bcebos.com/pic/aec379310a55b319ebc4dee33ae19526cffc1e17b947"
+  ],
+  "弘觉寺塔": [
+    "https://bkimg.cdn.bcebos.com/pic/6f061d950a7b02087bf4ce5b2788e5d3572c11df6275"
+  ],
+  "禅境大观": [
+    "https://bkimg.cdn.bcebos.com/pic/5ab5c9ea15ce36d3d539004cb0aa2d87e950352a1b0f"
+  ],
+  "释迦牟尼佛顶骨舍利": [
+    "https://bkimg.cdn.bcebos.com/pic/a71ea8d3fd1f413416ab1bdf2d1f95cad0c85ef6"
+  ],
+  "栖霞山": [
+    "https://bkimg.cdn.bcebos.com/pic/0d338744ebf81a4c510f3a2987727759252dd52a0880",
+    "https://bkimg.cdn.bcebos.com/pic/00e93901213fb80ee7c4820b3ad12f2eb83894d1",
+    "https://bkimg.cdn.bcebos.com/pic/9922720e0cf3d7ca667915c3f71fbe096a63a9f3"
+  ],
+  "栖霞寺": [
+    "https://bkimg.cdn.bcebos.com/pic/810a19d8bc3eb1354383ba58a01ea8d3fc1f4488"
+  ],
+  "千佛岩": [
+    "https://bkimg.cdn.bcebos.com/pic/34fae6cd7b899e51e682fa2f45a7d933c8950df9"
+  ],
+  "舍利塔": [
+    "https://bkimg.cdn.bcebos.com/pic/9345d688d43f879450e8ac3ad91b0ef41bd53a8b"
+  ],
+  "栖霞寺舍利塔": [
+    "https://bkimg.cdn.bcebos.com/pic/9345d688d43f879450e8ac3ad91b0ef41bd53a8b"
+  ],
+  "千佛岩造像": [
+    "https://bkimg.cdn.bcebos.com/pic/34fae6cd7b899e51e682fa2f45a7d933c8950df9"
+  ],
+  "明徵君碑": [
+    "https://bkimg.cdn.bcebos.com/pic/4a36acaf2edda3ccbd46215f0ae93901213f922b"
+  ],
+  "大报恩寺遗址景区": [
+    "https://bkimg.cdn.bcebos.com/pic/f31fbe096b63f6246b604c396918fcf81a4c510f05ce"
+  ],
+  "琉璃塔遗址": [
+    "https://bkimg.cdn.bcebos.com/pic/4bed2e738bd4b31c0479298680d6277f9e2ff842"
+  ],
+  "地宫圣物": [
+    "https://bkimg.cdn.bcebos.com/pic/9358d109b3de9c82b739fb016681800a18d843db"
+  ],
+  "长干寺故址": [
+    "https://bkimg.cdn.bcebos.com/pic/b3b7d0a20cf431ad7f0dc6954536acaf2fdd98bb"
+  ],
+  "七宝阿育王塔": [
+    "https://bkimg.cdn.bcebos.com/pic/d000baa1cd11728b117edc16c3fcc3cec3fd2cb6"
+  ],
+  "佛顶骨舍利与感应舍利": [
+    "https://bkimg.cdn.bcebos.com/pic/a71ea8d3fd1f413416ab1bdf2d1f95cad0c85ef6"
+  ],
+  "琉璃塔构件与遗址": [
+    "https://bkimg.cdn.bcebos.com/pic/f31fbe096b63f6246b604c396918fcf81a4c510f05ce"
+  ],
+  "朝天宫·南京市博物馆": [
+    "https://bkimg.cdn.bcebos.com/pic/00e93901213fb80e37b87e8c3ed12f2eb938947b"
+  ],
+  "朝天宫大成殿": [
+    "https://bkimg.cdn.bcebos.com/pic/9c16fdfaaf51f3deb48fa1ffdfbfe71f3a292df5d355"
+  ],
+  "棂星门": [
+    "https://bkimg.cdn.bcebos.com/pic/9f510fb30f2442a7fb2f0e23d143ad4bd1130216"
+  ],
+  "江宁府学": [
+    "https://bkimg.cdn.bcebos.com/pic/00e93901213fb80e37b87e8c3ed12f2eb938947b"
+  ],
+  "元青花萧何月下追韩信图梅瓶": [
+    "https://bkimg.cdn.bcebos.com/pic/00e93901213fb80e7bec3db3ca8b382eb9389b503e06"
+  ],
+  "镶金托云龙纹玉带板": [
+    "https://bkimg.cdn.bcebos.com/pic/c75c10385343fbf2b21198c08f25dd8065380dd72187"
+  ],
+  "青瓷莲花尊": [
+    "https://bkimg.cdn.bcebos.com/pic/dcc451da81cb39db71205bd5da160924aa183054"
+  ],
+  "甘熙故居·南京民俗博物馆": [
+    "https://bkimg.cdn.bcebos.com/pic/78310a55b319ebc4f20ae8938e26cffc1e17164d"
+  ],
+  "友恭堂": [
+    "https://bkimg.cdn.bcebos.com/pic/d058ccbf6c81800a19d8e8008f6424fa828ba61ee926"
+  ],
+  "津逮楼": [
+    "https://bkimg.cdn.bcebos.com/pic/242dd42a2834349b033babd982bb02ce36d3d5391017"
+  ],
+  "民俗非遗展厅": [
+    "https://bkimg.cdn.bcebos.com/pic/78310a55b319ebc4f20ae8938e26cffc1e17164d"
+  ],
+  "甘熙宅第建筑群": [
+    "https://bkimg.cdn.bcebos.com/pic/78310a55b319ebc4f20ae8938e26cffc1e17164d"
+  ],
+  "津逮楼藏书与《白下琐言》": [
+    "https://bkimg.cdn.bcebos.com/pic/562c11dfa9ec8a1363270b455f5b868fa0ec08fa6a47"
+  ],
+  "秦淮灯彩与南京绒花": [
+    "https://bkimg.cdn.bcebos.com/pic/5bafa40f4bfbfbedab643bacdaa6e036afc37831b190"
+  ],
+  "紫金山天文台": [
+    "https://bkimg.cdn.bcebos.com/pic/f9198618367adab4ba7d368c8dd4b31c8601e454"
+  ],
+  "古代天文仪器": [
+    "https://bkimg.cdn.bcebos.com/pic/a2cc7cd98d1001e98a099d2eb40e7bec54e797de"
+  ],
+  "天球仪": [
+    "https://bkimg.cdn.bcebos.com/pic/9f510fb30f2442a735383182d243ad4bd11302e7"
+  ],
+  "陨石展厅": [
+    "https://bkimg.cdn.bcebos.com/pic/f9198618367adab4ba7d368c8dd4b31c8601e454"
+  ],
+  "明制浑仪": [
+    "https://bkimg.cdn.bcebos.com/pic/c995d143ad4bd11373f0f0ae38fbb30f4bfbfaedafa9"
+  ],
+  "明制简仪": [
+    "https://bkimg.cdn.bcebos.com/pic/9a504fc2d5628535e5dd331c0ab261c6a7efce1bc5c2"
+  ],
+  "1903年天球仪": [
+    "https://bkimg.cdn.bcebos.com/pic/9f510fb30f2442a735383182d243ad4bd11302e7"
+  ],
+  "鸡鸣寺": [
+    "https://bkimg.cdn.bcebos.com/pic/b151f8198618367adcee4fa62c738bd4b31ce561"
+  ],
+  "药师佛塔": [
+    "https://bkimg.cdn.bcebos.com/pic/8435e5dde71190ef76c6e6c2fe4e8a16fdfaaf51ca2b"
+  ],
+  "胭脂井": [
+    "https://bkimg.cdn.bcebos.com/pic/f603918fa0ec08fa10f8c2cb52ee3d6d54fbdae6"
+  ],
+  "豁蒙楼": [
+    "https://bkimg.cdn.bcebos.com/pic/a9d3fd1f4134970a3085947891cad1c8a6865df6"
+  ],
+  "南京云锦博物馆": [
+    "https://bkimg.cdn.bcebos.com/pic/9d82d158ccbf6c81800a02f6ca6da63533fa828bea28"
+  ],
+  "大花楼织机": [
+    "https://bkimg.cdn.bcebos.com/pic/9d82d158ccbf6c81800a02f6ca6da63533fa828bea28"
+  ],
+  "龙袍料展厅": [
+    "https://bkimg.cdn.bcebos.com/pic/30adcbef76094b363eadf972afcc7cd98d109d76"
+  ],
+  "意匠画稿": [
+    "https://bkimg.cdn.bcebos.com/pic/c8177f3e6709c93deaa42513993df8dcd00054fb"
+  ],
+  "明万历织金孔雀羽妆花纱龙袍料": [
+    "https://bkimg.cdn.bcebos.com/pic/b6045da9725935c71e17a299"
+  ],
+  "大花楼木织机": [
+    "https://bkimg.cdn.bcebos.com/pic/e824b899a9014c086e064d5fbf2615087bf40bd15e81"
+  ],
+  "云锦纹样画稿与织造工具": [
+    "https://bkimg.cdn.bcebos.com/pic/c8177f3e6709c93deaa42513993df8dcd00054fb"
+  ],
+  "六朝博物馆": [
+    "https://bkimg.cdn.bcebos.com/pic/6c224f4a20a4462309f702170873650e0cf3d7ca793e"
+  ],
+  "建康城遗址": [
+    "https://bkimg.cdn.bcebos.com/pic/8d5494eef01f3a290dcc94989b25bc315c607c5b"
+  ],
+  "六朝风采展厅": [
+    "https://bkimg.cdn.bcebos.com/pic/f2deb48f8c5494ee92cd085f2df5e0fe98257e8c"
+  ],
+  "青瓷展区": [
+    "https://bkimg.cdn.bcebos.com/pic/6c224f4a20a4462309f702170873650e0cf3d7ca793e"
+  ],
+  "人面纹瓦当": [
+    "https://bkimg.cdn.bcebos.com/pic/9825bc315c6034a8136cc4cfcd134954082376f5"
+  ],
+  "建康城夯土与排水遗存": [
+    "https://bkimg.cdn.bcebos.com/pic/6c224f4a20a4462309f702170873650e0cf3d7ca793e"
+  ],
+  "江宁织造博物馆": [
+    "https://bkimg.cdn.bcebos.com/pic/0b7b02087bf40ad162d989f6c77d06dfa9ec8a1360de"
+  ],
+  "织造署遗址": [
+    "https://bkimg.cdn.bcebos.com/pic/d833c895d143ad4b7e1e47748b025aafa40f0655"
+  ],
+  "云锦天衣": [
+    "https://bkimg.cdn.bcebos.com/pic/c8177f3e6709c93deaa42513993df8dcd00054fb"
+  ],
+  "红楼梦展厅": [
+    "https://bkimg.cdn.bcebos.com/pic/d788d43f8794a4c27d1ea1e14ba80cd5ad6edcc493ff"
+  ],
+  "江宁织造衙署遗址": [
+    "https://bkimg.cdn.bcebos.com/pic/0b7b02087bf40ad162d989f6c77d06dfa9ec8a1360de"
+  ],
+  "云锦天衣与织机": [
+    "https://bkimg.cdn.bcebos.com/pic/fcfaaf51f3deb48f8c54ace3b1442d292df5e0fed2c1"
+  ],
+  "《红楼梦》文化陈列": [
+    "https://bkimg.cdn.bcebos.com/pic/d788d43f8794a4c27d1ea1e14ba80cd5ad6edcc493ff"
+  ],
+  "明故宫遗址": [
+    "https://bkimg.cdn.bcebos.com/pic/c9fcc3cec3fdfc0392459086b9639094a4c27d1e88c3"
+  ],
+  "奉天殿基址": [
+    "https://bkimg.cdn.bcebos.com/pic/09fa513d269759ee3d6de833efad54166d224e4a71b6"
+  ],
+  "午门遗存": [
+    "https://bkimg.cdn.bcebos.com/pic/5366d0160924ab18972bd223f5acf1cd7b899e519dd3"
+  ],
+  "金水桥": [
+    "https://bkimg.cdn.bcebos.com/pic/c9fcc3cec3fdfc035c6139cbdb3f8794a4c226ac"
+  ],
+  "午门与金水桥遗存": [
+    "https://bkimg.cdn.bcebos.com/pic/c9fcc3cec3fdfc0313a9eb56da3f8794a5c2260e"
+  ],
+  "明故宫城砖": [
+    "https://bkimg.cdn.bcebos.com/pic/0df431adcbef7609021fb0c521dda3cc7cd99e57"
+  ],
+  "灵谷寺": [
+    "https://bkimg.cdn.bcebos.com/pic/0824ab18972bd4078f2ec70a7d899e510eb3095f"
+  ],
+  "无梁殿": [
+    "https://bkimg.cdn.bcebos.com/pic/fd039245d688d43f87949b090a48c51b0ef41ad58d88"
+  ],
+  "灵谷塔": [
+    "https://bkimg.cdn.bcebos.com/pic/e1fe9925bc315c60beb64f788db1cb1349547701"
+  ],
+  "石龟": [
+    "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923dd5482112610c609b3de9c82e301"
+  ],
+  "灵谷寺石龟": [
+    "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923dd5482112610c609b3de9c82e301"
+  ],
+  "玄武湖": [
+    "https://bkimg.cdn.bcebos.com/pic/2934349b033b5bb5c9ea36cf2c8bc239b6003af316f0"
+  ],
+  "环洲": [
+    "https://bkimg.cdn.bcebos.com/pic/f11f3a292df5e0feeb42a67d506034a85edf7277"
+  ],
+  "梁洲": [
+    "https://bkimg.cdn.bcebos.com/pic/63d9f2d3572c11df3c510466662762d0f603c2f7"
+  ],
+  "玄武湖玄武门": [
+    "https://bkimg.cdn.bcebos.com/pic/7c1ed21b0ef41bd5aaac62805eda81cb38db3dc2"
+  ],
+  "玄武湖与后湖水域": [
+    "https://bkimg.cdn.bcebos.com/pic/2934349b033b5bb5c9ea36cf2c8bc239b6003af316f0"
+  ],
+  "梁洲与昭明读书台": [
+    "https://bkimg.cdn.bcebos.com/pic/63d9f2d3572c11df3c510466662762d0f603c2f7"
+  ],
+  "玄武门与明城墙水关": [
+    "https://bkimg.cdn.bcebos.com/pic/7c1ed21b0ef41bd5aaac62805eda81cb38db3dc2"
+  ],
+  "老门东": [
+    "https://bkimg.cdn.bcebos.com/pic/f603918fa0ec08fa90a642cc52ee3d6d55fbda33",
+    "https://bkimg.cdn.bcebos.com/pic/4b90f603738da977a1ded740bb51f8198718e3ec",
+    "https://bkimg.cdn.bcebos.com/pic/2fdda3cc7cd98d100a065d5a2a3fb80e7aec908e"
+  ],
+  "箍桶巷": [
+    "https://bkimg.cdn.bcebos.com/pic/95eef01f3a292df5121f3b7dbf315c6035a873fe"
+  ],
+  "骏惠书屋": [
+    "https://bkimg.cdn.bcebos.com/pic/4b90f603738da977a1ded740bb51f8198718e3ec"
+  ],
+  "老门东牌坊": [
+    "https://bkimg.cdn.bcebos.com/pic/2fdda3cc7cd98d100a065d5a2a3fb80e7aec908e"
+  ],
+  "箍桶巷与明清民居": [
+    "https://bkimg.cdn.bcebos.com/pic/95eef01f3a292df5121f3b7dbf315c6035a873fe"
+  ],
+  "老门东牌坊与街巷格局": [
+    "https://bkimg.cdn.bcebos.com/pic/2fdda3cc7cd98d100a065d5a2a3fb80e7aec908e"
+  ],
+  "瞻园": [
+    "https://bkimg.cdn.bcebos.com/pic/00e93901213fb80e9ab1da8f39d12f2eb9389402"
+  ],
+  "静妙堂": [
+    "https://bkimg.cdn.bcebos.com/pic/622762d0f703918fa0ecc29e1a6c319759ee3d6d6e1f"
+  ],
+  "扇亭": [
+    "https://bkimg.cdn.bcebos.com/pic/8b82b9014a90f603738df208a849a41bb051f8194772"
+  ],
+  "历史陈列": [
+    "https://bkimg.cdn.bcebos.com/pic/2cf5e0fe9925bc31f288d66354df8db1ca137070"
+  ],
+  "瞻园山水与静妙堂": [
+    "https://bkimg.cdn.bcebos.com/pic/622762d0f703918fa0ecc29e1a6c319759ee3d6d6e1f"
+  ],
+  "扇亭与铜亭遗址": [
+    "https://bkimg.cdn.bcebos.com/pic/8b82b9014a90f603738df208a849a41bb051f8194772"
+  ],
+  "瞻园历史陈列": [
+    "https://bkimg.cdn.bcebos.com/pic/00e93901213fb80e9ab1da8f39d12f2eb9389402"
+  ],
+  "宝船厂遗址公园": [
+    "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258d1095e2402cec658ccbf6d81e0ee"
+  ],
+  "作塘遗址": [
+    "https://bkimg.cdn.bcebos.com/pic/b999a9014c086e061d953b28d75a6cf40ad162d95d0f"
+  ],
+  "宝船模型": [
+    "https://bkimg.cdn.bcebos.com/pic/d1160924ab18972b8d874866eccd7b899f510ad8"
+  ],
+  "青铜碑廊": [
+    "https://bkimg.cdn.bcebos.com/pic/2cf5e0fe9925bc315c60b4385f939ab1cb134954da75"
+  ],
+  "古船坞作塘遗址": [
+    "https://bkimg.cdn.bcebos.com/pic/f3d3572c11dfa9ece5bed2296bd0f703918fc178"
+  ],
+  "大舵杆与船用构件": [
+    "https://bkimg.cdn.bcebos.com/pic/d0c8a786c9177f3e4f61405f7bcf3bc79f3d560e"
+  ],
+  "郑和宝船模型": [
+    "https://bkimg.cdn.bcebos.com/pic/d0c8a786c9177f3e670959b563922cc79f3df8dcf84c"
+  ],
+  "方山定林寺": [
+    "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923dd5460c4c003c609b3de9c82e34c"
+  ],
+  "定林寺塔": [
+    "https://bkimg.cdn.bcebos.com/pic/63d9f2d3572c11dfd3bd263b612762d0f703c2be"
+  ],
+  "文心院": [
+    "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923dd5460c4c003c609b3de9c82e34c"
+  ],
+  "陆游题刻": [
+    "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923dd5460c4c003c609b3de9c82e34c"
+  ],
+  "上定林寺遗址与《文心雕龙》": [
+    "https://bkimg.cdn.bcebos.com/pic/91529822720e0cf3d7caf868ae14e51fbe096b637c5f"
+  ],
+  "陆游题刻与文人游踪": [
+    "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923dd5460c4c003c609b3de9c82e34c"
+  ],
+  "南京总统府": [
+    "https://bkimg.cdn.bcebos.com/pic/e1fe9925bc315c6034a8aeee1fffdc1349540923d929",
+    "https://bkimg.cdn.bcebos.com/pic/9213b07eca806538dea7018891dda144ac3482d8",
+    "https://bkimg.cdn.bcebos.com/pic/3bf33a87e950352a7f56b0f05543fbf2b2118b17"
+  ],
+  "中轴线建筑群": [
+    "https://bkimg.cdn.bcebos.com/pic/908fa0ec08fa513dec7b0420376d55fbb3fbd97f"
+  ],
+  "西区煦园": [
+    "https://bkimg.cdn.bcebos.com/pic/c83d70cf3bc79f3d5bbec65abda1cd11728b2978"
+  ],
+  "东区旧址与东花园": [
+    "https://bkimg.cdn.bcebos.com/pic/d833c895d143ad4bd1135d2d27574dafa40f4afba89b"
+  ],
+  "子超楼": [
+    "https://bkimg.cdn.bcebos.com/pic/b7003af33a87e950694ec67812385343fbf2b44c"
+  ],
+  "煦园": [
+    "https://bkimg.cdn.bcebos.com/pic/c83d70cf3bc79f3d5bbec65abda1cd11728b2978"
+  ],
+  "天王府遗址与金龙殿": [
+    "https://bkimg.cdn.bcebos.com/pic/4a36acaf2edda3cc966c055507e93901213f923f"
+  ],
+  "孙中山临时大总统办公室旧址": [
+    "https://bkimg.cdn.bcebos.com/pic/fcfaaf51f3deb48f8c544cd451572d292df5e0fed22a"
+  ],
+  "中山陵": [
+    "https://bkimg.cdn.bcebos.com/pic/2e2eb9389b504fc2d5621a0c2885f01190ef76c6c73b",
+    "https://bkimg.cdn.bcebos.com/pic/71cf3bc79f3df8dcd10044976649658b4710b9128226",
+    "https://bkimg.cdn.bcebos.com/pic/3801213fb80e7bec61877f3c2e2eb9389a506b89"
+  ],
+  "博爱坊与墓道": [
+    "https://bkimg.cdn.bcebos.com/pic/d01373f082025aafa40fde71b9bcbc64034f78f0ac72"
+  ],
+  "陵门与碑亭": [
+    "https://bkimg.cdn.bcebos.com/pic/d058ccbf6c81800a2de7ccd1b63533fa838b47ea"
+  ],
+  "祭堂与墓室": [
+    "https://bkimg.cdn.bcebos.com/pic/6159252dd42a2834349b004d6ce4deea15ce36d3116e"
+  ],
+  "吕彦直与自由钟设计": [
+    "https://bkimg.cdn.bcebos.com/pic/f9dcd100baa1cd11728b05b2d348dffcc3cec3fd8755"
+  ],
+  "中山陵纪念建筑群": [
+    "https://bkimg.cdn.bcebos.com/pic/cc11728b4710b912c8fc296906a1eb039245d78884ad"
+  ],
+  "美龄宫": [
+    "https://bkimg.cdn.bcebos.com/pic/91ef76c6a7efce1b9d168d98ab0de4deb48f8c54cf17"
+  ],
+  "主体建筑": [
+    "https://bkimg.cdn.bcebos.com/pic/91ef76c6a7efce1b9d168d98ab0de4deb48f8c54cf17"
+  ],
+  "内部陈设": [
+    "https://bkimg.cdn.bcebos.com/pic/91ef76c6a7efce1b9d168d98ab0de4deb48f8c54cf17"
+  ],
+  "梧桐项链景观": [
+    "https://bkimg.cdn.bcebos.com/pic/91ef76c6a7efce1b9d168d98ab0de4deb48f8c54cf17"
+  ],
+  "绿色琉璃瓦歇山顶": [
+    "https://bkimg.cdn.bcebos.com/pic/91ef76c6a7efce1b9d168d98ab0de4deb48f8c54cf17"
+  ],
+  "落地钢门窗": [
+    "https://bkimg.cdn.bcebos.com/pic/91ef76c6a7efce1b9d168d98ab0de4deb48f8c54cf17"
+  ],
+  "音乐台": [
+    "https://bkimg.cdn.bcebos.com/pic/38dbb6fd5266d0160924e701ef7dc30735fae6cd9fc6"
+  ],
+  "半圆形舞台与照壁": [
+    "https://bkimg.cdn.bcebos.com/pic/38dbb6fd5266d0160924e701ef7dc30735fae6cd9fc6"
+  ],
+  "莲花池与扇形草坪": [
+    "https://bkimg.cdn.bcebos.com/pic/9f510fb30f2442a7d933eaf97c0bba4bd11373f0a41d"
+  ],
+  "汇音照壁": [
+    "https://bkimg.cdn.bcebos.com/pic/38dbb6fd5266d0160924e701ef7dc30735fae6cd9fc6"
+  ],
+  "雨花台风景区": [
+    "https://bkimg.cdn.bcebos.com/pic/d058ccbf6c81800ae8fa12f1bd3533fa828b4736"
+  ],
+  "雨花台烈士纪念馆": [
+    "https://bkimg.cdn.bcebos.com/pic/8435e5dde71190efbf1018cccc1b9d16fdfa603e"
+  ],
+  "烈士纪念碑": [
+    "https://bkimg.cdn.bcebos.com/pic/a8014c086e061d950a7bd64d48ae1dd162d9f2d35c09"
+  ],
+  "雨花石与文化景观": [
+    "https://bkimg.cdn.bcebos.com/pic/caef76094b36acaf1d169fe47bd98d1001e99c37"
+  ],
+  "雨花台烈士纪念碑": [
+    "https://bkimg.cdn.bcebos.com/pic/b3fb43166d224f4a20a42fcbbebb87529822730e7b9c"
+  ],
+  "阅江楼": [
+    "https://bkimg.cdn.bcebos.com/pic/dc54564e9258d109b3def9f0f600dbbf6c81800ae763",
+    "https://bkimg.cdn.bcebos.com/pic/63d9f2d3572c11dfa9ec2da00b7075d0f703908f64a2",
+    "https://bkimg.cdn.bcebos.com/pic/a08b87d6277f9e2f0708be8b7767fe24b899a80155a2"
+  ],
+  "阅江楼主体": [
+    "https://bkimg.cdn.bcebos.com/pic/d4628535e5dde71190ef3fb480b7d91b9d16fdfacb63"
+  ],
+  "静海寺": [
+    "https://bkimg.cdn.bcebos.com/pic/ca1349540923dd54564e9fecad5fa4de9c82d058e2a3"
+  ],
+  "天妃宫": [
+    "https://bkimg.cdn.bcebos.com/pic/f603918fa0ec08fac6faab9055ee3d6d55fbda0b"
+  ],
+  "朱元璋《阅江楼记》": [
+    "https://bkimg.cdn.bcebos.com/pic/dc54564e9258d109b3def9f0f600dbbf6c81800ae763"
+  ],
+  "颐和路历史文化街区": [
+    "https://bkimg.cdn.bcebos.com/pic/d0c8a786c9177f3e6709febd1c962cc79f3df8dcf870"
+  ],
+  "民国公馆建筑群": [
+    "https://bkimg.cdn.bcebos.com/pic/d0c8a786c9177f3e6709febd1c962cc79f3df8dcf870"
+  ],
+  "梧桐林荫道": [
+    "https://bkimg.cdn.bcebos.com/pic/d0c8a786c9177f3e6709febd1c962cc79f3df8dcf870"
+  ],
+  "片区保护与活化": [
+    "https://bkimg.cdn.bcebos.com/pic/d0c8a786c9177f3e6709febd1c962cc79f3df8dcf870"
+  ],
+  "民国公馆建筑": [
+    "https://bkimg.cdn.bcebos.com/pic/d0c8a786c9177f3e6709febd1c962cc79f3df8dcf870"
+  ],
+  "莫愁湖": [
+    "https://bkimg.cdn.bcebos.com/pic/a044ad345982b2b7d0a2d0194bf5dcef76094a362def",
+    "https://bkimg.cdn.bcebos.com/pic/0b7b02087bf40ad162d94913077406dfa9ec8b1360b0",
+    "https://bkimg.cdn.bcebos.com/pic/71cf3bc79f3df8dcd100e3609d49658b4710b81282b0"
+  ],
+  "胜棋楼": [
+    "https://bkimg.cdn.bcebos.com/pic/314e251f95cad1c8e41aa640783e6709c93d5137"
+  ],
+  "莫愁女故居与莫愁水院": [
+    "https://bkimg.cdn.bcebos.com/pic/b219ebc4b74543a982267072384f9d82b9014a90be4f"
+  ],
+  "海棠精品园": [
+    "https://bkimg.cdn.bcebos.com/pic/e61190ef76c6a7efce1bd083dba2b851f3deb48fc844"
+  ],
+  "郁金堂与莫愁水院": [
+    "https://bkimg.cdn.bcebos.com/pic/21a4462309f7905298228c982aabc0ca7bcb0a467f46"
+  ],
+  "赏荷榭与抱月楼": [
+    "https://bkimg.cdn.bcebos.com/pic/4610b912c8fcc3cec3fd77a2b41dc188d43f87948a50"
+  ],
+  "红山森林动物园": [
+    "https://bkimg.cdn.bcebos.com/pic/d043ad4bd11373f082025aec71575cfbfbedab64ae32"
+  ],
+  "熊猫馆": [
+    "https://bkimg.cdn.bcebos.com/pic/7acb0a46f21fbe099721bf5a6b600c338744ad05"
+  ],
+  "本土动物展区": [
+    "https://bkimg.cdn.bcebos.com/pic/d043ad4bd11373f082025aec71575cfbfbedab64ae32"
+  ],
+  "红山文创与科普": [
+    "https://bkimg.cdn.bcebos.com/pic/d043ad4bd11373f082025aec71575cfbfbedab64ae32"
+  ],
+  "栖息地式展区": [
+    "https://bkimg.cdn.bcebos.com/pic/d043ad4bd11373f082025aec71575cfbfbedab64ae32"
+  ]
+};
+
+(function (map) {
+  window.DESTINATION_DATA.nanjing.spots.forEach(function (spot) {
+    if (map[spot.name]) spot.images = map[spot.name];
+    (spot.subspots || []).concat(spot.relics || []).forEach(function (item) {
+      if (map[item.name]) item.images = map[item.name];
+    });
+  });
+})(window.DESTINATION_DATA.nanjing.spotImages);
+/* === feature-spots:auto:end === */

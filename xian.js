@@ -935,8 +935,61 @@ window.DESTINATION_DATA.xian.spots.push(
       "intro": "被誉为古都明珠，馆藏文物超170万件，需提前预约。",
       "highlights": [],
       "subspots": [],
-      "relics": [],
-      "images": []
+      "relics": [
+        {
+          "name": "唐兽首玛瑙杯",
+          "tags": [],
+          "desc": "唐代俏色玉雕珍品；1970年出土于何家村窖藏",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/7acb0a46f21fbe096b638a37db391b338744ebf807c4"
+          ]
+        },
+        {
+          "name": "唐三彩骆驼载乐俑",
+          "tags": [],
+          "desc": "盛唐三彩釉陶精品；表现骆驼载乐演奏场景",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/8d5494eef01f3a292df5dc67d87dab315c6034a8d658"
+          ]
+        },
+        {
+          "name": "战国杜虎符",
+          "tags": [],
+          "desc": "战国晚期秦国兵符；错金铭文反映古代调兵制度",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/8694a4c27d1ed21b048fa4eea76eddc451da3f72"
+          ]
+        },
+        {
+          "name": "唐代壁画珍品展",
+          "tags": [],
+          "desc": "展示唐墓壁画珍品；呈现唐代社会生活与绘画艺术",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/2e2eb9389b504fc2d5628c438681f01190ef76c6c77b"
+          ]
+        },
+        {
+          "name": "大唐遗宝何家村窖藏展",
+          "tags": [],
+          "desc": "以何家村窖藏精品为核心；展示盛唐工艺与丝路交流",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/2e2eb9389b504fc2d5628c438681f01190ef76c6c77b"
+          ]
+        },
+        {
+          "name": "陕西古代文明展",
+          "tags": [],
+          "desc": "馆内基本陈列；系统展示陕西自史前至明清的文明进程",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/2e2eb9389b504fc2d5628c438681f01190ef76c6c77b"
+          ]
+        }
+      ],
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/2e2eb9389b504fc2d5628c438681f01190ef76c6c77b",
+        "https://bkimg.cdn.bcebos.com/pic/c75c10385343fbf2b2116c6dfb23dd8065380cd72175",
+        "https://bkimg.cdn.bcebos.com/pic/377adab44aed2e732ccaec238d01a18b87d6fa9a"
+      ]
     },
     {
       "id": "大唐不夜城",
@@ -948,8 +1001,69 @@ window.DESTINATION_DATA.xian.spots.push(
       "intro": "盛唐风情步行街，夜景灯光与表演氛围十足。",
       "highlights": [],
       "subspots": [],
-      "relics": [],
-      "images": []
+      "relics": [
+        {
+          "name": "贞观广场",
+          "tags": [],
+          "desc": "核心广场；由陕西大剧院与西安音乐厅等文化建筑组成",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/b64543a98226cffc1e178de259595d90f603738dbc11"
+          ]
+        },
+        {
+          "name": "开元广场",
+          "tags": [],
+          "desc": "中轴线景观高潮；设有开元盛世群雕和LED蟠龙柱",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/eaf81a4c510fd9f9d72ad2e9a677c32a2834359b0ea2"
+          ]
+        },
+        {
+          "name": "大雁塔南广场",
+          "tags": [],
+          "desc": "以佛文化为主题的城市公共空间；连接大慈恩寺与不夜城",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/b64543a98226cffc1e178de259595d90f603738dbc11"
+          ]
+        },
+        {
+          "name": "万国来朝雕塑",
+          "tags": [],
+          "desc": "表现大唐盛世万国来朝场景的群组雕塑",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/b64543a98226cffc1e178de259595d90f603738dbc11"
+          ]
+        },
+        {
+          "name": "贞观纪念碑",
+          "tags": [],
+          "desc": "地标性雕塑；以李世民骑马像和仪仗群像展现贞观气象",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/b64543a98226cffc1e178de259595d90f603738dbc11"
+          ]
+        },
+        {
+          "name": "不倒翁表演",
+          "tags": [],
+          "desc": "代表性行为艺术演出；以互动牵手成为网红打卡项目",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/b64543a98226cffc1e178de259595d90f603738dbc11"
+          ]
+        },
+        {
+          "name": "盛唐密盒",
+          "tags": [],
+          "desc": "唐文化主题互动演艺项目；以趣味问答吸引游客",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/738b4710b912c8fcc3ce4e3edf548545d688d53f8bb3"
+          ]
+        }
+      ],
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/b64543a98226cffc1e178de259595d90f603738dbc11",
+        "https://bkimg.cdn.bcebos.com/pic/2f738bd4b31c8701a18b9db6c727892f070828385110",
+        "https://bkimg.cdn.bcebos.com/pic/6f061d950a7b02087bf423b18281e5d3572c11df6210"
+      ]
     },
     {
       "id": "华清宫",
@@ -961,8 +1075,69 @@ window.DESTINATION_DATA.xian.spots.push(
       "intro": "唐代皇家温泉行宫，杨贵妃与唐玄宗故事发生地，西安事变旧址。",
       "highlights": [],
       "subspots": [],
-      "relics": [],
-      "images": []
+      "relics": [
+        {
+          "name": "御汤遗址博物馆",
+          "tags": [],
+          "desc": "国内唯一展示唐代皇家汤池的遗址博物馆",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb"
+          ]
+        },
+        {
+          "name": "莲花汤",
+          "tags": [],
+          "desc": "唐玄宗御用汤池；池底装有双莲花喷头",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb"
+          ]
+        },
+        {
+          "name": "海棠汤",
+          "tags": [],
+          "desc": "又称贵妃汤；呈海棠花形为杨贵妃专用浴池",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/e1fe9925bc315c6034a87241dbeddc1349540923d953"
+          ]
+        },
+        {
+          "name": "飞霜殿",
+          "tags": [],
+          "desc": "华清宫东区主体建筑之一；文献记载为寝殿",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb"
+          ]
+        },
+        {
+          "name": "朝元阁",
+          "tags": [],
+          "desc": "位于骊山西绣岭；现存唐代高台建筑遗存",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb"
+          ]
+        },
+        {
+          "name": "长生殿",
+          "tags": [],
+          "desc": "又名集灵台；与唐玄宗和杨贵妃传说相关",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/9825bc315c6034a8ebe16f46ce134954082376f2"
+          ]
+        },
+        {
+          "name": "梨园遗址",
+          "tags": [],
+          "desc": "唐玄宗与杨贵妃教习梨园弟子的场所",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb"
+          ]
+        }
+      ],
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb",
+        "https://bkimg.cdn.bcebos.com/pic/e7cd7b899e510fb360173255de33c895d0430ce1",
+        "https://bkimg.cdn.bcebos.com/pic/a8014c086e061d950a7be62a58ac1dd162d9f2d35cd2"
+      ]
     },
     {
       "id": "西安博物院",
@@ -974,8 +1149,61 @@ window.DESTINATION_DATA.xian.spots.push(
       "intro": "馆藏丰富，与小雁塔相邻，清幽雅致。",
       "highlights": [],
       "subspots": [],
-      "relics": [],
-      "images": []
+      "relics": [
+        {
+          "name": "文物展馆",
+          "tags": [],
+          "desc": "主体建筑由张锦秋设计；以天圆地方为理念",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/ac345982b2b7d0a20cf46f1032bc61094b36adaf2cb8"
+          ]
+        },
+        {
+          "name": "荐福寺古建筑群",
+          "tags": [],
+          "desc": "始建于唐文明元年；现存多为明清重修建筑",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/ac345982b2b7d0a20cf46f1032bc61094b36adaf2cb8"
+          ]
+        },
+        {
+          "name": "古都西安基本陈列",
+          "tags": [],
+          "desc": "以十三朝古都历史为主线的常设展览",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/ac345982b2b7d0a20cf46f1032bc61094b36adaf2cb8"
+          ]
+        },
+        {
+          "name": "宝相庄严造像展厅",
+          "tags": [],
+          "desc": "展示佛教石刻造像与金铜造像的专题展厅",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/ac345982b2b7d0a20cf46f1032bc61094b36adaf2cb8"
+          ]
+        },
+        {
+          "name": "鎏金铜铺首",
+          "tags": [],
+          "desc": "唐代宫殿大门构件；出土于唐大明宫遗址",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/7a899e510fb30f2442a7d1e00ec2c643ad4bd013a583"
+          ]
+        },
+        {
+          "name": "三彩腾空马",
+          "tags": [],
+          "desc": "唐代三彩文物；塑造胡人少年策马腾跃形象",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/a71ea8d3fd1f4134970ab5f1334782cad1c8a686f0be"
+          ]
+        }
+      ],
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/ac345982b2b7d0a20cf46f1032bc61094b36adaf2cb8",
+        "https://bkimg.cdn.bcebos.com/pic/4610b912c8fcc3cec3fd44be6b16c188d43f86948ab8",
+        "https://bkimg.cdn.bcebos.com/pic/203fb80e7bec54e736d14190406b8c504fc2d4623cbb"
+      ]
     },
     {
       "id": "小雁塔",
@@ -987,8 +1215,53 @@ window.DESTINATION_DATA.xian.spots.push(
       "intro": "唐代荐福寺塔，与大雁塔齐名的西安地标。",
       "highlights": [],
       "subspots": [],
-      "relics": [],
-      "images": []
+      "relics": [
+        {
+          "name": "荐福寺",
+          "tags": [],
+          "desc": "小雁塔所在寺院；唐文明元年为唐高宗祈福而建",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/e4dde71190ef76c6de1ec4899516fdfaae516747"
+          ]
+        },
+        {
+          "name": "雁塔晨钟",
+          "tags": [],
+          "desc": "关中八景之一；钟声与塔影构成古城佳景",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/55e736d12f2eb9384f23e2d3d7628535e5dd6f41"
+          ]
+        },
+        {
+          "name": "金代铁钟",
+          "tags": [],
+          "desc": "明昌三年铸造；重约8000千克悬于塔旁钟楼",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/4ec2d5628535e5dd7f417ada70c6a7efce1b6242"
+          ]
+        },
+        {
+          "name": "唐尊胜幢",
+          "tags": [],
+          "desc": "会昌二年刻成的八棱石经幢；底座浮雕伎乐图",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/4ec2d5628535e5dd7f417ada70c6a7efce1b6242"
+          ]
+        },
+        {
+          "name": "唐代石佛",
+          "tags": [],
+          "desc": "塔脚出土的最大一尊唐代无头石佛像",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/4ec2d5628535e5dd7f417ada70c6a7efce1b6242"
+          ]
+        }
+      ],
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/4ec2d5628535e5dd7f417ada70c6a7efce1b6242",
+        "https://bkimg.cdn.bcebos.com/pic/509b9fcb0d3b27d253664f34",
+        "https://bkimg.cdn.bcebos.com/pic/0823dd54564e92585a10a00e9a82d158ccbf4e2d"
+      ]
     },
     {
       "id": "钟楼",
@@ -1000,8 +1273,61 @@ window.DESTINATION_DATA.xian.spots.push(
       "intro": "西安市中心明代地标建筑。",
       "highlights": [],
       "subspots": [],
-      "relics": [],
-      "images": []
+      "relics": [
+        {
+          "name": "方形基座",
+          "tags": [],
+          "desc": "青砖白灰砌成；四面券洞连接东西南北大街",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923963e06619458d109b3de495d"
+          ]
+        },
+        {
+          "name": "重檐三滴水攒尖顶",
+          "tags": [],
+          "desc": "三重四面攒尖顶；覆深绿色琉璃瓦",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923963e06619458d109b3de495d"
+          ]
+        },
+        {
+          "name": "景云钟",
+          "tags": [],
+          "desc": "唐代景云二年铸造的国宝级文物；原悬于钟楼",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/6609c93d70cf3bc79f3d37870959ada1cd11728bfc1c"
+          ]
+        },
+        {
+          "name": "仿制景云钟",
+          "tags": [],
+          "desc": "1996年仿唐景云钟制作；现悬挂于钟楼西北角",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923963e06619458d109b3de495d"
+          ]
+        },
+        {
+          "name": "钟楼碑刻",
+          "tags": [],
+          "desc": "一层西墙嵌有钟楼东迁歌等碑刻；记录迁建修缮史",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923963e06619458d109b3de495d"
+          ]
+        },
+        {
+          "name": "晨钟仿古表演",
+          "tags": [],
+          "desc": "每日由仿古武士登楼敲击仿唐景云钟24响",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923963e06619458d109b3de495d"
+          ]
+        }
+      ],
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923963e06619458d109b3de495d",
+        "https://bkimg.cdn.bcebos.com/pic/78310a55b319ebc4113f13868426cffc1e17166d",
+        "https://bkimg.cdn.bcebos.com/pic/4a36acaf2edda3cc5e89dd3f07e93901213f92bb"
+      ]
     },
     {
       "id": "鼓楼",
@@ -1013,8 +1339,61 @@ window.DESTINATION_DATA.xian.spots.push(
       "intro": "与钟楼晨钟暮鼓呼应的古城地标。",
       "highlights": [],
       "subspots": [],
-      "relics": [],
-      "images": []
+      "relics": [
+        {
+          "name": "鼓楼大鼓",
+          "tags": [],
+          "desc": "重制大鼓高1.8米；鼓面直径2.83米",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/2f738bd4b31c8701a18b28826c36892f070828385137"
+          ]
+        },
+        {
+          "name": "文武盛地匾",
+          "tags": [],
+          "desc": "南面匾额；相传为乾隆御笔风格",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/314e251f95cad1c815ecc827793e6709c93d515e"
+          ]
+        },
+        {
+          "name": "声闻于天匾",
+          "tags": [],
+          "desc": "北面匾额；为咸宁名儒李允宽所书",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/d53f8794a4c27d1e196c0fc41dd5ad6eddc43863"
+          ]
+        },
+        {
+          "name": "鼓楼字画",
+          "tags": [],
+          "desc": "收藏齐白石李可染等名家字画",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/b03533fa828ba61e0d77fb254734970a304e591a"
+          ]
+        },
+        {
+          "name": "中国鼓文化展",
+          "tags": [],
+          "desc": "陈列陶鼓石鼓铜鼓等历代鼓类展品",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/2f738bd4b31c8701a18b28826c36892f070828385137"
+          ]
+        },
+        {
+          "name": "晨钟暮鼓表演",
+          "tags": [],
+          "desc": "仿古报时表演；傍晚击鼓鸣钟重现古制",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/2f738bd4b31c8701a18b28826c36892f070828385137"
+          ]
+        }
+      ],
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/2f738bd4b31c8701a18b28826c36892f070828385137",
+        "https://bkimg.cdn.bcebos.com/pic/c83d70cf3bc79f3d972f9d4dbca1cd11738b2984",
+        "https://bkimg.cdn.bcebos.com/pic/b3b7d0a20cf431ada8847f394d36acaf2edd985f"
+      ]
     },
     {
       "id": "书院门",
@@ -1026,8 +1405,53 @@ window.DESTINATION_DATA.xian.spots.push(
       "intro": "碑林旁文墨飘香的老街，书画集散地。",
       "highlights": [],
       "subspots": [],
-      "relics": [],
-      "images": []
+      "relics": [
+        {
+          "name": "关中书院",
+          "tags": [],
+          "desc": "明清陕西最高学府；西北四大书院之冠",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/d439b6003af33a870a1541ffc05c10385243b5df"
+          ]
+        },
+        {
+          "name": "于右任故居纪念馆",
+          "tags": [],
+          "desc": "书法家于右任旧居；现为纪念馆",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/86d6277f9e2f070800d9f7a4e124b899a801f2b2"
+          ]
+        },
+        {
+          "name": "宝庆寺华塔",
+          "tags": [],
+          "desc": "始建于隋代；书院门最古老的标志",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/960a304e251f95cad1c81452255b683e6709c83df488"
+          ]
+        },
+        {
+          "name": "书院门牌坊",
+          "tags": [],
+          "desc": "街口高大牌楼；题有书院门三字与楹联",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/61183b2dfacf276e359bf7e4"
+          ]
+        },
+        {
+          "name": "文房四宝街区",
+          "tags": [],
+          "desc": "聚集书画碑帖与文房四宝店铺的文化街",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/a0ca99d6d59d917506088b1a"
+          ]
+        }
+      ],
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/86d6277f9e2f070800d9f7a4e124b899a801f2b2",
+        "https://bkimg.cdn.bcebos.com/pic/61183b2dfacf276e359bf7e4",
+        "https://bkimg.cdn.bcebos.com/pic/a0ca99d6d59d917506088b1a"
+      ]
     },
     {
       "id": "碑林博物院",
@@ -1039,8 +1463,68 @@ window.DESTINATION_DATA.xian.spots.push(
       "intro": "石刻碑帖宝藏地，书法爱好者必去。",
       "highlights": [],
       "subspots": [],
-      "relics": [],
-      "images": []
+      "relics": [
+        {
+          "name": "开成石经",
+          "tags": [],
+          "desc": "唐开成二年刻成；包含十二部儒家经典",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/dbb44aed2e738bd4d99621afa08b87d6267ff9fd"
+          ]
+        },
+        {
+          "name": "石台孝经",
+          "tags": [],
+          "desc": "唐玄宗作序隶书书写；被誉为迎宾第一碑",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/b3b7d0a20cf431adcbef2e244a63bbaf2edda3cc322b"
+          ]
+        },
+        {
+          "name": "大秦景教流行中国碑",
+          "tags": [],
+          "desc": "世界考古史上著名四大石碑之一",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/b812c8fcc3cec3fdfc03818d49dec33f8794a5c289b7"
+          ]
+        },
+        {
+          "name": "颜勤礼碑",
+          "tags": [],
+          "desc": "颜真卿晚年楷书代表作；长期作为书法范本",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/9213b07eca8065380cd72afb0381b644ad345882249c"
+          ]
+        },
+        {
+          "name": "曹全碑",
+          "tags": [],
+          "desc": "汉代隶书名碑；明代出土后移置碑林",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/32fa828ba61ea8d3ce393150980a304e251f584e"
+          ]
+        },
+        {
+          "name": "昭陵六骏石刻",
+          "tags": [],
+          "desc": "唐太宗昭陵六骏石刻的重要藏品",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/c995d143ad4bd1134abf270555afa40f4bfb0592"
+          ]
+        },
+        {
+          "name": "孔庙建筑群",
+          "tags": [],
+          "desc": "现存照壁牌坊棂星门戟门碑亭等明清建筑",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/b3b7d0a20cf431adcbef2e244a63bbaf2edda3cc322b"
+          ]
+        }
+      ],
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/b3b7d0a20cf431adcbef2e244a63bbaf2edda3cc322b",
+        "https://bkimg.cdn.bcebos.com/pic/b3fb43166d224f4ae3fa329e0bf790529922d1d8"
+      ]
     },
     {
       "id": "大明宫国家遗址公园",
@@ -1052,165 +1536,1728 @@ window.DESTINATION_DATA.xian.spots.push(
       "intro": "唐代大明宫遗址上的国家遗址公园。",
       "highlights": [],
       "subspots": [],
-      "relics": [],
-      "images": []
+      "relics": [
+        {
+          "name": "含元殿遗址",
+          "tags": [],
+          "desc": "大明宫前朝第一正殿；唐代重大庆典朝会场所",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/96dda144ad345982b6b78c8902f431adcbef84ef"
+          ]
+        },
+        {
+          "name": "麟德殿遗址",
+          "tags": [],
+          "desc": "皇帝召见亲信接见外国使臣与举行宴会的场所",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/96dda144ad345982b6b78c8902f431adcbef84ef"
+          ]
+        },
+        {
+          "name": "丹凤门",
+          "tags": [],
+          "desc": "大明宫正南门；遗址保护性展示的重要节点",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/b21c8701a18b87d6277ff8d0915f3f381f30e82457fe"
+          ]
+        },
+        {
+          "name": "玄武门",
+          "tags": [],
+          "desc": "大明宫北面正门；宫城宿卫重兵驻扎之处",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/96dda144ad345982b6b78c8902f431adcbef84ef"
+          ]
+        },
+        {
+          "name": "大明宫博物馆",
+          "tags": [],
+          "desc": "全地下建筑；展示盛唐建筑绘画服饰与礼制",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/96dda144ad345982b6b78c8902f431adcbef84ef"
+          ]
+        },
+        {
+          "name": "太液池",
+          "tags": [],
+          "desc": "又称蓬莱池；宫苑区核心水域景观",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/c8177f3e6709c93d70cf3b7b3a60efdcd100bba1feb0"
+          ]
+        },
+        {
+          "name": "三清殿遗址",
+          "tags": [],
+          "desc": "唐代宫廷供奉祭祀道教的建筑遗址",
+          "images": [
+            "https://bkimg.cdn.bcebos.com/pic/96dda144ad345982b6b78c8902f431adcbef84ef"
+          ]
+        }
+      ],
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/96dda144ad345982b6b78c8902f431adcbef84ef",
+        "https://bkimg.cdn.bcebos.com/pic/9f2f070828381f30e924f25b1e495b086e061c955aa2"
+      ]
     }
 );
 
+(function (d) {
+  function pushRelics(spotName, items) {
+    d.spots.forEach(function (spot) {
+      var keys = [spot.name].concat(spot.aliases || []);
+      var hit = keys.some(function (k) {
+        return k === spotName || (k.length >= 2 && spotName.indexOf(k) !== -1) || (spotName.length >= 2 && k.indexOf(spotName) !== -1);
+      });
+      if (!hit) return;
+      items.forEach(function (item) {
+        if (!spot.relics) spot.relics = [];
+        var dup = spot.relics.some(function (r) { return r.name === item.name; })
+          || (spot.subspots || []).some(function (r) { return r.name === item.name; });
+        if (!dup) spot.relics.push(item);
+      });
+    });
+  }
+  pushRelics("秦始皇帝陵博物院", [
+    {
+      "name": "兵马俑一号坑",
+      "tags": [],
+      "desc": "秦始皇帝陵东侧最大俑坑；约埋藏陶俑陶马6000件",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/91ef76c6a7efce1b9d162b8d3109e4deb48f8c54cf79"
+      ]
+    },
+    {
+      "name": "兵马俑二号坑",
+      "tags": [],
+      "desc": "平面呈曲尺形；兵种更齐全被誉为俑坑精华",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/38dbb6fd5266d0160924cd3fc970c30735fae6cd9f2b"
+      ]
+    },
+    {
+      "name": "兵马俑三号坑",
+      "tags": [],
+      "desc": "平面呈凹字形；被认为是军阵指挥部",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/71cf3bc79f3df8dc2c14042eca11728b47102860"
+      ]
+    },
+    {
+      "name": "秦始皇帝陵封土",
+      "tags": [],
+      "desc": "秦陵核心标志；以封土为中心展示陵园格局",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/ac6eddc451da81cbe3d04eb35566d0160924319e"
+      ]
+    },
+    {
+      "name": "文官俑坑",
+      "tags": [],
+      "desc": "K0006陪葬坑；出土袖手俑御手俑和马骨",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/ac6eddc451da81cbe3d04eb35566d0160924319e"
+      ]
+    },
+    {
+      "name": "百戏俑坑",
+      "tags": [],
+      "desc": "K9901陪葬坑；出土姿态各异的百戏俑和青铜鼎",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/ac6eddc451da81cbe3d04eb35566d0160924319e"
+      ]
+    }
+  ]);
+  pushRelics("大雁塔", [
+    {
+      "name": "大慈恩寺",
+      "tags": [],
+      "desc": "唐长安重要佛寺；玄奘译经和唯识宗活动场所",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/3801213fb80e7becd4eacf16292eb9389b506b11"
+      ]
+    },
+    {
+      "name": "雁塔题名碑",
+      "tags": [],
+      "desc": "唐代新科进士登塔题名形成的碑刻遗存",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/d043ad4bd11373f077eaa985a20f4bfbfaed04d7"
+      ]
+    },
+    {
+      "name": "二圣三绝碑",
+      "tags": [],
+      "desc": "褚遂良书写；包含大唐三藏圣教序等两碑",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/7e3e6709c93d70cf3bc78def6c80c600baa1cc11fd87"
+      ]
+    },
+    {
+      "name": "释迦牟尼佛像",
+      "tags": [],
+      "desc": "供奉于二层塔室；铜质鎏金被视为定塔之宝",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/2fdda3cc7cd98d1011a15131233fb80e7bec90bc"
+      ]
+    },
+    {
+      "name": "贝叶经",
+      "tags": [],
+      "desc": "四层供奉的梵文经叶；相传与玄奘取经传统有关",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/96dda144ad345982c9eb21ca0ef431adcbef8401"
+      ]
+    },
+    {
+      "name": "大雁塔北广场",
+      "tags": [],
+      "desc": "以大雁塔为中心轴的文化休闲广场",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/b3b7d0a20cf431adcbefd7d5f36ebbaf2edda2cc329c"
+      ]
+    }
+  ]);
+  pushRelics("西安城墙", [
+    {
+      "name": "长乐门",
+      "tags": [],
+      "desc": "俗称东门；明城墙东城正门",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/72f082025aafa40f4bfbd9761d3d144f78f0f736b35d"
+      ]
+    },
+    {
+      "name": "安定门",
+      "tags": [],
+      "desc": "俗称西门；箭楼被称为中国保存最完整的古城堡",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/b7003af33a87e950352a352842634443fbf2b2111e79"
+      ]
+    },
+    {
+      "name": "安远门",
+      "tags": [],
+      "desc": "俗称北门；明代构筑城墙时建造的北门",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/8435e5dde71190efea4b443ac51b9d16fcfa60a7"
+      ]
+    },
+    {
+      "name": "瓮城",
+      "tags": [],
+      "desc": "位于箭楼与正楼之间；形成瓮中捉鳖的防御空间",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/8435e5dde71190efea4b443ac51b9d16fcfa60a7"
+      ]
+    },
+    {
+      "name": "箭楼",
+      "tags": [],
+      "desc": "位于瓮城之前；墙体箭孔密布用于瞭望射击",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/279759ee3d6d55fb03bb3e7e6a224f4a20a4dd6d"
+      ]
+    },
+    {
+      "name": "敌台",
+      "tags": [],
+      "desc": "又称马面；每隔约120米设置用于侧面杀敌",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/728da9773912b31bb051d84a5640217adab44aed4b05"
+      ]
+    },
+    {
+      "name": "环城公园",
+      "tags": [],
+      "desc": "沿城墙外侧的景观带；包含护城河与园林",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/4ec2d5628535e5dde711b7563e8cb0efce1b9c16c4aa"
+      ]
+    }
+  ]);
+  pushRelics("华山", [
+    {
+      "name": "南峰",
+      "tags": [],
+      "desc": "华山最高峰；五岳最高峰海拔约2154.9米",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/caef76094b36acafbb9479947bd98d1001e99c66"
+      ]
+    },
+    {
+      "name": "东峰",
+      "tags": [],
+      "desc": "峰顶朝阳台视野开阔；是观赏日出的著名地点",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/91529822720e0cf3d7ca2a88dc1ee51fbe096b637c35"
+      ]
+    },
+    {
+      "name": "西峰",
+      "tags": [],
+      "desc": "峰石形似莲瓣；又称莲花峰芙蓉峰",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/91529822720e0cf3d7ca2a88dc1ee51fbe096b637c35"
+      ]
+    },
+    {
+      "name": "北峰",
+      "tags": [],
+      "desc": "五峰中最低者；又称云台峰三面悬绝",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/63d9f2d3572c11dfe3425e93692762d0f603c2eb"
+      ]
+    },
+    {
+      "name": "千尺幢",
+      "tags": [],
+      "desc": "峭壁裂缝中凿出的陡险石阶；被称为太华咽喉",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/fd039245d688d43fb35232b3781ed21b0ff43bf3"
+      ]
+    },
+    {
+      "name": "金锁关",
+      "tags": [],
+      "desc": "又名通天门；通往中东西南四峰的咽喉要道",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/4afbfbedab64034f2e246d42aac379310b551d8c"
+      ]
+    }
+  ]);
+  pushRelics("黄河壶口瀑布", [
+    {
+      "name": "十里龙槽",
+      "tags": [],
+      "desc": "壶口至孟门约5千米深槽；瀑布溯源形成的狭长河槽",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/3b87e950352ac65c103896de79afa5119313b07e1c52"
+      ]
+    },
+    {
+      "name": "水底冒烟",
+      "tags": [],
+      "desc": "激流溅起大量水雾；远看如水底升腾浓烟",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/72f082025aafa40f4bfb637ceb3c144f78f0f736b340"
+      ]
+    },
+    {
+      "name": "霓虹戏水",
+      "tags": [],
+      "desc": "水雾在阳光折射下形成彩虹；常呈现长龙吸水景象",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/72f082025aafa40f4bfb637ceb3c144f78f0f736b340"
+      ]
+    },
+    {
+      "name": "旱地行船",
+      "tags": [],
+      "desc": "昔日船只过壶口需卸货上岸拖船越瀑的历史场景",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/72f082025aafa40f4bfb637ceb3c144f78f0f736b340"
+      ]
+    },
+    {
+      "name": "黄河冰桥",
+      "tags": [],
+      "desc": "隆冬黄河封冻；冰层连接两岸形成天然桥梁",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/faedab64034f78f0f7369185e67a1d55b319ebc4b638"
+      ]
+    }
+  ]);
+  pushRelics("法门寺", [
+    {
+      "name": "佛指舍利",
+      "tags": [],
+      "desc": "法门寺地宫供奉的释迦牟尼佛真身指骨舍利",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/5202e5f253ecfd2cb17ec51a"
+      ]
+    },
+    {
+      "name": "八重宝函",
+      "tags": [],
+      "desc": "地宫出土的供奉佛指舍利的八重套装宝函",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/5366d0160924ab18461ad8de37fae6cd7a890bce"
+      ]
+    },
+    {
+      "name": "捧真身菩萨",
+      "tags": [],
+      "desc": "地宫出土文物；呈现唐代皇家供奉佛教的仪制",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/024f78f0f736afc3adc91745b419ebc4b64512cc"
+      ]
+    },
+    {
+      "name": "法门寺文化景区",
+      "tags": [],
+      "desc": "以法门寺为核心扩建的佛教文化景区",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/503d269759ee3d6d55fb27a9c54c7a224f4a20a47004"
+      ]
+    }
+  ]);
+  pushRelics("大唐芙蓉园", [
+    {
+      "name": "御苑门",
+      "tags": [],
+      "desc": "大唐芙蓉园正门；采用一主二副三出阙建筑形式",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/8b82b9014a90f60327a3070b3a12b31bb051ed6f"
+      ]
+    },
+    {
+      "name": "望春阁",
+      "tags": [],
+      "desc": "六角攒尖顶建筑；与紫云楼隔湖相望",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/bba1cd11728b471083af4288c0cec3fdfd0323f5"
+      ]
+    },
+    {
+      "name": "彩霞长廊",
+      "tags": [],
+      "desc": "金亭玉亭与长廊组合的文化故事长廊",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/bd3eb13533fa828ba61e7daf3f445634970a304eec71"
+      ]
+    },
+    {
+      "name": "陆羽茶社",
+      "tags": [],
+      "desc": "以茶圣陆羽命名的庭院式建筑；集茶道表演与品茗",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/bd3eb13533fa828ba61e7daf3f445634970a304eec71"
+      ]
+    },
+    {
+      "name": "曲江胡店",
+      "tags": [],
+      "desc": "展示唐代经济外交与陕西非遗的街区",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/bd3eb13533fa828ba61e7daf3f445634970a304eec71"
+      ]
+    },
+    {
+      "name": "星宿墙",
+      "tags": [],
+      "desc": "镶嵌二十八颗星宿的墙体；呈现科举文化主题",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/bd3eb13533fa828ba61e7daf3f445634970a304eec71"
+      ]
+    }
+  ]);
+  pushRelics("乾陵", [
+    {
+      "name": "六十一蕃臣像",
+      "tags": [],
+      "desc": "神道两侧石人群像；象征大唐属国与使臣朝贺",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/91ef76c6a7efce1b9d1620023809e4deb48f8d54cff8"
+      ]
+    },
+    {
+      "name": "乾陵博物馆",
+      "tags": [],
+      "desc": "建于永泰公主墓址；展示乾陵陪葬墓出土文物",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/d1571724f8f4e017d507420d"
+      ]
+    },
+    {
+      "name": "永泰公主墓",
+      "tags": [],
+      "desc": "乾陵陪葬墓之一；出土大量唐三彩与墓室壁画",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/ae51f3deb48f8c54b4e59dd73c292df5e0fe7f17"
+      ]
+    },
+    {
+      "name": "章怀太子墓",
+      "tags": [],
+      "desc": "乾陵陪葬墓之一；墓室壁画艺术价值极高",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/09fa513d269759ee3d6da0cd97a354166d224f4a7126"
+      ]
+    },
+    {
+      "name": "懿德太子墓",
+      "tags": [],
+      "desc": "乾陵陪葬墓之一；以宏大墓制和壁画著称",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/b3fb43166d224f4a20a4bbd62aaf87529822730e7be7"
+      ]
+    },
+    {
+      "name": "神道翁仲石马",
+      "tags": [],
+      "desc": "司马道两侧的石翁仲与石仗马雕刻群",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/b64543a98226cffc9956f9afbf014a90f603eaab"
+      ]
+    }
+  ]);
+  pushRelics("黄帝陵", [
+    {
+      "name": "人文初祖大殿",
+      "tags": [],
+      "desc": "轩辕庙正殿；重建于明代是祭祀主体建筑",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/c995d143ad4bd113fb84dd385cafa40f4bfb056a"
+      ]
+    },
+    {
+      "name": "碑亭",
+      "tags": [],
+      "desc": "陈放孙中山祭文与毛泽东祭黄帝陵文等碑刻",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/dbb44aed2e738bd40c10c97ba58b87d6277ff943"
+      ]
+    },
+    {
+      "name": "轩辕殿",
+      "tags": [],
+      "desc": "祭祀广场北端标志性建筑；取天圆地方之意",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/b219ebc4b74543a982268dd6bd439d82b9014a90bed7"
+      ]
+    },
+    {
+      "name": "黄帝脚印石",
+      "tags": [],
+      "desc": "西汉文物；刻有传说中的黄帝脚印",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/8d5494eef01f3a292df5092e0d79ab315c6035a8d684"
+      ]
+    },
+    {
+      "name": "印池",
+      "tags": [],
+      "desc": "轩辕庙前区水域景观；桥山祭祖序列的重要节点",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/d0c8a786c9177f3e7a0d5d917bcf3bc79f3d5674"
+      ]
+    },
+    {
+      "name": "轩辕桥",
+      "tags": [],
+      "desc": "横跨印池通往轩辕庙的花岗岩石桥",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/024f78f0f736afc37931285f0e40fcc4b74543a9b4ca"
+      ]
+    },
+    {
+      "name": "龙尾道",
+      "tags": [],
+      "desc": "轩辕庙前95级石质台阶；寓意九五之尊",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/0823dd54564e92586f846adf9182d158ccbf4e4b"
+      ]
+    },
+    {
+      "name": "诚心亭",
+      "tags": [],
+      "desc": "祭祖路径上的亭式建筑；供谒陵者整衣肃心",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/a583631eac824ea51ad5764f"
+      ]
+    }
+  ]);
+  pushRelics("回民街", [
+    {
+      "name": "化觉巷125号院落",
+      "tags": [],
+      "desc": "具有200多年历史的小四合院；曾获文化遗产保护奖",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/9358d109b3de9c82d1585fab97d9970a19d8bc3ee5c4"
+      ]
+    },
+    {
+      "name": "牛羊肉泡馍",
+      "tags": [],
+      "desc": "陕西一绝；以手工掰馍和老汤煮制为特色",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/3812b31bb051f8198618c10d21ed5ded2e738bd4497b"
+      ]
+    },
+    {
+      "name": "灌汤包子",
+      "tags": [],
+      "desc": "皮薄馅嫩含汤；以牛羊肉和羊骨汤制作"
+    },
+    {
+      "name": "高家大院",
+      "tags": [],
+      "desc": "明清民居建筑；展现西安回族传统居住风貌",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/9e3df8dcd100baa1cd11be4b985eae12c8fcc2ce80a6"
+      ]
+    }
+  ]);
+  pushRelics("永兴坊", [
+    {
+      "name": "唐108坊微缩景观",
+      "tags": [],
+      "desc": "呈现唐长安城一百零八坊格局的微缩景观",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/0b46f21fbe096b63f6245e5cf46b9044ebf81a4c063c"
+      ]
+    },
+    {
+      "name": "座山照壁",
+      "tags": [],
+      "desc": "融合家族兴旺与清廉寓意的砖雕照壁",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/5243fbf2b2119313b07e9ebc9d601bd7912397dd273c"
+      ]
+    },
+    {
+      "name": "百家缘石凳",
+      "tags": [],
+      "desc": "由45尊刻有百家姓的石凳组成；并设陕西最长石桌",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/b3b7d0a20cf431adcbef1735b36ebbaf2edda3cc323c"
+      ]
+    },
+    {
+      "name": "biang字口诀",
+      "tags": [],
+      "desc": "以顺口溜书写biang字的民俗文化景观",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/0824ab18972bd40735fa36f183d189510fb30f24a33c"
+      ]
+    },
+    {
+      "name": "108坊戏楼",
+      "tags": [],
+      "desc": "永兴坊传统戏曲演出场地；展现陕西戏曲文化",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/314e251f95cad1c8a786612b87667009c93d70cffb3c"
+      ]
+    },
+    {
+      "name": "魏征历史文化墙",
+      "tags": [],
+      "desc": "以魏征纳谏精神为主题的浮雕文化墙",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/fd039245d688d43f87941afc8546c51b0ef41bd58d3e"
+      ]
+    }
+  ]);
+  pushRelics("陕西历史博物馆", [
+    {
+      "name": "唐兽首玛瑙杯",
+      "tags": [],
+      "desc": "唐代俏色玉雕珍品；1970年出土于何家村窖藏",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/7acb0a46f21fbe096b638a37db391b338744ebf807c4"
+      ]
+    },
+    {
+      "name": "唐三彩骆驼载乐俑",
+      "tags": [],
+      "desc": "盛唐三彩釉陶精品；表现骆驼载乐演奏场景",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/8d5494eef01f3a292df5dc67d87dab315c6034a8d658"
+      ]
+    },
+    {
+      "name": "战国杜虎符",
+      "tags": [],
+      "desc": "战国晚期秦国兵符；错金铭文反映古代调兵制度",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/8694a4c27d1ed21b048fa4eea76eddc451da3f72"
+      ]
+    },
+    {
+      "name": "唐代壁画珍品展",
+      "tags": [],
+      "desc": "展示唐墓壁画珍品；呈现唐代社会生活与绘画艺术",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/2e2eb9389b504fc2d5628c438681f01190ef76c6c77b"
+      ]
+    },
+    {
+      "name": "大唐遗宝何家村窖藏展",
+      "tags": [],
+      "desc": "以何家村窖藏精品为核心；展示盛唐工艺与丝路交流",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/2e2eb9389b504fc2d5628c438681f01190ef76c6c77b"
+      ]
+    },
+    {
+      "name": "陕西古代文明展",
+      "tags": [],
+      "desc": "馆内基本陈列；系统展示陕西自史前至明清的文明进程",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/2e2eb9389b504fc2d5628c438681f01190ef76c6c77b"
+      ]
+    }
+  ]);
+  pushRelics("大唐不夜城", [
+    {
+      "name": "贞观广场",
+      "tags": [],
+      "desc": "核心广场；由陕西大剧院与西安音乐厅等文化建筑组成",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/b64543a98226cffc1e178de259595d90f603738dbc11"
+      ]
+    },
+    {
+      "name": "开元广场",
+      "tags": [],
+      "desc": "中轴线景观高潮；设有开元盛世群雕和LED蟠龙柱",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/eaf81a4c510fd9f9d72ad2e9a677c32a2834359b0ea2"
+      ]
+    },
+    {
+      "name": "大雁塔南广场",
+      "tags": [],
+      "desc": "以佛文化为主题的城市公共空间；连接大慈恩寺与不夜城",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/b64543a98226cffc1e178de259595d90f603738dbc11"
+      ]
+    },
+    {
+      "name": "万国来朝雕塑",
+      "tags": [],
+      "desc": "表现大唐盛世万国来朝场景的群组雕塑",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/b64543a98226cffc1e178de259595d90f603738dbc11"
+      ]
+    },
+    {
+      "name": "贞观纪念碑",
+      "tags": [],
+      "desc": "地标性雕塑；以李世民骑马像和仪仗群像展现贞观气象",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/b64543a98226cffc1e178de259595d90f603738dbc11"
+      ]
+    },
+    {
+      "name": "不倒翁表演",
+      "tags": [],
+      "desc": "代表性行为艺术演出；以互动牵手成为网红打卡项目",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/b64543a98226cffc1e178de259595d90f603738dbc11"
+      ]
+    },
+    {
+      "name": "盛唐密盒",
+      "tags": [],
+      "desc": "唐文化主题互动演艺项目；以趣味问答吸引游客",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/738b4710b912c8fcc3ce4e3edf548545d688d53f8bb3"
+      ]
+    }
+  ]);
+  pushRelics("华清宫", [
+    {
+      "name": "御汤遗址博物馆",
+      "tags": [],
+      "desc": "国内唯一展示唐代皇家汤池的遗址博物馆",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb"
+      ]
+    },
+    {
+      "name": "莲花汤",
+      "tags": [],
+      "desc": "唐玄宗御用汤池；池底装有双莲花喷头",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb"
+      ]
+    },
+    {
+      "name": "海棠汤",
+      "tags": [],
+      "desc": "又称贵妃汤；呈海棠花形为杨贵妃专用浴池",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/e1fe9925bc315c6034a87241dbeddc1349540923d953"
+      ]
+    },
+    {
+      "name": "飞霜殿",
+      "tags": [],
+      "desc": "华清宫东区主体建筑之一；文献记载为寝殿",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb"
+      ]
+    },
+    {
+      "name": "朝元阁",
+      "tags": [],
+      "desc": "位于骊山西绣岭；现存唐代高台建筑遗存",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb"
+      ]
+    },
+    {
+      "name": "长生殿",
+      "tags": [],
+      "desc": "又名集灵台；与唐玄宗和杨贵妃传说相关",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/9825bc315c6034a8ebe16f46ce134954082376f2"
+      ]
+    },
+    {
+      "name": "梨园遗址",
+      "tags": [],
+      "desc": "唐玄宗与杨贵妃教习梨园弟子的场所",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb"
+      ]
+    }
+  ]);
+  pushRelics("西安博物院", [
+    {
+      "name": "文物展馆",
+      "tags": [],
+      "desc": "主体建筑由张锦秋设计；以天圆地方为理念",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/ac345982b2b7d0a20cf46f1032bc61094b36adaf2cb8"
+      ]
+    },
+    {
+      "name": "荐福寺古建筑群",
+      "tags": [],
+      "desc": "始建于唐文明元年；现存多为明清重修建筑",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/ac345982b2b7d0a20cf46f1032bc61094b36adaf2cb8"
+      ]
+    },
+    {
+      "name": "古都西安基本陈列",
+      "tags": [],
+      "desc": "以十三朝古都历史为主线的常设展览",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/ac345982b2b7d0a20cf46f1032bc61094b36adaf2cb8"
+      ]
+    },
+    {
+      "name": "宝相庄严造像展厅",
+      "tags": [],
+      "desc": "展示佛教石刻造像与金铜造像的专题展厅",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/ac345982b2b7d0a20cf46f1032bc61094b36adaf2cb8"
+      ]
+    },
+    {
+      "name": "鎏金铜铺首",
+      "tags": [],
+      "desc": "唐代宫殿大门构件；出土于唐大明宫遗址",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/7a899e510fb30f2442a7d1e00ec2c643ad4bd013a583"
+      ]
+    },
+    {
+      "name": "三彩腾空马",
+      "tags": [],
+      "desc": "唐代三彩文物；塑造胡人少年策马腾跃形象",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/a71ea8d3fd1f4134970ab5f1334782cad1c8a686f0be"
+      ]
+    }
+  ]);
+  pushRelics("小雁塔", [
+    {
+      "name": "荐福寺",
+      "tags": [],
+      "desc": "小雁塔所在寺院；唐文明元年为唐高宗祈福而建",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/e4dde71190ef76c6de1ec4899516fdfaae516747"
+      ]
+    },
+    {
+      "name": "雁塔晨钟",
+      "tags": [],
+      "desc": "关中八景之一；钟声与塔影构成古城佳景",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/55e736d12f2eb9384f23e2d3d7628535e5dd6f41"
+      ]
+    },
+    {
+      "name": "金代铁钟",
+      "tags": [],
+      "desc": "明昌三年铸造；重约8000千克悬于塔旁钟楼",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/4ec2d5628535e5dd7f417ada70c6a7efce1b6242"
+      ]
+    },
+    {
+      "name": "唐尊胜幢",
+      "tags": [],
+      "desc": "会昌二年刻成的八棱石经幢；底座浮雕伎乐图",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/4ec2d5628535e5dd7f417ada70c6a7efce1b6242"
+      ]
+    },
+    {
+      "name": "唐代石佛",
+      "tags": [],
+      "desc": "塔脚出土的最大一尊唐代无头石佛像",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/4ec2d5628535e5dd7f417ada70c6a7efce1b6242"
+      ]
+    }
+  ]);
+  pushRelics("钟楼", [
+    {
+      "name": "方形基座",
+      "tags": [],
+      "desc": "青砖白灰砌成；四面券洞连接东西南北大街",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923963e06619458d109b3de495d"
+      ]
+    },
+    {
+      "name": "重檐三滴水攒尖顶",
+      "tags": [],
+      "desc": "三重四面攒尖顶；覆深绿色琉璃瓦",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923963e06619458d109b3de495d"
+      ]
+    },
+    {
+      "name": "景云钟",
+      "tags": [],
+      "desc": "唐代景云二年铸造的国宝级文物；原悬于钟楼",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/6609c93d70cf3bc79f3d37870959ada1cd11728bfc1c"
+      ]
+    },
+    {
+      "name": "仿制景云钟",
+      "tags": [],
+      "desc": "1996年仿唐景云钟制作；现悬挂于钟楼西北角",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923963e06619458d109b3de495d"
+      ]
+    },
+    {
+      "name": "钟楼碑刻",
+      "tags": [],
+      "desc": "一层西墙嵌有钟楼东迁歌等碑刻；记录迁建修缮史",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923963e06619458d109b3de495d"
+      ]
+    },
+    {
+      "name": "晨钟仿古表演",
+      "tags": [],
+      "desc": "每日由仿古武士登楼敲击仿唐景云钟24响",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923963e06619458d109b3de495d"
+      ]
+    }
+  ]);
+  pushRelics("鼓楼", [
+    {
+      "name": "鼓楼大鼓",
+      "tags": [],
+      "desc": "重制大鼓高1.8米；鼓面直径2.83米",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/2f738bd4b31c8701a18b28826c36892f070828385137"
+      ]
+    },
+    {
+      "name": "文武盛地匾",
+      "tags": [],
+      "desc": "南面匾额；相传为乾隆御笔风格",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/314e251f95cad1c815ecc827793e6709c93d515e"
+      ]
+    },
+    {
+      "name": "声闻于天匾",
+      "tags": [],
+      "desc": "北面匾额；为咸宁名儒李允宽所书",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/d53f8794a4c27d1e196c0fc41dd5ad6eddc43863"
+      ]
+    },
+    {
+      "name": "鼓楼字画",
+      "tags": [],
+      "desc": "收藏齐白石李可染等名家字画",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/b03533fa828ba61e0d77fb254734970a304e591a"
+      ]
+    },
+    {
+      "name": "中国鼓文化展",
+      "tags": [],
+      "desc": "陈列陶鼓石鼓铜鼓等历代鼓类展品",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/2f738bd4b31c8701a18b28826c36892f070828385137"
+      ]
+    },
+    {
+      "name": "晨钟暮鼓表演",
+      "tags": [],
+      "desc": "仿古报时表演；傍晚击鼓鸣钟重现古制",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/2f738bd4b31c8701a18b28826c36892f070828385137"
+      ]
+    }
+  ]);
+  pushRelics("书院门", [
+    {
+      "name": "关中书院",
+      "tags": [],
+      "desc": "明清陕西最高学府；西北四大书院之冠",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/d439b6003af33a870a1541ffc05c10385243b5df"
+      ]
+    },
+    {
+      "name": "于右任故居纪念馆",
+      "tags": [],
+      "desc": "书法家于右任旧居；现为纪念馆",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/86d6277f9e2f070800d9f7a4e124b899a801f2b2"
+      ]
+    },
+    {
+      "name": "宝庆寺华塔",
+      "tags": [],
+      "desc": "始建于隋代；书院门最古老的标志",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/960a304e251f95cad1c81452255b683e6709c83df488"
+      ]
+    },
+    {
+      "name": "书院门牌坊",
+      "tags": [],
+      "desc": "街口高大牌楼；题有书院门三字与楹联",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/61183b2dfacf276e359bf7e4"
+      ]
+    },
+    {
+      "name": "文房四宝街区",
+      "tags": [],
+      "desc": "聚集书画碑帖与文房四宝店铺的文化街",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/a0ca99d6d59d917506088b1a"
+      ]
+    }
+  ]);
+  pushRelics("碑林博物院", [
+    {
+      "name": "开成石经",
+      "tags": [],
+      "desc": "唐开成二年刻成；包含十二部儒家经典",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/dbb44aed2e738bd4d99621afa08b87d6267ff9fd"
+      ]
+    },
+    {
+      "name": "石台孝经",
+      "tags": [],
+      "desc": "唐玄宗作序隶书书写；被誉为迎宾第一碑",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/b3b7d0a20cf431adcbef2e244a63bbaf2edda3cc322b"
+      ]
+    },
+    {
+      "name": "大秦景教流行中国碑",
+      "tags": [],
+      "desc": "世界考古史上著名四大石碑之一",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/b812c8fcc3cec3fdfc03818d49dec33f8794a5c289b7"
+      ]
+    },
+    {
+      "name": "颜勤礼碑",
+      "tags": [],
+      "desc": "颜真卿晚年楷书代表作；长期作为书法范本",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/9213b07eca8065380cd72afb0381b644ad345882249c"
+      ]
+    },
+    {
+      "name": "曹全碑",
+      "tags": [],
+      "desc": "汉代隶书名碑；明代出土后移置碑林",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/32fa828ba61ea8d3ce393150980a304e251f584e"
+      ]
+    },
+    {
+      "name": "昭陵六骏石刻",
+      "tags": [],
+      "desc": "唐太宗昭陵六骏石刻的重要藏品",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/c995d143ad4bd1134abf270555afa40f4bfb0592"
+      ]
+    },
+    {
+      "name": "孔庙建筑群",
+      "tags": [],
+      "desc": "现存照壁牌坊棂星门戟门碑亭等明清建筑",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/b3b7d0a20cf431adcbef2e244a63bbaf2edda3cc322b"
+      ]
+    }
+  ]);
+  pushRelics("大明宫国家遗址公园", [
+    {
+      "name": "含元殿遗址",
+      "tags": [],
+      "desc": "大明宫前朝第一正殿；唐代重大庆典朝会场所",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/96dda144ad345982b6b78c8902f431adcbef84ef"
+      ]
+    },
+    {
+      "name": "麟德殿遗址",
+      "tags": [],
+      "desc": "皇帝召见亲信接见外国使臣与举行宴会的场所",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/96dda144ad345982b6b78c8902f431adcbef84ef"
+      ]
+    },
+    {
+      "name": "丹凤门",
+      "tags": [],
+      "desc": "大明宫正南门；遗址保护性展示的重要节点",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/b21c8701a18b87d6277ff8d0915f3f381f30e82457fe"
+      ]
+    },
+    {
+      "name": "玄武门",
+      "tags": [],
+      "desc": "大明宫北面正门；宫城宿卫重兵驻扎之处",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/96dda144ad345982b6b78c8902f431adcbef84ef"
+      ]
+    },
+    {
+      "name": "大明宫博物馆",
+      "tags": [],
+      "desc": "全地下建筑；展示盛唐建筑绘画服饰与礼制",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/96dda144ad345982b6b78c8902f431adcbef84ef"
+      ]
+    },
+    {
+      "name": "太液池",
+      "tags": [],
+      "desc": "又称蓬莱池；宫苑区核心水域景观",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/c8177f3e6709c93d70cf3b7b3a60efdcd100bba1feb0"
+      ]
+    },
+    {
+      "name": "三清殿遗址",
+      "tags": [],
+      "desc": "唐代宫廷供奉祭祀道教的建筑遗址",
+      "images": [
+        "https://bkimg.cdn.bcebos.com/pic/96dda144ad345982b6b78c8902f431adcbef84ef"
+      ]
+    }
+  ]);
+})(window.DESTINATION_DATA.xian);
+
 window.DESTINATION_DATA.xian.spotImages = {
+  "秦始皇帝陵博物院": [
+    "https://bkimg.cdn.bcebos.com/pic/ac6eddc451da81cbe3d04eb35566d0160924319e",
+    "https://bkimg.cdn.bcebos.com/pic/8601a18b87d6277f8970ff462f381f30e924fc6a",
+    "https://bkimg.cdn.bcebos.com/pic/d833c895d143ad4b3c418bbe85025aafa40f0665"
+  ],
   "跪射俑": [
-    "https://img.redocn.com/sheying/20160728/guishebeimian_6784513.jpg"
+    "https://bkimg.cdn.bcebos.com/pic/a71ea8d3fd1f41346da281512c1f95cad1c85e0c"
   ],
   "铜车马": [
-    "https://p9-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/e6fd96a5e5864e54b077fe26846b68a4.jpeg~tplv-a9rns2rl98-image_dld_watermark_1_5b.png?rcl=20251119052937CD030B1A9EE9090EE549&rk3s=8e244e95&rrcfp=ddbb2dc7&x-expires=2078861384&x-signature=34h%2BY9qRmVjUVccUBHFUBSQNy8M%3D"
+    "https://bkimg.cdn.bcebos.com/pic/d439b6003af33a87ce841dd9c85c10385243b503"
   ],
   "秦陵铜剑": [
-    "https://ts1.mm.bing.net/th?id=OIP.3O11ckvO5CzimkY2YOcY4QHaGh&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/aa64034f78f0f736afc37b0ed61da419ebc4b745b52e"
+  ],
+  "兵马俑一号坑": [
+    "https://bkimg.cdn.bcebos.com/pic/91ef76c6a7efce1b9d162b8d3109e4deb48f8c54cf79"
+  ],
+  "兵马俑二号坑": [
+    "https://bkimg.cdn.bcebos.com/pic/38dbb6fd5266d0160924cd3fc970c30735fae6cd9f2b"
+  ],
+  "兵马俑三号坑": [
+    "https://bkimg.cdn.bcebos.com/pic/71cf3bc79f3df8dc2c14042eca11728b47102860"
+  ],
+  "秦始皇帝陵封土": [
+    "https://bkimg.cdn.bcebos.com/pic/ac6eddc451da81cbe3d04eb35566d0160924319e"
+  ],
+  "文官俑坑": [
+    "https://bkimg.cdn.bcebos.com/pic/ac6eddc451da81cbe3d04eb35566d0160924319e"
+  ],
+  "百戏俑坑": [
+    "https://bkimg.cdn.bcebos.com/pic/ac6eddc451da81cbe3d04eb35566d0160924319e"
+  ],
+  "大雁塔": [
+    "https://bkimg.cdn.bcebos.com/pic/d043ad4bd11373f077eaa985a20f4bfbfaed04d7",
+    "https://bkimg.cdn.bcebos.com/pic/4bed2e738bd4b31cc86b1cca81d6277f9e2ff868",
+    "https://bkimg.cdn.bcebos.com/pic/9213b07eca8065387d3c600991dda144ac3482d2"
   ],
   "《大唐三藏圣教序》碑": [
-    "https://ts4.mm.bing.net/th?id=OIP.ml9-fg_ul6sGSlB3Rm7rtgHaPw&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/8326cffc1e178a8270347caff503738da977e8b1"
   ],
   "释迦牟尼佛舍利": [
-    "https://ts2.mm.bing.net/th?id=OIP.hOC9C2ugOWzt5JFa6yJaLwHaLH&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/61183b2dff343a6d349bf7dc"
+  ],
+  "大慈恩寺": [
+    "https://bkimg.cdn.bcebos.com/pic/3801213fb80e7becd4eacf16292eb9389b506b11"
+  ],
+  "雁塔题名碑": [
+    "https://bkimg.cdn.bcebos.com/pic/d043ad4bd11373f077eaa985a20f4bfbfaed04d7"
+  ],
+  "二圣三绝碑": [
+    "https://bkimg.cdn.bcebos.com/pic/7e3e6709c93d70cf3bc78def6c80c600baa1cc11fd87"
+  ],
+  "释迦牟尼佛像": [
+    "https://bkimg.cdn.bcebos.com/pic/2fdda3cc7cd98d1011a15131233fb80e7bec90bc"
+  ],
+  "贝叶经": [
+    "https://bkimg.cdn.bcebos.com/pic/96dda144ad345982c9eb21ca0ef431adcbef8401"
+  ],
+  "大雁塔北广场": [
+    "https://bkimg.cdn.bcebos.com/pic/b3b7d0a20cf431adcbefd7d5f36ebbaf2edda2cc329c"
+  ],
+  "西安城墙": [
+    "https://bkimg.cdn.bcebos.com/pic/8435e5dde71190efea4b443ac51b9d16fcfa60a7",
+    "https://bkimg.cdn.bcebos.com/pic/3c6d55fbb2fb4316596eb26726a4462309f7d3be",
+    "https://bkimg.cdn.bcebos.com/pic/e7cd7b899e510fb3eecebd8adf33c895d0430cdc"
   ],
   "永宁门城楼": [
-    "https://ts2.mm.bing.net/th?id=OIP.TBGWfeRnxA2TRtK66B1B6AHaEK&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/a5c27d1ed21b0ef41bd5b8697b9246da81cb39db90f4"
   ],
   "西安钟楼": [
-    "https://ts3.mm.bing.net/th?id=OIP.vWyOVVi0vsb5_Rv0L_lyWwHaE7&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/359b033b5bb5c9ea15cea5a67e71a1003af33a871517"
+  ],
+  "长乐门": [
+    "https://bkimg.cdn.bcebos.com/pic/72f082025aafa40f4bfbd9761d3d144f78f0f736b35d"
+  ],
+  "安定门": [
+    "https://bkimg.cdn.bcebos.com/pic/b7003af33a87e950352a352842634443fbf2b2111e79"
+  ],
+  "安远门": [
+    "https://bkimg.cdn.bcebos.com/pic/8435e5dde71190efea4b443ac51b9d16fcfa60a7"
+  ],
+  "瓮城": [
+    "https://bkimg.cdn.bcebos.com/pic/8435e5dde71190efea4b443ac51b9d16fcfa60a7"
+  ],
+  "箭楼": [
+    "https://bkimg.cdn.bcebos.com/pic/279759ee3d6d55fb03bb3e7e6a224f4a20a4dd6d"
+  ],
+  "敌台": [
+    "https://bkimg.cdn.bcebos.com/pic/728da9773912b31bb051d84a5640217adab44aed4b05"
+  ],
+  "环城公园": [
+    "https://bkimg.cdn.bcebos.com/pic/4ec2d5628535e5dde711b7563e8cb0efce1b9c16c4aa"
   ],
   "华山": [
-    "https://ts2.mm.bing.net/th?id=OIP.WkfU_wmgWWip8hOU-8fG0QHaLG&pid=15.1&w=1024&h=768",
-    "https://youimg1.c-ctrip.com/target/fd/tg/g4/M02/29/8B/CggYHFaPLDCAZfVKACiZyybu7Dw641_C_640_10000.jpg",
-    "https://pic.nximg.cn/file/20221115/21319742_132854594129_2.jpg"
+    "https://bkimg.cdn.bcebos.com/pic/91529822720e0cf3d7ca2a88dc1ee51fbe096b637c35"
   ],
   "长空栈道": [
-    "https://ts1.mm.bing.net/th?id=OIP.iRQghqeLaVLYuXypTKgPCQHaHa&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/a8ec8a13632762d07a16084ba6ec08fa513dc61e"
   ],
   "鹞子翻身": [
-    "https://ts3.mm.bing.net/th?id=OIP.NGtW0StTVWcwAYmGz-TE0wHaHa&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/9825bc315c6034a8d0998576cd134954082376c9"
   ],
   "五峰": [
-    "https://ts1.mm.bing.net/th?id=OIP.FvYOvP_zVMhq1xHVsRF0xAHaEK&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/91529822720e0cf3d7ca2a88dc1ee51fbe096b637c35"
+  ],
+  "南峰": [
+    "https://bkimg.cdn.bcebos.com/pic/caef76094b36acafbb9479947bd98d1001e99c66"
+  ],
+  "东峰": [
+    "https://bkimg.cdn.bcebos.com/pic/91529822720e0cf3d7ca2a88dc1ee51fbe096b637c35"
+  ],
+  "西峰": [
+    "https://bkimg.cdn.bcebos.com/pic/91529822720e0cf3d7ca2a88dc1ee51fbe096b637c35"
+  ],
+  "北峰": [
+    "https://bkimg.cdn.bcebos.com/pic/63d9f2d3572c11dfe3425e93692762d0f603c2eb"
+  ],
+  "千尺幢": [
+    "https://bkimg.cdn.bcebos.com/pic/fd039245d688d43fb35232b3781ed21b0ff43bf3"
+  ],
+  "金锁关": [
+    "https://bkimg.cdn.bcebos.com/pic/4afbfbedab64034f2e246d42aac379310b551d8c"
   ],
   "黄河壶口瀑布": [
-    "https://ts2.mm.bing.net/th?id=OIP.IRgpscNE8E3y4PyVNlIw9wHaEX&pid=15.1&w=1024&h=768",
-    "https://r1.visitbeijing.com.cn/vbj-s/2018/0920/20180920014215531.jpg",
-    "https://bkimg.cdn.bcebos.com/pic/562c11dfa9ec8a1347a661f8f403918fa0ecc06d?x-bce-process=image/format,f_auto/resize,m_lfit,limit_1,h_960"
+    "https://bkimg.cdn.bcebos.com/pic/72f082025aafa40f4bfb637ceb3c144f78f0f736b340",
+    "https://bkimg.cdn.bcebos.com/pic/aa18972bd40735fa0a2d975494510fb30e24087a",
+    "https://bkimg.cdn.bcebos.com/pic/562c11dfa9ec8a1347a661f8f403918fa0ecc06d"
   ],
   "壶口四大奇观": [
-    "https://ts3.mm.bing.net/th?id=OIP.dC7SkCse_fqQL5XF332raAHaRh&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/72f082025aafa40f4bfb637ceb3c144f78f0f736b340"
   ],
   "孟门山": [
-    "https://ts3.mm.bing.net/th?id=OIP.C-ISJS0zIiEc5oieMSn8YwAAAA&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/b21c8701a18b87d6277fffd99c553f381f30e82457fd"
   ],
   "观瀑亭": [
-    "https://ts3.mm.bing.net/th?id=OIP._yBpEbH6AR9xo_Jntl9oUQHaJ3&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/21a4462309f79052f0dea6120df3d7ca7acbd5dd"
+  ],
+  "十里龙槽": [
+    "https://bkimg.cdn.bcebos.com/pic/3b87e950352ac65c103896de79afa5119313b07e1c52"
+  ],
+  "水底冒烟": [
+    "https://bkimg.cdn.bcebos.com/pic/72f082025aafa40f4bfb637ceb3c144f78f0f736b340"
+  ],
+  "霓虹戏水": [
+    "https://bkimg.cdn.bcebos.com/pic/72f082025aafa40f4bfb637ceb3c144f78f0f736b340"
+  ],
+  "旱地行船": [
+    "https://bkimg.cdn.bcebos.com/pic/72f082025aafa40f4bfb637ceb3c144f78f0f736b340"
+  ],
+  "黄河冰桥": [
+    "https://bkimg.cdn.bcebos.com/pic/faedab64034f78f0f7369185e67a1d55b319ebc4b638"
   ],
   "法门寺": [
-    "https://ts2.mm.bing.net/th?id=OIP.DsvL5jzX3d43OvNdJuM0eAHaE8&pid=15.1&w=1024&h=768",
-    "https://pic3.zhimg.com/v2-59199f319dda1dbfb9e8f21cdf9e459a_r.jpg",
-    "https://pic1.zhimg.com/v2-f3b09df23b1f46adca4fa3213ea0f7d0_b.jpg"
+    "https://bkimg.cdn.bcebos.com/pic/8b82b9014a90f6038300ba6b3b12b31bb051ed6e",
+    "https://bkimg.cdn.bcebos.com/pic/9f510fb30f2442a767b3d5b0dc43ad4bd1130261",
+    "https://bkimg.cdn.bcebos.com/pic/8435e5dde71190ef759e22e7cc1b9d16fdfa60a4"
   ],
   "真身宝塔": [
-    "https://ts3.mm.bing.net/th?id=OIP.W3l-QyspKyBl__b0Hb8sUgHaFk&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/7c1ed21b0ef41bd5ad6e80110e8296cb39dbb7fd9784"
   ],
   "法门寺地宫": [
-    "https://ts4.mm.bing.net/th?id=OIP.WoD8ULVFMWV3OVmnQ-9cdwHaCe&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/6159252dd42a2834d2e964fd5db5c9ea14cebffd"
   ],
   "法门寺博物馆": [
-    "https://ts2.mm.bing.net/th?id=OIP.fXgFyXIhgWoD_k3fiqF4BgHaE7&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/d788d43f8794a4c23a155a130cf41bd5ad6e39d7"
   ],
   "合十舍利塔": [
-    "https://ts3.mm.bing.net/th?id=OIP.W8rWpQIIxiibBzBawViM-wHaE7&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/b21bb051f8198618d4f1c79147ed2e738bd4e675"
   ],
   "佛光大道": [
-    "https://ts1.mm.bing.net/th?id=OIP.jTY8hmw1FMu6hkEy-OIPuwHaFD&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/d1a20cf431adcbef9e88c23eaeaf2edda3cc9f4e"
+  ],
+  "佛指舍利": [
+    "https://bkimg.cdn.bcebos.com/pic/5202e5f253ecfd2cb17ec51a"
+  ],
+  "八重宝函": [
+    "https://bkimg.cdn.bcebos.com/pic/5366d0160924ab18461ad8de37fae6cd7a890bce"
+  ],
+  "捧真身菩萨": [
+    "https://bkimg.cdn.bcebos.com/pic/024f78f0f736afc3adc91745b419ebc4b64512cc"
+  ],
+  "法门寺文化景区": [
+    "https://bkimg.cdn.bcebos.com/pic/503d269759ee3d6d55fb27a9c54c7a224f4a20a47004"
   ],
   "大唐芙蓉园": [
-    "https://ts1.mm.bing.net/th?id=OIP.AmN5fsVc8zVdL1PCnVhUpQHaE6&pid=15.1&w=1024&h=768",
-    "https://tr-osdcp.qunarzz.com/tr-osd-tr-mapi/img/200d61cccdc5fe220eabf6c8b4fc123e.jpg_r_720x480x95_cbb0f1eb.jpg",
-    "https://tr-osdcp.qunarzz.com/tr-osd-tr-mapi/img/e776371f38f0bbdd581d577b1fc304b3.jpg_r_720x480x95_d76be368.jpg"
+    "https://bkimg.cdn.bcebos.com/pic/bd3eb13533fa828ba61e7daf3f445634970a304eec71",
+    "https://bkimg.cdn.bcebos.com/pic/bba1cd11728b4710b912d76b4c96d4fdfc0392458546",
+    "https://bkimg.cdn.bcebos.com/pic/b219ebc4b74543a98226a5b5654e9d82b9014a90be0b"
   ],
   "紫云楼": [
-    "https://ts1.mm.bing.net/th?id=OIP.UGg8li_zvCljA48l_WtWmwHaEq&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/bba1cd11728b47108c60426ecbcec3fdfd0323c0"
   ],
   "凤鸣九天剧院": [
-    "https://ts2.mm.bing.net/th?id=OIP.iXjPHkH5Szqs4qt02MOOLAHaEU&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/bd3eb13533fa828ba61e7daf3f445634970a304eec71"
   ],
   "唐市": [
-    "https://ts3.mm.bing.net/th?id=OIP._UstWJJoqCHmGLVM5EJDpAHaFI&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/bba1cd11728b4710b912d76b4c96d4fdfc0392458546"
   ],
   "仕女馆": [
-    "https://ts4.mm.bing.net/th?id=OIP.tH9BTmWjDkqWxKq0BGGC0AHaEK&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/359b033b5bb5c9ea43f2c54ddb39b6003af3b31f"
   ],
   "杏园": [
-    "https://ts1.mm.bing.net/th?id=OIP.RxS8XWRfeyPehKL1FIN8qAHaFS&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/a8014c086e061d954dffd7f87ff40ad163d9cab1"
+  ],
+  "御苑门": [
+    "https://bkimg.cdn.bcebos.com/pic/8b82b9014a90f60327a3070b3a12b31bb051ed6f"
+  ],
+  "望春阁": [
+    "https://bkimg.cdn.bcebos.com/pic/bba1cd11728b471083af4288c0cec3fdfd0323f5"
+  ],
+  "彩霞长廊": [
+    "https://bkimg.cdn.bcebos.com/pic/bd3eb13533fa828ba61e7daf3f445634970a304eec71"
+  ],
+  "陆羽茶社": [
+    "https://bkimg.cdn.bcebos.com/pic/bd3eb13533fa828ba61e7daf3f445634970a304eec71"
+  ],
+  "曲江胡店": [
+    "https://bkimg.cdn.bcebos.com/pic/bd3eb13533fa828ba61e7daf3f445634970a304eec71"
+  ],
+  "星宿墙": [
+    "https://bkimg.cdn.bcebos.com/pic/bd3eb13533fa828ba61e7daf3f445634970a304eec71"
   ],
   "乾陵": [
-    "https://ts2.mm.bing.net/th?id=OIP.XKDU-jDGWQ5PcwWYKoMWdQHaEY&pid=15.1&w=1024&h=768",
-    "https://pica.zhimg.com/v2-96e1bdd09fb51dc97f6441c1f2eb7a2c_720w.jpg?source=172ae18b",
-    "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/111744C2B139992D4A140C74916D608D.jpg"
+    "https://bkimg.cdn.bcebos.com/pic/f7246b600c338744ebf835a35353cef9d72a61590ae2",
+    "https://bkimg.cdn.bcebos.com/pic/0823dd54564e92588f7ef3919a82d158ccbf4e02"
   ],
   "无字碑": [
-    "https://ts3.mm.bing.net/th?id=OIP.NjGAftUUBifWfw7uN321sAHaEv&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/b3f6cea2025a7fbecaefd066"
   ],
   "司马道": [
-    "https://ts1.mm.bing.net/th?id=OIP.U5mltTJg7e2NlFeZzcrOZAHaCA&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/f7246b600c338744ebf835a35353cef9d72a61590ae2"
   ],
   "述圣记碑": [
-    "https://ts2.mm.bing.net/th?id=OIP.NpIkw6a8ZGXsxN604PaYJAHaKe&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/30adcbef76094b36ad6140f0a5cc7cd98d109d3f"
   ],
   "陪葬墓群": [
-    "https://ts2.mm.bing.net/th?id=OIP.ola0pFFtH1w2IGw5eQPmDAHaEb&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/42a98226cffc1e1739dff81a4790f603738de9bd"
+  ],
+  "六十一蕃臣像": [
+    "https://bkimg.cdn.bcebos.com/pic/91ef76c6a7efce1b9d1620023809e4deb48f8d54cff8"
+  ],
+  "乾陵博物馆": [
+    "https://bkimg.cdn.bcebos.com/pic/d1571724f8f4e017d507420d"
+  ],
+  "永泰公主墓": [
+    "https://bkimg.cdn.bcebos.com/pic/ae51f3deb48f8c54b4e59dd73c292df5e0fe7f17"
+  ],
+  "章怀太子墓": [
+    "https://bkimg.cdn.bcebos.com/pic/09fa513d269759ee3d6da0cd97a354166d224f4a7126"
+  ],
+  "懿德太子墓": [
+    "https://bkimg.cdn.bcebos.com/pic/b3fb43166d224f4a20a4bbd62aaf87529822730e7be7"
+  ],
+  "神道翁仲石马": [
+    "https://bkimg.cdn.bcebos.com/pic/b64543a98226cffc9956f9afbf014a90f603eaab"
   ],
   "黄帝陵": [
-    "https://ts4.mm.bing.net/th?id=OIP.EKl0ostWbLznrm8Hr0GhwwHaE8&pid=15.1&w=1024&h=768",
-    "https://n.sinaimg.cn/sinakd20230405s/214/w2048h1366/20230405/6840-b33981aa7812bb07623089446bcdf94b.jpg",
-    "https://zghdl.com.cn/imgs/index/newplatform.png"
+    "https://bkimg.cdn.bcebos.com/pic/8d5494eef01f3a292df5092e0d79ab315c6035a8d684",
+    "https://bkimg.cdn.bcebos.com/pic/ac6eddc451da81cbb6bdf6f15866d016092431b6",
+    "https://bkimg.cdn.bcebos.com/pic/ac4bd11373f08202013d2a424dfbfbedab641b1b"
   ],
   "黄帝陵冢": [
-    "https://ts4.mm.bing.net/th?id=OIP.EKl0ostWbLznrm8Hr0GhwwHaE8&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/00a827018cf503617aec2c1f"
   ],
   "轩辕庙": [
-    "https://ts2.mm.bing.net/th?id=OIP.1Vep-o-dmHPwsZ_XsO066gHaJX&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/2934349b033b5bb59ef6e1eb3dd3d539b600bc86"
+  ],
+  "黄帝手植柏": [
+    "https://bkimg.cdn.bcebos.com/pic/43a7d933c895d143ad4bfec7d0a895025aafa50fa985"
   ],
   "祭亭": [
-    "https://ts1.mm.bing.net/th?id=OIP.mxOfO8ffQJKcvz_xJLohkgHaC8&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/8d5494eef01f3a292df5092e0d79ab315c6035a8d684"
   ],
   "汉武仙台": [
-    "https://ts2.mm.bing.net/th?id=OIP.hEy5Yw9v2B1kx_CaMUseDAHaE7&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/d52a2834349b033b46e7f16315ce36d3d539bd1f"
+  ],
+  "人文初祖大殿": [
+    "https://bkimg.cdn.bcebos.com/pic/c995d143ad4bd113fb84dd385cafa40f4bfb056a"
+  ],
+  "碑亭": [
+    "https://bkimg.cdn.bcebos.com/pic/dbb44aed2e738bd40c10c97ba58b87d6277ff943"
+  ],
+  "轩辕殿": [
+    "https://bkimg.cdn.bcebos.com/pic/b219ebc4b74543a982268dd6bd439d82b9014a90bed7"
+  ],
+  "黄帝脚印石": [
+    "https://bkimg.cdn.bcebos.com/pic/8d5494eef01f3a292df5092e0d79ab315c6035a8d684"
+  ],
+  "印池": [
+    "https://bkimg.cdn.bcebos.com/pic/d0c8a786c9177f3e7a0d5d917bcf3bc79f3d5674"
+  ],
+  "轩辕桥": [
+    "https://bkimg.cdn.bcebos.com/pic/024f78f0f736afc37931285f0e40fcc4b74543a9b4ca"
+  ],
+  "龙尾道": [
+    "https://bkimg.cdn.bcebos.com/pic/0823dd54564e92586f846adf9182d158ccbf4e4b"
+  ],
+  "诚心亭": [
+    "https://bkimg.cdn.bcebos.com/pic/a583631eac824ea51ad5764f"
   ],
   "回民街": [
-    "https://ts1.mm.bing.net/th?id=OIP.ZvDN4mj9HunIvQgvBvWtqgHaFj&pid=15.1&w=1024&h=768",
-    "https://youimg1.c-ctrip.com/target/100j1d000001eb4d9156C.jpg",
-    "https://pic2.zhimg.com/v2-0865421dd926375dab4cba4877b1fe8b_r.jpg"
+    "https://bkimg.cdn.bcebos.com/pic/9358d109b3de9c82d1585fab97d9970a19d8bc3ee5c4",
+    "https://bkimg.cdn.bcebos.com/pic/faacb564ddf47ab7f6365427",
+    "https://bkimg.cdn.bcebos.com/pic/8694a4c27d1ed21b78a7434da86eddc451da3f2f"
   ],
   "北院门": [
-    "https://ts1.mm.bing.net/th?id=OIP.0KUV40RTtCfQxfLWLYM08gAAAA&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/960a304e251f95caace492cccf177f3e670952b2"
   ],
   "化觉巷清真大寺": [
-    "https://ts3.mm.bing.net/th?id=OIP.53qDoT-ueEN1f8hnR46gGwHaE8&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/9d82d158ccbf6c81c1cd7aabba3eb13532fa40fe"
   ],
   "西羊市与大皮院": [
-    "https://ts3.mm.bing.net/th?id=OIP.Etvn_f1uPZSETnGbetDuOQHaHa&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/bf096b63f6246b60f1f9ba38e5f81a4c500fa283"
+  ],
+  "化觉巷125号院落": [
+    "https://bkimg.cdn.bcebos.com/pic/9358d109b3de9c82d1585fab97d9970a19d8bc3ee5c4"
+  ],
+  "牛羊肉泡馍": [
+    "https://bkimg.cdn.bcebos.com/pic/3812b31bb051f8198618c10d21ed5ded2e738bd4497b"
+  ],
+  "高家大院": [
+    "https://bkimg.cdn.bcebos.com/pic/9e3df8dcd100baa1cd11be4b985eae12c8fcc2ce80a6"
   ],
   "永兴坊": [
-    "https://ts2.mm.bing.net/th?id=OIP.lpqfdDvaYGvkwwIr7Mc8lgAAAA&pid=15.1&w=1024&h=768",
-    "https://cbu01.alicdn.com/img/ibank/O1CN01boWdoi1dEwROExdQ1_!!2208584953705-0-cib.310x310.jpg",
-    "https://cbu01.alicdn.com/img/ibank/O1CN01Ctyzxv1NPRQsDoDZo_!!2214425351562-0-cib.jpg?__r__=1662358340632"
+    "https://bkimg.cdn.bcebos.com/pic/fd039245d688d43f87941afc8546c51b0ef41bd58d3e",
+    "https://bkimg.cdn.bcebos.com/pic/0b46f21fbe096b63f6245e5cf46b9044ebf81a4c063c",
+    "https://bkimg.cdn.bcebos.com/pic/5243fbf2b2119313b07e9ebc9d601bd7912397dd273c"
   ],
   "摔碗酒": [
-    "https://ts2.mm.bing.net/th?id=OIP.e1BAB494RLJlAY4xSsqZLwHaJ4&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923dd54a4d50402c609b3de9c82e35f"
   ],
   "华阴老腔": [
-    "https://ts2.mm.bing.net/th?id=OIP.wI2EGmrpjq_fbOnMhTzYZgHaHa&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/bd3eb13533fa828b61c84914f51f4134960a5a5a"
   ],
   "镜鉴广场": [
-    "https://ts4.mm.bing.net/th?id=OIP.EKaUoLtCIXa5NJL3LYqWCgHaE7&pid=15.1&w=1024&h=768"
+    "https://bkimg.cdn.bcebos.com/pic/9c16fdfaaf51f3deb48f0c686cb6e71f3a292df5d33c"
   ],
-  "永宁门": [
-    "https://bkimg.cdn.bcebos.com/pic/a5c27d1ed21b0ef41bd5b8697b9246da81cb39db90f4"
+  "唐108坊微缩景观": [
+    "https://bkimg.cdn.bcebos.com/pic/0b46f21fbe096b63f6245e5cf46b9044ebf81a4c063c"
+  ],
+  "座山照壁": [
+    "https://bkimg.cdn.bcebos.com/pic/5243fbf2b2119313b07e9ebc9d601bd7912397dd273c"
+  ],
+  "百家缘石凳": [
+    "https://bkimg.cdn.bcebos.com/pic/b3b7d0a20cf431adcbef1735b36ebbaf2edda3cc323c"
+  ],
+  "biang字口诀": [
+    "https://bkimg.cdn.bcebos.com/pic/0824ab18972bd40735fa36f183d189510fb30f24a33c"
+  ],
+  "108坊戏楼": [
+    "https://bkimg.cdn.bcebos.com/pic/314e251f95cad1c8a786612b87667009c93d70cffb3c"
+  ],
+  "魏征历史文化墙": [
+    "https://bkimg.cdn.bcebos.com/pic/fd039245d688d43f87941afc8546c51b0ef41bd58d3e"
+  ],
+  "陕西历史博物馆": [
+    "https://bkimg.cdn.bcebos.com/pic/2e2eb9389b504fc2d5628c438681f01190ef76c6c77b",
+    "https://bkimg.cdn.bcebos.com/pic/c75c10385343fbf2b2116c6dfb23dd8065380cd72175",
+    "https://bkimg.cdn.bcebos.com/pic/377adab44aed2e732ccaec238d01a18b87d6fa9a"
+  ],
+  "唐兽首玛瑙杯": [
+    "https://bkimg.cdn.bcebos.com/pic/7acb0a46f21fbe096b638a37db391b338744ebf807c4"
+  ],
+  "唐三彩骆驼载乐俑": [
+    "https://bkimg.cdn.bcebos.com/pic/8d5494eef01f3a292df5dc67d87dab315c6034a8d658"
+  ],
+  "战国杜虎符": [
+    "https://bkimg.cdn.bcebos.com/pic/8694a4c27d1ed21b048fa4eea76eddc451da3f72"
+  ],
+  "唐代壁画珍品展": [
+    "https://bkimg.cdn.bcebos.com/pic/2e2eb9389b504fc2d5628c438681f01190ef76c6c77b"
+  ],
+  "大唐遗宝何家村窖藏展": [
+    "https://bkimg.cdn.bcebos.com/pic/2e2eb9389b504fc2d5628c438681f01190ef76c6c77b"
+  ],
+  "陕西古代文明展": [
+    "https://bkimg.cdn.bcebos.com/pic/2e2eb9389b504fc2d5628c438681f01190ef76c6c77b"
+  ],
+  "大唐不夜城": [
+    "https://bkimg.cdn.bcebos.com/pic/b64543a98226cffc1e178de259595d90f603738dbc11",
+    "https://bkimg.cdn.bcebos.com/pic/2f738bd4b31c8701a18b9db6c727892f070828385110",
+    "https://bkimg.cdn.bcebos.com/pic/6f061d950a7b02087bf423b18281e5d3572c11df6210"
+  ],
+  "贞观广场": [
+    "https://bkimg.cdn.bcebos.com/pic/b64543a98226cffc1e178de259595d90f603738dbc11"
+  ],
+  "开元广场": [
+    "https://bkimg.cdn.bcebos.com/pic/eaf81a4c510fd9f9d72ad2e9a677c32a2834359b0ea2"
+  ],
+  "大雁塔南广场": [
+    "https://bkimg.cdn.bcebos.com/pic/b64543a98226cffc1e178de259595d90f603738dbc11"
+  ],
+  "万国来朝雕塑": [
+    "https://bkimg.cdn.bcebos.com/pic/b64543a98226cffc1e178de259595d90f603738dbc11"
+  ],
+  "贞观纪念碑": [
+    "https://bkimg.cdn.bcebos.com/pic/b64543a98226cffc1e178de259595d90f603738dbc11"
+  ],
+  "不倒翁表演": [
+    "https://bkimg.cdn.bcebos.com/pic/b64543a98226cffc1e178de259595d90f603738dbc11"
+  ],
+  "盛唐密盒": [
+    "https://bkimg.cdn.bcebos.com/pic/738b4710b912c8fcc3ce4e3edf548545d688d53f8bb3"
+  ],
+  "华清宫": [
+    "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb",
+    "https://bkimg.cdn.bcebos.com/pic/e7cd7b899e510fb360173255de33c895d0430ce1",
+    "https://bkimg.cdn.bcebos.com/pic/a8014c086e061d950a7be62a58ac1dd162d9f2d35cd2"
+  ],
+  "御汤遗址博物馆": [
+    "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb"
+  ],
+  "莲花汤": [
+    "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb"
+  ],
+  "海棠汤": [
+    "https://bkimg.cdn.bcebos.com/pic/e1fe9925bc315c6034a87241dbeddc1349540923d953"
+  ],
+  "飞霜殿": [
+    "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb"
+  ],
+  "朝元阁": [
+    "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb"
+  ],
+  "长生殿": [
+    "https://bkimg.cdn.bcebos.com/pic/9825bc315c6034a8ebe16f46ce134954082376f2"
+  ],
+  "梨园遗址": [
+    "https://bkimg.cdn.bcebos.com/pic/0823dd54564e9258107a66459282d158cdbf4ecb"
+  ],
+  "西安博物院": [
+    "https://bkimg.cdn.bcebos.com/pic/ac345982b2b7d0a20cf46f1032bc61094b36adaf2cb8",
+    "https://bkimg.cdn.bcebos.com/pic/4610b912c8fcc3cec3fd44be6b16c188d43f86948ab8",
+    "https://bkimg.cdn.bcebos.com/pic/203fb80e7bec54e736d14190406b8c504fc2d4623cbb"
+  ],
+  "文物展馆": [
+    "https://bkimg.cdn.bcebos.com/pic/ac345982b2b7d0a20cf46f1032bc61094b36adaf2cb8"
+  ],
+  "荐福寺古建筑群": [
+    "https://bkimg.cdn.bcebos.com/pic/ac345982b2b7d0a20cf46f1032bc61094b36adaf2cb8"
+  ],
+  "古都西安基本陈列": [
+    "https://bkimg.cdn.bcebos.com/pic/ac345982b2b7d0a20cf46f1032bc61094b36adaf2cb8"
+  ],
+  "宝相庄严造像展厅": [
+    "https://bkimg.cdn.bcebos.com/pic/ac345982b2b7d0a20cf46f1032bc61094b36adaf2cb8"
+  ],
+  "鎏金铜铺首": [
+    "https://bkimg.cdn.bcebos.com/pic/7a899e510fb30f2442a7d1e00ec2c643ad4bd013a583"
+  ],
+  "三彩腾空马": [
+    "https://bkimg.cdn.bcebos.com/pic/a71ea8d3fd1f4134970ab5f1334782cad1c8a686f0be"
+  ],
+  "小雁塔": [
+    "https://bkimg.cdn.bcebos.com/pic/4ec2d5628535e5dd7f417ada70c6a7efce1b6242",
+    "https://bkimg.cdn.bcebos.com/pic/509b9fcb0d3b27d253664f34",
+    "https://bkimg.cdn.bcebos.com/pic/0823dd54564e92585a10a00e9a82d158ccbf4e2d"
+  ],
+  "荐福寺": [
+    "https://bkimg.cdn.bcebos.com/pic/e4dde71190ef76c6de1ec4899516fdfaae516747"
+  ],
+  "雁塔晨钟": [
+    "https://bkimg.cdn.bcebos.com/pic/55e736d12f2eb9384f23e2d3d7628535e5dd6f41"
+  ],
+  "金代铁钟": [
+    "https://bkimg.cdn.bcebos.com/pic/4ec2d5628535e5dd7f417ada70c6a7efce1b6242"
+  ],
+  "唐尊胜幢": [
+    "https://bkimg.cdn.bcebos.com/pic/4ec2d5628535e5dd7f417ada70c6a7efce1b6242"
+  ],
+  "唐代石佛": [
+    "https://bkimg.cdn.bcebos.com/pic/4ec2d5628535e5dd7f417ada70c6a7efce1b6242"
+  ],
+  "钟楼": [
+    "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923963e06619458d109b3de495d",
+    "https://bkimg.cdn.bcebos.com/pic/78310a55b319ebc4113f13868426cffc1e17166d",
+    "https://bkimg.cdn.bcebos.com/pic/4a36acaf2edda3cc5e89dd3f07e93901213f92bb"
+  ],
+  "方形基座": [
+    "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923963e06619458d109b3de495d"
+  ],
+  "重檐三滴水攒尖顶": [
+    "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923963e06619458d109b3de495d"
+  ],
+  "景云钟": [
+    "https://bkimg.cdn.bcebos.com/pic/6609c93d70cf3bc79f3d37870959ada1cd11728bfc1c"
+  ],
+  "仿制景云钟": [
+    "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923963e06619458d109b3de495d"
+  ],
+  "钟楼碑刻": [
+    "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923963e06619458d109b3de495d"
+  ],
+  "晨钟仿古表演": [
+    "https://bkimg.cdn.bcebos.com/pic/8cb1cb1349540923963e06619458d109b3de495d"
+  ],
+  "鼓楼": [
+    "https://bkimg.cdn.bcebos.com/pic/2f738bd4b31c8701a18b28826c36892f070828385137",
+    "https://bkimg.cdn.bcebos.com/pic/c83d70cf3bc79f3d972f9d4dbca1cd11738b2984",
+    "https://bkimg.cdn.bcebos.com/pic/b3b7d0a20cf431ada8847f394d36acaf2edd985f"
+  ],
+  "鼓楼大鼓": [
+    "https://bkimg.cdn.bcebos.com/pic/2f738bd4b31c8701a18b28826c36892f070828385137"
+  ],
+  "文武盛地匾": [
+    "https://bkimg.cdn.bcebos.com/pic/314e251f95cad1c815ecc827793e6709c93d515e"
+  ],
+  "声闻于天匾": [
+    "https://bkimg.cdn.bcebos.com/pic/d53f8794a4c27d1e196c0fc41dd5ad6eddc43863"
+  ],
+  "鼓楼字画": [
+    "https://bkimg.cdn.bcebos.com/pic/b03533fa828ba61e0d77fb254734970a304e591a"
+  ],
+  "中国鼓文化展": [
+    "https://bkimg.cdn.bcebos.com/pic/2f738bd4b31c8701a18b28826c36892f070828385137"
+  ],
+  "晨钟暮鼓表演": [
+    "https://bkimg.cdn.bcebos.com/pic/2f738bd4b31c8701a18b28826c36892f070828385137"
+  ],
+  "书院门": [
+    "https://bkimg.cdn.bcebos.com/pic/86d6277f9e2f070800d9f7a4e124b899a801f2b2",
+    "https://bkimg.cdn.bcebos.com/pic/61183b2dfacf276e359bf7e4",
+    "https://bkimg.cdn.bcebos.com/pic/a0ca99d6d59d917506088b1a"
+  ],
+  "关中书院": [
+    "https://bkimg.cdn.bcebos.com/pic/d439b6003af33a870a1541ffc05c10385243b5df"
+  ],
+  "于右任故居纪念馆": [
+    "https://bkimg.cdn.bcebos.com/pic/86d6277f9e2f070800d9f7a4e124b899a801f2b2"
+  ],
+  "宝庆寺华塔": [
+    "https://bkimg.cdn.bcebos.com/pic/960a304e251f95cad1c81452255b683e6709c83df488"
+  ],
+  "书院门牌坊": [
+    "https://bkimg.cdn.bcebos.com/pic/61183b2dfacf276e359bf7e4"
+  ],
+  "文房四宝街区": [
+    "https://bkimg.cdn.bcebos.com/pic/a0ca99d6d59d917506088b1a"
+  ],
+  "碑林博物院": [
+    "https://bkimg.cdn.bcebos.com/pic/b3b7d0a20cf431adcbef2e244a63bbaf2edda3cc322b",
+    "https://bkimg.cdn.bcebos.com/pic/b3fb43166d224f4ae3fa329e0bf790529922d1d8"
+  ],
+  "开成石经": [
+    "https://bkimg.cdn.bcebos.com/pic/dbb44aed2e738bd4d99621afa08b87d6267ff9fd"
+  ],
+  "石台孝经": [
+    "https://bkimg.cdn.bcebos.com/pic/b3b7d0a20cf431adcbef2e244a63bbaf2edda3cc322b"
+  ],
+  "大秦景教流行中国碑": [
+    "https://bkimg.cdn.bcebos.com/pic/b812c8fcc3cec3fdfc03818d49dec33f8794a5c289b7"
+  ],
+  "颜勤礼碑": [
+    "https://bkimg.cdn.bcebos.com/pic/9213b07eca8065380cd72afb0381b644ad345882249c"
+  ],
+  "曹全碑": [
+    "https://bkimg.cdn.bcebos.com/pic/32fa828ba61ea8d3ce393150980a304e251f584e"
+  ],
+  "昭陵六骏石刻": [
+    "https://bkimg.cdn.bcebos.com/pic/c995d143ad4bd1134abf270555afa40f4bfb0592"
+  ],
+  "孔庙建筑群": [
+    "https://bkimg.cdn.bcebos.com/pic/b3b7d0a20cf431adcbef2e244a63bbaf2edda3cc322b"
+  ],
+  "大明宫国家遗址公园": [
+    "https://bkimg.cdn.bcebos.com/pic/96dda144ad345982b6b78c8902f431adcbef84ef",
+    "https://bkimg.cdn.bcebos.com/pic/9f2f070828381f30e924f25b1e495b086e061c955aa2"
+  ],
+  "含元殿遗址": [
+    "https://bkimg.cdn.bcebos.com/pic/96dda144ad345982b6b78c8902f431adcbef84ef"
+  ],
+  "麟德殿遗址": [
+    "https://bkimg.cdn.bcebos.com/pic/96dda144ad345982b6b78c8902f431adcbef84ef"
+  ],
+  "丹凤门": [
+    "https://bkimg.cdn.bcebos.com/pic/b21c8701a18b87d6277ff8d0915f3f381f30e82457fe"
+  ],
+  "玄武门": [
+    "https://bkimg.cdn.bcebos.com/pic/96dda144ad345982b6b78c8902f431adcbef84ef"
+  ],
+  "大明宫博物馆": [
+    "https://bkimg.cdn.bcebos.com/pic/96dda144ad345982b6b78c8902f431adcbef84ef"
+  ],
+  "太液池": [
+    "https://bkimg.cdn.bcebos.com/pic/c8177f3e6709c93d70cf3b7b3a60efdcd100bba1feb0"
+  ],
+  "三清殿遗址": [
+    "https://bkimg.cdn.bcebos.com/pic/96dda144ad345982b6b78c8902f431adcbef84ef"
+  ],
+  "灌汤包子": [
+    "https://bkimg.cdn.bcebos.com/pic/9358d109b3de9c82d1585fab97d9970a19d8bc3ee5c4"
   ]
 };
 

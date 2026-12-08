@@ -424,10 +424,10 @@
       images.forEach(function (src, index) {
         const slide = el('div', 'spot-slide');
         const image = document.createElement('img');
+        image.referrerPolicy = 'no-referrer';
+        image.loading = index === 0 ? 'eager' : 'lazy';
         image.src = src;
         image.alt = spot.name + ' 图片 ' + (index + 1);
-        image.loading = index === 0 ? 'eager' : 'lazy';
-        image.referrerPolicy = 'no-referrer';
         slide.appendChild(image);
         track.appendChild(slide);
       });
@@ -497,7 +497,7 @@
   }
 
   function buildChildren(spot) {
-    const limit = isMuseumSpot(spot) ? 20 : 10;
+    const limit = 20;
     const subspots = (spot.subspots || []).map(function (item) {
       return Object.assign({ type: 'spot' }, item);
     });
@@ -520,10 +520,10 @@
     if (src) {
       const slide = el('div', 'child-slide');
         const image = document.createElement('img');
+        image.referrerPolicy = 'no-referrer';
+        image.loading = 'lazy';
         image.src = src;
         image.alt = item.name + ' 介绍图';
-        image.loading = 'lazy';
-        image.referrerPolicy = 'no-referrer';
         slide.appendChild(image);
         figure.appendChild(slide);
 

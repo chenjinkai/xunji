@@ -164,6 +164,9 @@ function normalizeBkimg(url) {
   if (qIdx !== -1) u = u.slice(0, qIdx);
   const atIdx = u.indexOf('@');
   if (atIdx !== -1) u = u.slice(0, atIdx);
+  // /smart/ 缩略图路径形如 ...-bkimg-process,v_1,...,maxl_216,...，去掉后缀取原图
+  const smartIdx = u.indexOf('-bkimg-process,');
+  if (smartIdx !== -1) u = u.slice(0, smartIdx);
   if (u.indexOf('//') === 0) u = 'https:' + u;
   return u;
 }
@@ -324,17 +327,19 @@ function fetchImagesFor(names, failedList, countMap, inlineImages) {
       const count = (countMap && countMap[name]) || 1;
       const inline = ((inlineImages && inlineImages[name]) || [])
         .map(normalizeBkimg).filter(isBkimgUrl);
-      let cardPromise = Promise.resolve(null);
-      if (inline.length < count) {
-        cardPromise = fetchBaikeCardImage(name).catch(function (error) { return { error: error }; });
-      }
-      return cardPromise.then(function (card) {
-        const candidates = inline.concat(card && card.length ? card.map(function (c) { return c.url; }) : []);
-        return verifyImageUrls(candidates, count).then(function (urls) {
-          if (!urls.length) throw (card && card.error) || new Error('「' + name + '」在百度百科未找到可用图片');
-          map[name] = urls;
-          console.error('  [图] ' + name + ' -> ' + urls.length + ' 张');
+      return verifyImageUrls(inline, count).then(function (urls) {
+        if (urls.length >= count) return urls;
+        // 内联图片不足或全部失效时，用百度百科词条卡片主图补齐
+        return fetchBaikeCardImage(name).then(function (card) {
+          return verifyImageUrls(urls.concat(card.map(function (c) { return c.url; })), count);
+        }).catch(function (error) {
+          if (urls.length) return urls;
+          throw error;
         });
+      }).then(function (urls) {
+        if (!urls.length) throw new Error('「' + name + '」在百度百科未找到可用图片');
+        map[name] = urls;
+        console.error('  [图] ' + name + ' -> ' + urls.length + ' 张');
       }).catch(function (error) {
         failedList.push(name);
         console.error('  [图] ' + name + ' -> 失败（' + error.message + '）');
