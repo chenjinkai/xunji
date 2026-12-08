@@ -1,13 +1,19 @@
 ---
 name: destination-spot-list
-description: 按目的地（中文名、id 或 pinyin，如南京/nanjing、西安/xian）从网上爬取知名景点列表与景点/看点数据：景点合并进对应数据文件（如 xian.js）的 spots 数组（自动补齐 id/简介），看点合并进景点 relics 数组，图片写入自动块 spotImages 映射并注入 spots 与看点。当用户询问某目的地有哪些知名景点、景点索引，或需要更新景点/看点数据与图片时使用本技能。
+description: 按目的地（中文名、id 或 pinyin，如南京/nanjing、西安/xian）从网上爬取知名景点列表与景点/看点数据：景点合并进对应数据文件（如 xian.js）的 spots 数组（自动补齐 id/简介），看点合并进景点 relics 数组，图片从百度百科取（景点多张轮播、看点单图）写入自动块 spotImages 映射并注入 spots 与看点。当用户询问某目的地有哪些知名景点、景点索引，或需要更新景点/看点数据与图片时使用本技能。
 ---
 
 # 目的地景点列表（Destination Spot List）
 
 ## 概述
 
-从网络搜索结果爬取指定目的地的知名景点（名称 + 一句话简介），合并进对应目的地数据文件（如 `xian.js`）的 `spots` 数组；同时爬取各景点的主要看点（小景点与文物）名称，合并进景点的 `relics` 数组；并从必应图片搜索为景点和看点爬取图片。已收录的景点/看点自动跳过，新增景点自动补齐 `id`、`intro`、`location` 等字段，新增看点生成 `{name, tags, desc}`，保证网页景点索引、详情页和看点卡片可用。
+从网络搜索结果爬取指定目的地的知名景点（名称 + 一句话简介），合并进对应目的地数据文件（如 `xian.js`）的 `spots` 数组；同时爬取各景点的主要看点（小景点与文物）名称，合并进景点的 `relics` 数组；并为景点和看点从百度百科取图片。已收录的景点/看点自动跳过，新增景点自动补齐 `id`、`intro`、`location` 等字段，新增看点生成 `{name, tags, desc}`，保证网页景点索引、详情页和看点卡片可用。
+
+图片规则：
+
+- **图片来源只有百度百科**（词条页 + 词条卡片 API），全部为 `bkimg.cdn.bcebos.com` 直链，经 HEAD 校验（2xx 且 content-type 为 image）后才写入，失效/坏链自动剔除。
+- **景点**：最多 3 张，详情页轮播展示；**看点**：只取 1 张，卡片单图显示，不轮播。
+- **择优**：内联传入的 URL 顺序即词条页出现顺序（主图在前）；校验失败自动剔除，并可用卡片 API 主图补齐。
 
 ## 使用场景
 
@@ -38,7 +44,7 @@ node <skill目录>/scripts/list_spots.js
 
 ### 步骤 3：合并景点与图片到数据文件
 
-把爬取结果以 `|` 分隔传给脚本（合并景点时会自动为每个新景点抓图）：
+把爬取结果以 `|` 分隔传给脚本（合并景点时会自动为每个新景点调卡片 API 抓主图 1 张；需要轮播多张时再按步骤 5 主路径补）：
 
 ```bash
 node <skill目录>/scripts/list_spots.js 西安 --spots "秦始皇兵马俑博物馆::被誉为世界第八大奇迹。|大雁塔::玄奘译经藏经之所。"
@@ -73,32 +79,48 @@ node <skill目录>/scripts/list_spots.js 西安 --points-all
 看点行为说明：
 
 - 新增看点生成 `{name, tags: [], desc}` 写入自动块，并注入匹配名称景点的 `relics` 数组；已收录看点（名称互相包含）自动跳过。
-- 新增看点自动抓图（与景点图片同一映射，无需再单独执行）。
+- 新增看点自动抓图（单图，与景点图片同一映射，无需再单独执行）。
 - 脚本自动爬取来自搜索结果标题，质量有限（可能混入文章标题）；优先使用 WebFetch 内联格式。
 - 自动块重建时保留历史新增的看点，幂等。
 
-### 步骤 5：单独为景点/看点补图
+### 步骤 5：为景点/看点抓取百度百科图片
+
+**主路径（景点多张轮播）：WebFetch 抓词条页 → 内联传 bkimg 直链**
+
+1. 用 WebFetch 抓取百度百科词条页，URL：`https://baike.baidu.com/item/<名称>`（名称需 URL 编码；名称为词条名，可与数据中条目名不同），提示词要求：
+
+   - 「列出页面中所有 bkimg.cdn.bcebos.com 开头的图片 URL，每行一个原样输出，最多 6 个」
+
+2. 把结果以 `名称::url1,url2|名称2::url1,url2` 格式传给脚本（`::` 后为 WebFetch 爬到的直链，逗号分隔，可多张）：
 
 ```bash
-# 为指定名称（景点或看点）抓图
-node <skill目录>/scripts/list_spots.js 西安 --images "跪射俑|铜车马"
+node <skill目录>/scripts/list_spots.js 西安 --images "西安城墙::https://bkimg.cdn.bcebos.com/pic/aaa,https://bkimg.cdn.bcebos.com/pic/bbb"
+```
 
-# 为目的地全部景点与看点抓图（请求数量大，谨慎使用）
+**兜底（脚本自动）：词条卡片 API 主图，仅 1 张**
+
+```bash
+# 为指定名称（景点或看点）抓图；不带 :: 直链时脚本自动调百度百科词条卡片 API 取主图
+node <skill目录>/scripts/list_spots.js 西安 --images "永宁门|铜车马"
+
+# 为目的地全部景点与看点抓图（请求数量大，谨慎使用；仅卡片 API 主图，单张）
 node <skill目录>/scripts/list_spots.js 西安 --images-all
 
 # 已有图片的名称默认跳过，强制重抓加 --refetch
 node <skill目录>/scripts/list_spots.js 西安 --images "秦陵铜剑" --refetch
 
 # 只预览不写文件 / JSON 输出
-node <skill目录>/scripts/list_spots.js 西安 --images "跪射俑" --no-write
-node <skill目录>/scripts/list_spots.js 西安 --images "跪射俑" --json
+node <skill目录>/scripts/list_spots.js 西安 --images "永宁门" --no-write
+node <skill目录>/scripts/list_spots.js 西安 --images "永宁门" --json
 ```
 
 脚本行为说明：
 
-- 图片来源为必应图片搜索（`cn.bing.com/images/search`），每个名称取 3 张：第 1 张为必应 CDN 缩略图（`ts*.mm.bing.net`，稳定必显），后 2 张为验证过可加载的原图直链（HEAD 校验 content-type 为 image）。
+- 图片来源只有百度百科。脚本直接抓词条页会被反爬拦截（HTTP 403），多图必须经 WebFetch 主路径；脚本自身只能调词条卡片 API（`BaikeLemmaCardApi`）拿到主图 1 张作兜底。
+- 抓图张数自动判定：名称匹配数据中某景点的看点/小景点 → 1 张（单图）；其余（景点）→ 最多 3 张（轮播）。内联直链不足时用卡片 API 主图补齐。
+- 择优与校验：内联 URL 顺序即词条页出现顺序（主图在前）；每张直链 HEAD 校验（2xx 且 content-type 为 image）后写入，失效/坏链剔除并补齐；非 bkimg 域名的 URL 一律忽略；URL 中的缩放/裁剪参数（`?x-bce-process`、`@...`）自动去掉，存原图直链。
 - 图片以 `spotImages` 映射（名称 → URL 数组）写入数据文件末尾的自动块，并通过注入代码赋给匹配名称的 `spot.images` / 看点 `item.images`；页面轮播与看点卡片即可显示。
-- 已有图片的名称默认跳过；`--refetch` 强制重抓。
+- 已有图片的名称默认跳过；`--refetch` 强制重抓；自动块重建时历史景点保留多张、历史看点只保留 1 张。
 - 新增景点自动生成 `id`（取景点名）、`intro`（爬取的一句话简介，缺省为占位文案）等字段；已收录景点（名称/别名互相包含）跳过。
 - 自动块由标记注释包裹，幂等：重复运行会先移除旧块再重建，不会累积。
 - 若当前环境 `node` 不在 PATH 中，可使用 WorkBuddy 安装的 Node 绝对路径。
@@ -106,10 +128,10 @@ node <skill目录>/scripts/list_spots.js 西安 --images "跪射俑" --json
 ### 步骤 6：呈现结果与验证
 
 - 脚本输出新增景点清单、看点新增明细、抓图成功/失败明细；把结果告知用户。
-- 提醒用户强刷网页（`Ctrl+F5`）查看新增景点、看点与图片。
+- 数据文件（网页数据）更新后，网页端自动生效（景点详情页轮播、看点卡片单图渲染逻辑已在 `app.js` 实现，无需改动网页代码）；提醒用户强刷网页（`Ctrl+F5`）查看。
 - 用户需要为新增景点生成完整介绍与看点数据时，调用 `spot-intro-generator`。
 
 ## 资源
 
 - `scripts/list_spots.js`：景点/看点合并与图片抓取脚本，目的地映射来自根目录 `destinations.js`。
-- 数据源：搜狗搜索结果页（景点/看点列表）、必应图片搜索（图片直链）。
+- 数据源：搜狗搜索结果页（景点/看点列表）；百度百科词条页（经 WebFetch 抓图片直链）与词条卡片 API（脚本兜底主图）。

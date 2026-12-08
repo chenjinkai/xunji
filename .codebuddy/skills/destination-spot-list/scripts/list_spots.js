@@ -5,10 +5,11 @@
 //   node list_spots.js [目的地] --spots "名称::简介|..." [--no-write]     合并景点（自动为其抓图）
 //   node list_spots.js [目的地] --points "景点1|景点2" [--no-write]       爬取指定景点的主要看点并合并（自动为其抓图）
 //   node list_spots.js [目的地] --points-all [--no-write]                爬取全部景点的主要看点并合并
-//   node list_spots.js [目的地] --images "名称1|名称2" [--no-write]       为指定景点/看点抓图
-//   node list_spots.js [目的地] --images-all [--no-write]                为全部景点与看点抓图
+//   node list_spots.js [目的地] --images "名称1::url1,url2|名称2" [--no-write]  为指定景点/看点抓图（::后为 Agent 经 WebFetch 从词条页爬到的 bkimg 直链，可多张）
+//   node list_spots.js [目的地] --images-all [--no-write]                为全部景点与看点抓图（仅卡片 API 主图，单张）
 //   --json JSON 输出
-// 景点来源：搜狗搜索结果页；看点来源：搜狗搜索「<景点> 主要看点」；图片来源：必应图片搜索。
+// 景点来源：搜狗搜索结果页；看点来源：搜狗搜索「<景点> 主要看点」；图片来源：百度百科（词条卡片 API 主图兜底 + Agent 经 WebFetch 抓词条页多图），bkimg 直链。
+// 景点取多张（最多 3 张，详情页轮播）；看点只取 1 张（卡片单图，不轮播）。
 // 写入数据文件末尾的自动块（spots.push + relics 注入 + spotImages 映射 + 注入代码），幂等。
 // 目的地可用中文名、id 或 pinyin。
 
@@ -81,9 +82,16 @@ function normalizeSpots(rawList) {
   return spots;
 }
 
-function requestPage(url) {
+function requestPage(url, redirectsLeft) {
+  const maxRedirects = redirectsLeft === undefined ? 3 : redirectsLeft;
   return new Promise(function (resolve, reject) {
-    const req = https.get(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'zh-CN,zh;q=0.9' }, timeout: 20000 }, function (res) {
+    const mod = url.indexOf('https://') === 0 ? https : http;
+    const req = mod.get(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'zh-CN,zh;q=0.9' }, timeout: 20000 }, function (res) {
+      if ([301, 302, 303, 307, 308].indexOf(res.statusCode) !== -1 && res.headers.location && maxRedirects > 0) {
+        res.resume();
+        requestPage(new URL(res.headers.location, url).toString(), maxRedirects - 1).then(resolve, reject);
+        return;
+      }
       if (res.statusCode !== 200) { res.resume(); reject(new Error('网页请求失败，HTTP ' + res.statusCode)); return; }
       let body = '';
       res.setEncoding('utf8');
@@ -128,7 +136,7 @@ function fetchPointsFromWeb(spotName) {
     });
 }
 
-// 从必应图片搜索爬取某名称的图片直链，并验证可加载
+// 从百度百科取图片直链（唯一图片来源），并验证可加载
 function checkImageUrl(url) {
   return new Promise(function (resolve) {
     try {
@@ -137,7 +145,8 @@ function checkImageUrl(url) {
       const req = mod.request({ hostname: u.hostname, path: u.pathname + u.search, method: 'HEAD', headers: { 'User-Agent': UA }, timeout: 8000 }, function (res) {
         const type = String(res.headers['content-type'] || '');
         res.resume();
-        resolve(res.statusCode >= 200 && res.statusCode < 400 && (!type || type.indexOf('image') === 0));
+        // bkimg 对失效图片返回 302 且无 content-type，必须 2xx 且为图片类型才可信
+        resolve(res.statusCode >= 200 && res.statusCode < 300 && type.indexOf('image') === 0);
       });
       req.on('timeout', function () { req.destroy(); resolve(false); });
       req.on('error', function () { resolve(false); });
@@ -148,41 +157,49 @@ function checkImageUrl(url) {
 
 function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
 
-function fetchImages(name, wanted) {
-  const count = wanted || 3;
-  return requestPage('https://cn.bing.com/images/search?q=' + encodeURIComponent(name)).then(function (body) {
-    const metas = body.match(/m="({[^"]+)}"/g) || [];
-    const candidates = [];
-    let thumb = '';
-    const seenUrl = new Set();
-    metas.forEach(function (raw) {
-      try {
-        const data = JSON.parse(decodeEntities(raw.slice(3, -1)));
-        if (!thumb && data.turl) {
-          thumb = data.turl + (data.turl.indexOf('?') === -1 ? '?' : '&') + 'w=1024&h=768';
-        }
-        if (data.murl && !seenUrl.has(data.murl) && (!data.w || Number(data.w) >= 300) && (!data.h || Number(data.h) >= 200)) {
-          seenUrl.add(data.murl);
-          candidates.push(data.murl);
-        }
-      } catch (error) { /* 跳过解析失败的条目 */ }
-    });
-    const verified = [];
-    let idx = 0;
-    function next() {
-      if (verified.length >= count - 1 || idx >= candidates.length) return Promise.resolve(verified);
-      const url = candidates[idx++];
-      return checkImageUrl(url).then(function (ok) {
-        if (ok) verified.push(url);
-        return sleep(120).then(next);
-      });
-    }
-    return next().then(function (result) {
-      const urls = thumb ? [thumb].concat(result) : result;
-      if (!urls.length) throw new Error('「' + name + '」未找到可用图片');
-      return urls.slice(0, count);
-    });
+// 归一化 bkimg 图片 URL：去掉缩放/裁剪参数，统一 https
+function normalizeBkimg(url) {
+  let u = decodeEntities(String(url).trim());
+  const qIdx = u.indexOf('?x-bce-process');
+  if (qIdx !== -1) u = u.slice(0, qIdx);
+  const atIdx = u.indexOf('@');
+  if (atIdx !== -1) u = u.slice(0, atIdx);
+  if (u.indexOf('//') === 0) u = 'https:' + u;
+  return u;
+}
+
+function isBkimgUrl(url) {
+  return url.indexOf('https://bkimg.cdn.bcebos.com/') === 0 || url.indexOf('http://bkimg.cdn.bcebos.com/') === 0;
+}
+
+// 兜底：从百度百科词条卡片 API 取主图（词条页有反爬，脚本不可直接抓，只拿 1 张）
+function fetchBaikeCardImage(name) {
+  const api = 'https://baike.baidu.com/api/openapi/BaikeLemmaCardApi?scope=103&format=json&appid=379020&bk_key=' + encodeURIComponent(name) + '&bk_length=600';
+  return requestPage(api).then(function (body) {
+    let data;
+    try { data = JSON.parse(body); } catch (error) { throw new Error('「' + name + '」词条卡片 API 解析失败'); }
+    if (!data || (!data.image && data.status !== 0)) throw new Error('「' + name + '」未找到百度百科词条');
+    if (!data.image) throw new Error('「' + name + '」的百度百科词条无主图');
+    return [{ url: normalizeBkimg(data.image), width: Number(data.imageWidth) || 0, height: Number(data.imageHeight) || 0 }];
   });
+}
+
+// 依序验证候选图片（择优：内联传入顺序 = 词条页出现顺序，主图在前），返回前 count 张可加载直链
+function verifyImageUrls(candidates, count) {
+  const verified = [];
+  const seen = new Set();
+  let idx = 0;
+  function next() {
+    if (verified.length >= count || idx >= candidates.length) return Promise.resolve(verified);
+    const url = candidates[idx++];
+    if (seen.has(url)) return next();
+    seen.add(url);
+    return checkImageUrl(url).then(function (ok) {
+      if (ok) verified.push(url);
+      return sleep(120).then(next);
+    });
+  }
+  return next();
 }
 
 // 已收录判断：名称/别名完全相等或互相包含（长度≥2 的子串）
@@ -205,12 +222,13 @@ function makeId(name, usedIds) {
 }
 
 // 收集数据里已有的图片映射（名称 -> images），用于重建自动块时不丢失历史数据
+// 景点保留多张（轮播），看点/小景点只保留 1 张（单图）
 function collectImageMap(data) {
   const map = {};
   (data.spots || []).forEach(function (spot) {
     if (Array.isArray(spot.images) && spot.images.length) map[spot.name] = spot.images.slice(0, 3);
     (spot.subspots || []).concat(spot.relics || []).forEach(function (item) {
-      if (Array.isArray(item.images) && item.images.length && !map[item.name]) map[item.name] = item.images.slice(0, 3);
+      if (Array.isArray(item.images) && item.images.length && !map[item.name]) map[item.name] = item.images.slice(0, 1);
     });
   });
   return map;
@@ -297,14 +315,26 @@ function updateDataFile(dest, additions, imageMap, relicsBySpot) {
   return filePath;
 }
 
-// 为一批名称抓图，输出映射与进度
-function fetchImagesFor(names, failedList) {
+// 为一批名称抓图（景点多张轮播、看点单图），输出映射与进度
+// 优先使用 Agent 经 WebFetch 从词条页内联传入的 bkimg 直链（可多张），不足时用词条卡片 API 主图补齐
+function fetchImagesFor(names, failedList, countMap, inlineImages) {
   const map = {};
   return names.reduce(function (chain, name) {
     return chain.then(function () {
-      return fetchImages(name, 3).then(function (urls) {
-        map[name] = urls;
-        console.error('  [图] ' + name + ' -> ' + urls.length + ' 张');
+      const count = (countMap && countMap[name]) || 1;
+      const inline = ((inlineImages && inlineImages[name]) || [])
+        .map(normalizeBkimg).filter(isBkimgUrl);
+      let cardPromise = Promise.resolve(null);
+      if (inline.length < count) {
+        cardPromise = fetchBaikeCardImage(name).catch(function (error) { return { error: error }; });
+      }
+      return cardPromise.then(function (card) {
+        const candidates = inline.concat(card && card.length ? card.map(function (c) { return c.url; }) : []);
+        return verifyImageUrls(candidates, count).then(function (urls) {
+          if (!urls.length) throw (card && card.error) || new Error('「' + name + '」在百度百科未找到可用图片');
+          map[name] = urls;
+          console.error('  [图] ' + name + ' -> ' + urls.length + ' 张');
+        });
       }).catch(function (error) {
         failedList.push(name);
         console.error('  [图] ' + name + ' -> 失败（' + error.message + '）');
@@ -321,6 +351,13 @@ function allNames(data) {
     (spot.subspots || []).concat(spot.relics || []).forEach(function (item) { names.push(item.name); });
   });
   return names;
+}
+
+// 名称是否为某景点的看点/小景点（决定抓图张数：看点单图，其余多张）
+function isRelicName(data, name) {
+  return (data.spots || []).some(function (spot) {
+    return (spot.subspots || []).concat(spot.relics || []).some(function (item) { return item.name === name; });
+  });
 }
 
 const rawArgs = process.argv.slice(2);
@@ -421,6 +458,20 @@ function parsePointsArg(value) {
   return { names: names, inline: inline };
 }
 
+// 解析 --images 参数：支持「名称」或「名称::url1,url2」（Agent 用 WebFetch 从词条页爬到 bkimg 直链后传入）
+function parseImagesArg(value) {
+  const names = [];
+  const inline = {};
+  String(value || '').split('|').map(function (s) { return s.trim(); }).filter(Boolean).forEach(function (seg) {
+    const sep = seg.indexOf('::');
+    if (sep === -1) { names.push(seg); return; }
+    const name = seg.slice(0, sep).trim();
+    const urls = seg.slice(sep + 2).split(/[\s,]+/).map(function (u) { return u.trim(); }).filter(Boolean);
+    if (name && urls.length) { inline[name] = urls; names.push(name); }
+  });
+  return { names: names, inline: inline };
+}
+
 // 爬取/接收一批景点的主要看点，返回 { spotName: [relic 对象] }（跳过已收录看点）
 function fetchPointsFor(spots, spotNames, inlinePoints, relicsBySpot, failedList) {
   return spotNames.reduce(function (chain, spotName) {
@@ -485,6 +536,7 @@ function run(dest, spotsSource) {
   // --points 值支持「景点名::看点1、看点2=简介」格式（Agent 用 WebFetch 爬取后传入，优先使用）
   const relicsBySpot = {};
   const pointsFailed = [];
+  let inlineImages = {};
   let pointsInline = null;
   let pointsTargets = [];
   if (pointsAll) {
@@ -501,20 +553,25 @@ function run(dest, spotsSource) {
     : Promise.resolve();
 
   return pointsChain.then(function () {
-    // 抓图目标：新增景点 + 新增看点 + --images 指定名称 + --images-all 全量（跳过已有图片的）
+    // 抓图目标：新增景点（多张轮播，最多 3 张）+ 新增看点（单图）+ --images 指定名称 + --images-all 全量（跳过已有图片的）
     let targets = [];
-    additions.forEach(function (sp) { targets.push(sp.name); });
+    const countMap = {};
+    additions.forEach(function (sp) {
+      if (targets.indexOf(sp.name) === -1) targets.push(sp.name);
+      countMap[sp.name] = 3;
+    });
     Object.keys(relicsBySpot).forEach(function (spotName) {
       relicsBySpot[spotName].forEach(function (item) {
         if (targets.indexOf(item.name) === -1) targets.push(item.name);
+        countMap[item.name] = 1;
       });
     });
     if (imagesAll || imageNamesArg) {
       const current = loadJsText(fs.readFileSync(path.join(ROOT, dest.file), 'utf8'), dest.file);
       const data = current.DESTINATION_DATA[dest.id];
-      const requested = imagesAll ? allNames(data) : imageNamesArg.split('|').map(function (s) { return s.trim(); }).filter(Boolean);
+      const parsedImages = parseImagesArg(imageNamesArg);
+      const requested = imagesAll ? allNames(data) : parsedImages.names.filter(function (name, i) { return parsedImages.names.indexOf(name) === i; });
       requested.forEach(function (name) {
-        if (targets.indexOf(name) !== -1) return;
         let has = false;
         if (!refetch) {
           (data.spots || []).forEach(function (spot) {
@@ -524,12 +581,15 @@ function run(dest, spotsSource) {
             });
           });
         }
-        if (!has) targets.push(name);
+        if (has) return;
+        if (targets.indexOf(name) === -1) targets.push(name);
+        if (!countMap[name]) countMap[name] = isRelicName(data, name) ? 1 : 3;
       });
+      inlineImages = parsedImages.inline;
     }
 
     const failed = [];
-    return fetchImagesFor(targets, failed).then(function (imageMap) {
+    return fetchImagesFor(targets, failed, countMap, inlineImages).then(function (imageMap) {
       let writtenFile = null;
       if (!noWrite) writtenFile = updateDataFile(dest, additions, imageMap, relicsBySpot);
 

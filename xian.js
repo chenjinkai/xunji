@@ -1059,19 +1059,25 @@ window.DESTINATION_DATA.xian.spots.push(
 
 window.DESTINATION_DATA.xian.spotImages = {
   "跪射俑": [
-    "https://img.redocn.com/sheying/20160728/guishebeimian_6784513.jpg",
-    "https://n.sinaimg.cn/sinakd20113/300/w1080h1620/20200609/5e9f-iuvaazn4543185.jpg",
-    "https://img1.qunarzz.com/travel/d6/1605/83/b666dfe56749c6f7.jpg"
+    "https://img.redocn.com/sheying/20160728/guishebeimian_6784513.jpg"
   ],
   "铜车马": [
-    "https://p9-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/e6fd96a5e5864e54b077fe26846b68a4.jpeg~tplv-a9rns2rl98-image_dld_watermark_1_5b.png?rcl=20251119052937CD030B1A9EE9090EE549&rk3s=8e244e95&rrcfp=ddbb2dc7&x-expires=2078861384&x-signature=34h%2BY9qRmVjUVccUBHFUBSQNy8M%3D",
-    "https://img12.360buyimg.com/n1/jfs/t1/7475/38/20402/44564/6387118fE78c3ec9e/88039d807935ef55.jpg",
-    "https://pic.ibaotu.com/21/05/25/paixin/pki49212.jpg!ww7002"
+    "https://p9-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/e6fd96a5e5864e54b077fe26846b68a4.jpeg~tplv-a9rns2rl98-image_dld_watermark_1_5b.png?rcl=20251119052937CD030B1A9EE9090EE549&rk3s=8e244e95&rrcfp=ddbb2dc7&x-expires=2078861384&x-signature=34h%2BY9qRmVjUVccUBHFUBSQNy8M%3D"
   ],
   "秦陵铜剑": [
-    "https://ts1.mm.bing.net/th?id=OIP.3O11ckvO5CzimkY2YOcY4QHaGh&pid=15.1&w=1024&h=768",
-    "https://n.sinaimg.cn/sinakd10101/118/w600h318/20220716/9279-9bc8c1f4f08d8a69a98112144d579e50.jpg",
-    "https://bkimg.cdn.bcebos.com/pic/b17eca8065380cd7912357813117ba345982b2b72b19"
+    "https://ts1.mm.bing.net/th?id=OIP.3O11ckvO5CzimkY2YOcY4QHaGh&pid=15.1&w=1024&h=768"
+  ],
+  "《大唐三藏圣教序》碑": [
+    "https://ts4.mm.bing.net/th?id=OIP.ml9-fg_ul6sGSlB3Rm7rtgHaPw&pid=15.1&w=1024&h=768"
+  ],
+  "释迦牟尼佛舍利": [
+    "https://ts2.mm.bing.net/th?id=OIP.hOC9C2ugOWzt5JFa6yJaLwHaLH&pid=15.1&w=1024&h=768"
+  ],
+  "永宁门城楼": [
+    "https://ts2.mm.bing.net/th?id=OIP.TBGWfeRnxA2TRtK66B1B6AHaEK&pid=15.1&w=1024&h=768"
+  ],
+  "西安钟楼": [
+    "https://ts3.mm.bing.net/th?id=OIP.vWyOVVi0vsb5_Rv0L_lyWwHaE7&pid=15.1&w=1024&h=768"
   ],
   "华山": [
     "https://ts2.mm.bing.net/th?id=OIP.WkfU_wmgWWip8hOU-8fG0QHaLG&pid=15.1&w=1024&h=768",
@@ -1079,19 +1085,13 @@ window.DESTINATION_DATA.xian.spotImages = {
     "https://pic.nximg.cn/file/20221115/21319742_132854594129_2.jpg"
   ],
   "长空栈道": [
-    "https://ts1.mm.bing.net/th?id=OIP.iRQghqeLaVLYuXypTKgPCQHaHa&pid=15.1&w=1024&h=768",
-    "https://pic2.zhimg.com/v2-6a3feb9ee907ae6e27c81c0ee81be614_r.jpg",
-    "https://n.sinaimg.cn/front/189/w600h389/20190114/qZpl-hrpcmqw7594688.jpg"
+    "https://ts1.mm.bing.net/th?id=OIP.iRQghqeLaVLYuXypTKgPCQHaHa&pid=15.1&w=1024&h=768"
   ],
   "鹞子翻身": [
-    "https://ts3.mm.bing.net/th?id=OIP.NGtW0StTVWcwAYmGz-TE0wHaHa&pid=15.1&w=1024&h=768",
-    "https://ss2.baidu.com/6ONYsjip0QIZ8tyhnq/it/u=1373955169,1325499550&fm=199&app=68&f=JPEG?w=750&h=750&s=D92000D7C06F86EF120CF9B403005001",
-    "https://b2b-material.cdn.bcebos.com/qNA5XIClwfnvtgs2mdFgOhAFQos.jpg?x-bce-process=image%2Fresize%2Cw_750%2Fformat%2Cf_auto%2Fquality%2Cq_90"
+    "https://ts3.mm.bing.net/th?id=OIP.NGtW0StTVWcwAYmGz-TE0wHaHa&pid=15.1&w=1024&h=768"
   ],
   "五峰": [
-    "https://ts1.mm.bing.net/th?id=OIP.FvYOvP_zVMhq1xHVsRF0xAHaEK&pid=15.1&w=1024&h=768",
-    "https://so1.360tres.com/t0165456518292505f7.jpg",
-    "https://bkimg.cdn.bcebos.com/pic/d058ccbf6c81800afc737ae4b13533fa838b4742?x-bce-process=image/format,f_auto/resize,m_lfit,limit_1,h_336"
+    "https://ts1.mm.bing.net/th?id=OIP.FvYOvP_zVMhq1xHVsRF0xAHaEK&pid=15.1&w=1024&h=768"
   ],
   "黄河壶口瀑布": [
     "https://ts2.mm.bing.net/th?id=OIP.IRgpscNE8E3y4PyVNlIw9wHaEX&pid=15.1&w=1024&h=768",
@@ -1099,18 +1099,13 @@ window.DESTINATION_DATA.xian.spotImages = {
     "https://bkimg.cdn.bcebos.com/pic/562c11dfa9ec8a1347a661f8f403918fa0ecc06d?x-bce-process=image/format,f_auto/resize,m_lfit,limit_1,h_960"
   ],
   "壶口四大奇观": [
-    "https://ts3.mm.bing.net/th?id=OIP.dC7SkCse_fqQL5XF332raAHaRh&pid=15.1&w=1024&h=768",
-    "https://n.sinaimg.cn/sinacn23/299/w564h1335/20180903/17da-hiqtcan6880257.jpg",
-    "https://pic.ibaotu.com/02/06/58/31Y888piCtN7.jpg-0.jpg!ww7006"
+    "https://ts3.mm.bing.net/th?id=OIP.dC7SkCse_fqQL5XF332raAHaRh&pid=15.1&w=1024&h=768"
   ],
   "孟门山": [
-    "https://ts3.mm.bing.net/th?id=OIP.C-ISJS0zIiEc5oieMSn8YwAAAA&pid=15.1&w=1024&h=768",
-    "https://cmsimg01.71360.com/data/u22737/public/201803/20180302/2018030209045183668.png",
-    "https://img2020.cnblogs.com/blog/1895108/202102/1895108-20210218103826287-986031947.png"
+    "https://ts3.mm.bing.net/th?id=OIP.C-ISJS0zIiEc5oieMSn8YwAAAA&pid=15.1&w=1024&h=768"
   ],
   "观瀑亭": [
-    "https://ts3.mm.bing.net/th?id=OIP._yBpEbH6AR9xo_Jntl9oUQHaJ3&pid=15.1&w=1024&h=768",
-    "https://pic.nximg.cn/file/20221106/24754837_163951271106_2.jpg"
+    "https://ts3.mm.bing.net/th?id=OIP._yBpEbH6AR9xo_Jntl9oUQHaJ3&pid=15.1&w=1024&h=768"
   ],
   "法门寺": [
     "https://ts2.mm.bing.net/th?id=OIP.DsvL5jzX3d43OvNdJuM0eAHaE8&pid=15.1&w=1024&h=768",
@@ -1118,28 +1113,19 @@ window.DESTINATION_DATA.xian.spotImages = {
     "https://pic1.zhimg.com/v2-f3b09df23b1f46adca4fa3213ea0f7d0_b.jpg"
   ],
   "真身宝塔": [
-    "https://ts3.mm.bing.net/th?id=OIP.W3l-QyspKyBl__b0Hb8sUgHaFk&pid=15.1&w=1024&h=768",
-    "https://imagepphcloud.thepaper.cn/pph/image/261/541/197.jpg",
-    "https://www.jxxyy.com.cn/UploadFile/upload/20220127014.jpg"
+    "https://ts3.mm.bing.net/th?id=OIP.W3l-QyspKyBl__b0Hb8sUgHaFk&pid=15.1&w=1024&h=768"
   ],
   "法门寺地宫": [
-    "https://ts4.mm.bing.net/th?id=OIP.WoD8ULVFMWV3OVmnQ-9cdwHaCe&pid=15.1&w=1024&h=768",
-    "https://iguopin-company.oss-cn-beijing.aliyuncs.com/134103185500409039/logo/20250211/134117221537417893.jpg",
-    "https://uploadfile.ltdcdn.com/uploadfilev2/image/0/16/222/2023-05/16842187347364.png?imageView2/1/w/720/h/511"
+    "https://ts4.mm.bing.net/th?id=OIP.WoD8ULVFMWV3OVmnQ-9cdwHaCe&pid=15.1&w=1024&h=768"
   ],
   "法门寺博物馆": [
-    "https://ts2.mm.bing.net/th?id=OIP.fXgFyXIhgWoD_k3fiqF4BgHaE7&pid=15.1&w=1024&h=768",
-    "https://pic.nximg.cn/file/20221113/12398452_110408758100_2.jpg"
+    "https://ts2.mm.bing.net/th?id=OIP.fXgFyXIhgWoD_k3fiqF4BgHaE7&pid=15.1&w=1024&h=768"
   ],
   "合十舍利塔": [
-    "https://ts3.mm.bing.net/th?id=OIP.W8rWpQIIxiibBzBawViM-wHaE7&pid=15.1&w=1024&h=768",
-    "https://pic.pngsucai.com/00/96/30/99d608c8d42e6f1a.webp",
-    "https://pic.pngsucai.com/01/16/48/ae808acadf832b63.webp"
+    "https://ts3.mm.bing.net/th?id=OIP.W8rWpQIIxiibBzBawViM-wHaE7&pid=15.1&w=1024&h=768"
   ],
   "佛光大道": [
-    "https://ts1.mm.bing.net/th?id=OIP.jTY8hmw1FMu6hkEy-OIPuwHaFD&pid=15.1&w=1024&h=768",
-    "https://x0.ifengimg.com/res/2022/1336285791521362913D5F2CFC0A099925F1440F_size3096_w2048_h1363.jpeg",
-    "https://zsrbapp.zsnews.cn/api-v2/storage/upload/20250908/pldRL7g1SKygKW1hbFEMUGdRSr8MVas1kFQCf0dw.jpg"
+    "https://ts1.mm.bing.net/th?id=OIP.jTY8hmw1FMu6hkEy-OIPuwHaFD&pid=15.1&w=1024&h=768"
   ],
   "大唐芙蓉园": [
     "https://ts1.mm.bing.net/th?id=OIP.AmN5fsVc8zVdL1PCnVhUpQHaE6&pid=15.1&w=1024&h=768",
@@ -1147,27 +1133,19 @@ window.DESTINATION_DATA.xian.spotImages = {
     "https://tr-osdcp.qunarzz.com/tr-osd-tr-mapi/img/e776371f38f0bbdd581d577b1fc304b3.jpg_r_720x480x95_d76be368.jpg"
   ],
   "紫云楼": [
-    "https://ts1.mm.bing.net/th?id=OIP.UGg8li_zvCljA48l_WtWmwHaEq&pid=15.1&w=1024&h=768",
-    "https://img.777ppt.com/mat_img/1471f8a8.jpg?x-oss-process=image/resize,w_1920,m_lfit/quality,q_80/interlace,1",
-    "https://img.777ppt.com/mat_img/a44ef68e.jpg?x-oss-process=image/resize,w_1920,m_lfit/quality,q_80/interlace,1"
+    "https://ts1.mm.bing.net/th?id=OIP.UGg8li_zvCljA48l_WtWmwHaEq&pid=15.1&w=1024&h=768"
   ],
   "凤鸣九天剧院": [
-    "https://ts2.mm.bing.net/th?id=OIP.iXjPHkH5Szqs4qt02MOOLAHaEU&pid=15.1&w=1024&h=768",
-    "https://p8.itc.cn/images01/20230605/e4e8ab754a7c4b86bc54745212fa6bc6.jpeg",
-    "https://puui.qpic.cn/vpic_cover/q0036u81543/q0036u81543_hz.jpg/1280"
+    "https://ts2.mm.bing.net/th?id=OIP.iXjPHkH5Szqs4qt02MOOLAHaEU&pid=15.1&w=1024&h=768"
   ],
   "唐市": [
-    "https://ts3.mm.bing.net/th?id=OIP._UstWJJoqCHmGLVM5EJDpAHaFI&pid=15.1&w=1024&h=768",
-    "https://pic1.zhimg.com/v2-6bbe8a7a6b3de16f8abcf6314c9be311_1440w.jpg?source=172ae18b",
-    "https://bkimg.cdn.bcebos.com/pic/f11f3a292df5e0fe9925c896573823a85edf8db1d456?x-bce-process=image/format,f_auto/resize,m_lfit,limit_1,h_693"
+    "https://ts3.mm.bing.net/th?id=OIP._UstWJJoqCHmGLVM5EJDpAHaFI&pid=15.1&w=1024&h=768"
   ],
   "仕女馆": [
     "https://ts4.mm.bing.net/th?id=OIP.tH9BTmWjDkqWxKq0BGGC0AHaEK&pid=15.1&w=1024&h=768"
   ],
   "杏园": [
-    "https://ts1.mm.bing.net/th?id=OIP.RxS8XWRfeyPehKL1FIN8qAHaFS&pid=15.1&w=1024&h=768",
-    "https://pic.nximg.cn/file/20241029/31514895_105559138109_2.jpg",
-    "https://k.sinaimg.cn/n/sinakd20117/160/w1440h1920/20240701/316c-b1e08c835b01879daf619b28136ea1a9.jpg/w700d1q75cms.jpg"
+    "https://ts1.mm.bing.net/th?id=OIP.RxS8XWRfeyPehKL1FIN8qAHaFS&pid=15.1&w=1024&h=768"
   ],
   "乾陵": [
     "https://ts2.mm.bing.net/th?id=OIP.XKDU-jDGWQ5PcwWYKoMWdQHaEY&pid=15.1&w=1024&h=768",
@@ -1175,24 +1153,16 @@ window.DESTINATION_DATA.xian.spotImages = {
     "https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/111744C2B139992D4A140C74916D608D.jpg"
   ],
   "无字碑": [
-    "https://ts3.mm.bing.net/th?id=OIP.NjGAftUUBifWfw7uN321sAHaEv&pid=15.1&w=1024&h=768",
-    "https://so1.360tres.com/t011e34dc2d427341c9.jpg",
-    "https://bkimg.cdn.bcebos.com/pic/962bd40735fae6cd6e8d5b9d06b30f2442a70f14?x-bce-process=image/format,f_auto/resize,m_lfit,limit_1,w_440"
+    "https://ts3.mm.bing.net/th?id=OIP.NjGAftUUBifWfw7uN321sAHaEv&pid=15.1&w=1024&h=768"
   ],
   "司马道": [
-    "https://ts1.mm.bing.net/th?id=OIP.U5mltTJg7e2NlFeZzcrOZAHaCA&pid=15.1&w=1024&h=768",
-    "https://imgbdb3.bendibao.com/szbdb/jt/202510/11/20251011135920_48424.png",
-    "https://imgbdb3.bendibao.com/szbdb/jt/202510/11/20251011173653_94656.png"
+    "https://ts1.mm.bing.net/th?id=OIP.U5mltTJg7e2NlFeZzcrOZAHaCA&pid=15.1&w=1024&h=768"
   ],
   "述圣记碑": [
-    "https://ts2.mm.bing.net/th?id=OIP.NpIkw6a8ZGXsxN604PaYJAHaKe&pid=15.1&w=1024&h=768",
-    "https://public.fxbaogao.com/report-image/2023/01/24/3542740-1.png?x-oss-process=image/crop,x_0,y_0,w_1980,h_2800/resize,p_60",
-    "https://blog-app-wt-smart-growth-release-1348738073.cos.ap-shanghai.myqcloud.com/landing-page-0d1822fe-8201-45b0-873c-f266340e7d1c.webp"
+    "https://ts2.mm.bing.net/th?id=OIP.NpIkw6a8ZGXsxN604PaYJAHaKe&pid=15.1&w=1024&h=768"
   ],
   "陪葬墓群": [
-    "https://ts2.mm.bing.net/th?id=OIP.ola0pFFtH1w2IGw5eQPmDAHaEb&pid=15.1&w=1024&h=768",
-    "https://img03.71360.com/w3/3mng0d/20241216/5a95b30097c30dbd426a27c150d397e4.png",
-    "https://cbu01.alicdn.com/img/ibank/2017/512/868/7595868215_1353046738.jpg"
+    "https://ts2.mm.bing.net/th?id=OIP.ola0pFFtH1w2IGw5eQPmDAHaEb&pid=15.1&w=1024&h=768"
   ],
   "黄帝陵": [
     "https://ts4.mm.bing.net/th?id=OIP.EKl0ostWbLznrm8Hr0GhwwHaE8&pid=15.1&w=1024&h=768",
@@ -1200,23 +1170,16 @@ window.DESTINATION_DATA.xian.spotImages = {
     "https://zghdl.com.cn/imgs/index/newplatform.png"
   ],
   "黄帝陵冢": [
-    "https://ts4.mm.bing.net/th?id=OIP.EKl0ostWbLznrm8Hr0GhwwHaE8&pid=15.1&w=1024&h=768",
-    "https://n.sinaimg.cn/sinakd20230405s/214/w2048h1366/20230405/6840-b33981aa7812bb07623089446bcdf94b.jpg",
-    "https://zghdl.com.cn/imgs/index/newplatform.png"
+    "https://ts4.mm.bing.net/th?id=OIP.EKl0ostWbLznrm8Hr0GhwwHaE8&pid=15.1&w=1024&h=768"
   ],
   "轩辕庙": [
-    "https://ts2.mm.bing.net/th?id=OIP.1Vep-o-dmHPwsZ_XsO066gHaJX&pid=15.1&w=1024&h=768",
-    "https://so1.360tres.com/t01687ee15cc77cbe15.png",
-    "https://pic.nximg.cn/file/20240530/25983393_024354670104_2.jpg"
+    "https://ts2.mm.bing.net/th?id=OIP.1Vep-o-dmHPwsZ_XsO066gHaJX&pid=15.1&w=1024&h=768"
   ],
   "祭亭": [
-    "https://ts1.mm.bing.net/th?id=OIP.mxOfO8ffQJKcvz_xJLohkgHaC8&pid=15.1&w=1024&h=768",
-    "https://res.klook.com/image/upload/fl_lossy.progressive,c_fill,f_auto,w_750,q_85/v1587553769/Hotel Voucher Vertical/hotel API/酒店默认.png",
-    "https://qny.smzdm.com/202311/16/6555e3c2daaf78359.png_e600.jpg"
+    "https://ts1.mm.bing.net/th?id=OIP.mxOfO8ffQJKcvz_xJLohkgHaC8&pid=15.1&w=1024&h=768"
   ],
   "汉武仙台": [
-    "https://ts2.mm.bing.net/th?id=OIP.hEy5Yw9v2B1kx_CaMUseDAHaE7&pid=15.1&w=1024&h=768",
-    "https://pic.nximg.cn/file/20230519/30889681_161640896100_2.jpg"
+    "https://ts2.mm.bing.net/th?id=OIP.hEy5Yw9v2B1kx_CaMUseDAHaE7&pid=15.1&w=1024&h=768"
   ],
   "回民街": [
     "https://ts1.mm.bing.net/th?id=OIP.ZvDN4mj9HunIvQgvBvWtqgHaFj&pid=15.1&w=1024&h=768",
@@ -1224,19 +1187,13 @@ window.DESTINATION_DATA.xian.spotImages = {
     "https://pic2.zhimg.com/v2-0865421dd926375dab4cba4877b1fe8b_r.jpg"
   ],
   "北院门": [
-    "https://ts1.mm.bing.net/th?id=OIP.0KUV40RTtCfQxfLWLYM08gAAAA&pid=15.1&w=1024&h=768",
-    "https://cbu01.alicdn.com/img/ibank/O1CN01Wk9AX31Ulbw0o3Uj4_!!2916592558-0-cib.310x310.jpg",
-    "https://cbu01.alicdn.com/img/ibank/O1CN01OoTwHj1dPvh3rA52I_!!2214234093729-0-cib.jpg"
+    "https://ts1.mm.bing.net/th?id=OIP.0KUV40RTtCfQxfLWLYM08gAAAA&pid=15.1&w=1024&h=768"
   ],
   "化觉巷清真大寺": [
-    "https://ts3.mm.bing.net/th?id=OIP.53qDoT-ueEN1f8hnR46gGwHaE8&pid=15.1&w=1024&h=768",
-    "https://p0.itc.cn/q_70/images01/20210928/382bf3d06ebe4f7f87dccded0b97019f.jpeg",
-    "https://pica.zhimg.com/v2-574bccc16f3bcc47e243ed44efd078d7_r.jpg?source=172ae18b"
+    "https://ts3.mm.bing.net/th?id=OIP.53qDoT-ueEN1f8hnR46gGwHaE8&pid=15.1&w=1024&h=768"
   ],
   "西羊市与大皮院": [
-    "https://ts3.mm.bing.net/th?id=OIP.Etvn_f1uPZSETnGbetDuOQHaHa&pid=15.1&w=1024&h=768",
-    "https://hanyu-word-gif.cdn.bcebos.com/b11c30e59f5774593bac8ae9445091f21.gif",
-    "https://media.gzstv.com/images/2024/03/09/c3d7231ef152449a9c4d3cdf376a890a.png"
+    "https://ts3.mm.bing.net/th?id=OIP.Etvn_f1uPZSETnGbetDuOQHaHa&pid=15.1&w=1024&h=768"
   ],
   "永兴坊": [
     "https://ts2.mm.bing.net/th?id=OIP.lpqfdDvaYGvkwwIr7Mc8lgAAAA&pid=15.1&w=1024&h=768",
@@ -1244,39 +1201,16 @@ window.DESTINATION_DATA.xian.spotImages = {
     "https://cbu01.alicdn.com/img/ibank/O1CN01Ctyzxv1NPRQsDoDZo_!!2214425351562-0-cib.jpg?__r__=1662358340632"
   ],
   "摔碗酒": [
-    "https://ts2.mm.bing.net/th?id=OIP.e1BAB494RLJlAY4xSsqZLwHaJ4&pid=15.1&w=1024&h=768",
-    "https://pic.nximg.cn/file/20251013/26075126_164239367105_2.jpg",
-    "https://pic.nximg.cn/file/20230729/29230347_145629218105_2.jpg"
+    "https://ts2.mm.bing.net/th?id=OIP.e1BAB494RLJlAY4xSsqZLwHaJ4&pid=15.1&w=1024&h=768"
   ],
   "华阴老腔": [
-    "https://ts2.mm.bing.net/th?id=OIP.wI2EGmrpjq_fbOnMhTzYZgHaHa&pid=15.1&w=1024&h=768",
-    "https://img01.miaoshoucdn.com/product/watermark/b/79/b799dee8e20b57fe66c76853d3cbf67c.jpg",
-    "https://img02.miaoshoucdn.com/product/watermark/5/3a/53a17ed039ef3d8ae050dfcf9dcff24f.jpg"
+    "https://ts2.mm.bing.net/th?id=OIP.wI2EGmrpjq_fbOnMhTzYZgHaHa&pid=15.1&w=1024&h=768"
   ],
   "镜鉴广场": [
-    "https://ts4.mm.bing.net/th?id=OIP.EKaUoLtCIXa5NJL3LYqWCgHaE7&pid=15.1&w=1024&h=768",
-    "https://pic.pngsucai.com/00/01/27/f9ecf332cd20eaf9.webp",
-    "https://imagecloud.thepaper.cn/thepaper/image/228/793/55.png"
+    "https://ts4.mm.bing.net/th?id=OIP.EKaUoLtCIXa5NJL3LYqWCgHaE7&pid=15.1&w=1024&h=768"
   ],
-  "《大唐三藏圣教序》碑": [
-    "https://ts4.mm.bing.net/th?id=OIP.ml9-fg_ul6sGSlB3Rm7rtgHaPw&pid=15.1&w=1024&h=768",
-    "https://bkimg.cdn.bcebos.com/pic/c2cec3fdfc039245d688c7d026ceb3c27d1ed31b8fe0?x-bce-process=image/format,f_auto/resize,m_lfit,limit_1,h_1072",
-    "https://bkimg.cdn.bcebos.com/pic/4afbfbedab64034f3f2859cbafc379310b551d11?x-bce-process=image/format,f_auto/resize,m_lfit,limit_1,h_865"
-  ],
-  "释迦牟尼佛舍利": [
-    "https://ts2.mm.bing.net/th?id=OIP.hOC9C2ugOWzt5JFa6yJaLwHaLH&pid=15.1&w=1024&h=768",
-    "https://pic.nximg.cn/20090702/2455348_175308064_2.jpg",
-    "https://d.ifengimg.com/q100/img1.ugc.ifeng.com/newugc/20210224/15/wemedia/16fb37d63972ef7f108a8c3afcda40bce277af18_size307_w1894_h1080.jpg"
-  ],
-  "永宁门城楼": [
-    "https://ts2.mm.bing.net/th?id=OIP.TBGWfeRnxA2TRtK66B1B6AHaEK&pid=15.1&w=1024&h=768",
-    "https://pic4.zhimg.com/v2-8b5b185d6a9c8f7befa3566f93e1d17b_b.jpg",
-    "https://n.sinaimg.cn/front/198/w600h398/20190114/u2ZH-hrpcmqw7594464.jpg"
-  ],
-  "西安钟楼": [
-    "https://ts3.mm.bing.net/th?id=OIP.vWyOVVi0vsb5_Rv0L_lyWwHaE7&pid=15.1&w=1024&h=768",
-    "https://pic.nximg.cn/file/20230227/31093010_083052424101_2.jpg",
-    "https://youimg1.c-ctrip.com/target/fd/tg/g6/M01/F2/90/CggYslbza0iAUmmBACPCPHL6rzM041.jpg"
+  "永宁门": [
+    "https://bkimg.cdn.bcebos.com/pic/a5c27d1ed21b0ef41bd5b8697b9246da81cb39db90f4"
   ]
 };
 
