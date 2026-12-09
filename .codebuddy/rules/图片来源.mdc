@@ -1,0 +1,13 @@
+---
+description: 
+alwaysApply: true
+enabled: true
+updatedAt: 2026-12-09T10:55:23.661+08:00
+provider: 
+---
+
+景点图片必须从百度百科抓取
+搜索关键词 
+景点 目的地+景点
+看点 目的地+景点+看点
+避免景点看点 图片不准确

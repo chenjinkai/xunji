@@ -1,0 +1,9 @@
+---
+description: 
+alwaysApply: true
+enabled: true
+updatedAt: 2026-12-09T10:56:09.179+08:00
+provider: 
+---
+
+景点看点介绍，从百度百科抓取。生成的可用文本，不少于30个中文字
