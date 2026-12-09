@@ -4945,3 +4945,64 @@ window.DESTINATION_DATA.nanjing.spotImages = {
     });
   });
 })();
+
+/* 批量优化：本地图片与看点去重（未包含已单独优化的景点） */
+(function () {
+  var data = window.DESTINATION_DATA.nanjing;
+  var hero = {"niushoushan":["assets/nanjing/niushoushan-img-001-960.webp"],"qixiashan":["assets/nanjing/qixiashan-img-005-960.webp","assets/nanjing/qixiashan-img-006-960.webp","assets/nanjing/qixiashan-img-007-960.webp"],"baoensi":["assets/nanjing/baoensi-img-012-960.webp"],"chaotiangong":["assets/nanjing/chaotiangong-img-017-960.webp"],"ganxi":["assets/nanjing/ganxi-img-023-960.webp"],"observatory":["assets/nanjing/observatory-img-028-960.webp"],"jimingsi":["assets/nanjing/jimingsi-img-033-960.webp"],"yunjin":["assets/nanjing/yunjin-img-037-960.webp"],"liuchao":["assets/nanjing/liuchao-img-042-960.webp"],"jiangningzhizao":["assets/nanjing/jiangningzhizao-img-046-960.webp"],"minggugong":["assets/nanjing/minggugong-img-050-960.webp"],"linggusi":["assets/nanjing/linggusi-img-056-960.webp"],"xuanwuhu":["assets/nanjing/xuanwuhu-img-060-960.webp"],"laomendong":["assets/nanjing/laomendong-img-064-960.webp","assets/nanjing/laomendong-img-065-960.webp","assets/nanjing/laomendong-img-066-960.webp"],"zhanyuan":["assets/nanjing/zhanyuan-img-068-960.webp"],"baochuanchang":["assets/nanjing/baochuanchang-img-072-960.webp"],"fangshan":["assets/nanjing/fangshan-img-079-960.webp"],"zongtongfu":["assets/nanjing/zongtongfu-img-082-960.webp","assets/nanjing/zongtongfu-img-083-960.webp","assets/nanjing/zongtongfu-img-084-960.webp"],"zhongshanling":["assets/nanjing/zhongshanling-img-091-960.webp","assets/nanjing/zhongshanling-img-092-960.webp","assets/nanjing/zhongshanling-img-093-960.webp"],"meilinggong":["assets/nanjing/meilinggong-img-099-960.webp"],"yinyuetai":["assets/nanjing/yinyuetai-img-100-960.webp"],"yuhuatai":["assets/nanjing/yuhuatai-img-102-960.webp"],"yuejianglou":["assets/nanjing/yuejianglou-img-107-960.webp","assets/nanjing/yuejianglou-img-108-960.webp","assets/nanjing/yuejianglou-img-109-960.webp"],"yihelu":["assets/nanjing/yihelu-img-113-960.webp"],"mochouhu":["assets/nanjing/mochouhu-img-114-960.webp","assets/nanjing/mochouhu-img-115-960.webp","assets/nanjing/mochouhu-img-116-960.webp"],"hongshan":["assets/nanjing/hongshan-img-122-960.webp"]};
+  var child = {"niushoushan":{"佛顶宫":"assets/nanjing/niushoushan-img-002-480.webp","弘觉寺塔":"assets/nanjing/niushoushan-img-003-480.webp","禅境大观":"assets/nanjing/niushoushan-img-001-480.webp","释迦牟尼佛顶骨舍利":"assets/nanjing/niushoushan-img-004-480.webp"},"qixiashan":{"栖霞寺":"assets/nanjing/qixiashan-img-008-480.webp","千佛岩":"assets/nanjing/qixiashan-img-009-480.webp","舍利塔":"assets/nanjing/qixiashan-img-010-480.webp","栖霞寺舍利塔":"assets/nanjing/qixiashan-img-010-480.webp","千佛岩造像":"assets/nanjing/qixiashan-img-009-480.webp","明徵君碑":"assets/nanjing/qixiashan-img-011-480.webp"},"baoensi":{"琉璃塔遗址":"assets/nanjing/baoensi-img-013-480.webp","地宫圣物":"assets/nanjing/baoensi-img-014-480.webp","长干寺故址":"assets/nanjing/baoensi-img-015-480.webp","七宝阿育王塔":"assets/nanjing/baoensi-img-016-480.webp","佛顶骨舍利与感应舍利":"assets/nanjing/niushoushan-img-004-480.webp","琉璃塔构件与遗址":"assets/nanjing/baoensi-img-012-480.webp"},"chaotiangong":{"朝天宫大成殿":"assets/nanjing/chaotiangong-img-018-480.webp","棂星门":"assets/nanjing/chaotiangong-img-019-480.webp","江宁府学":"assets/nanjing/chaotiangong-img-017-480.webp","元青花萧何月下追韩信图梅瓶":"assets/nanjing/chaotiangong-img-020-480.webp","镶金托云龙纹玉带板":"assets/nanjing/chaotiangong-img-021-480.webp","青瓷莲花尊":"assets/nanjing/chaotiangong-img-022-480.webp"},"ganxi":{"友恭堂":"assets/nanjing/ganxi-img-024-480.webp","津逮楼":"assets/nanjing/ganxi-img-025-480.webp","民俗非遗展厅":"assets/nanjing/ganxi-img-023-480.webp","甘熙宅第建筑群":"assets/nanjing/ganxi-img-023-480.webp","津逮楼藏书与《白下琐言》":"assets/nanjing/ganxi-img-026-480.webp","秦淮灯彩与南京绒花":"assets/nanjing/ganxi-img-027-480.webp"},"observatory":{"古代天文仪器":"assets/nanjing/observatory-img-029-480.webp","天球仪":"assets/nanjing/observatory-img-030-480.webp","陨石展厅":"assets/nanjing/observatory-img-028-480.webp","明制浑仪":"assets/nanjing/observatory-img-031-480.webp","明制简仪":"assets/nanjing/observatory-img-032-480.webp","1903年天球仪":"assets/nanjing/observatory-img-030-480.webp"},"jimingsi":{"药师佛塔":"assets/nanjing/jimingsi-img-034-480.webp","胭脂井":"assets/nanjing/jimingsi-img-035-480.webp","豁蒙楼":"assets/nanjing/jimingsi-img-036-480.webp"},"yunjin":{"大花楼织机":"assets/nanjing/yunjin-img-037-480.webp","龙袍料展厅":"assets/nanjing/yunjin-img-038-480.webp","意匠画稿":"assets/nanjing/yunjin-img-039-480.webp","明万历织金孔雀羽妆花纱龙袍料":"assets/nanjing/yunjin-img-040-480.webp","大花楼木织机":"assets/nanjing/yunjin-img-041-480.webp","云锦纹样画稿与织造工具":"assets/nanjing/yunjin-img-039-480.webp"},"liuchao":{"建康城遗址":"assets/nanjing/liuchao-img-043-480.webp","六朝风采展厅":"assets/nanjing/liuchao-img-044-480.webp","青瓷展区":"assets/nanjing/liuchao-img-042-480.webp","青瓷莲花尊":"assets/nanjing/chaotiangong-img-022-480.webp","人面纹瓦当":"assets/nanjing/liuchao-img-045-480.webp","建康城夯土与排水遗存":"assets/nanjing/liuchao-img-042-480.webp"},"jiangningzhizao":{"织造署遗址":"assets/nanjing/jiangningzhizao-img-047-480.webp","云锦天衣":"assets/nanjing/yunjin-img-039-480.webp","红楼梦展厅":"assets/nanjing/jiangningzhizao-img-048-480.webp","江宁织造衙署遗址":"assets/nanjing/jiangningzhizao-img-046-480.webp","云锦天衣与织机":"assets/nanjing/jiangningzhizao-img-049-480.webp","《红楼梦》文化陈列":"assets/nanjing/jiangningzhizao-img-048-480.webp"},"minggugong":{"奉天殿基址":"assets/nanjing/minggugong-img-051-480.webp","午门遗存":"assets/nanjing/minggugong-img-052-480.webp","金水桥":"assets/nanjing/minggugong-img-053-480.webp","午门与金水桥遗存":"assets/nanjing/minggugong-img-054-480.webp","明故宫城砖":"assets/nanjing/minggugong-img-055-480.webp"},"linggusi":{"无梁殿":"assets/nanjing/linggusi-img-057-480.webp","灵谷塔":"assets/nanjing/linggusi-img-058-480.webp","石龟":"assets/nanjing/linggusi-img-059-480.webp","灵谷寺石龟":"assets/nanjing/linggusi-img-059-480.webp"},"xuanwuhu":{"环洲":"assets/nanjing/xuanwuhu-img-061-480.webp","梁洲":"assets/nanjing/xuanwuhu-img-062-480.webp","玄武湖玄武门":"assets/nanjing/xuanwuhu-img-063-480.webp","玄武湖与后湖水域":"assets/nanjing/xuanwuhu-img-060-480.webp","梁洲与昭明读书台":"assets/nanjing/xuanwuhu-img-062-480.webp","玄武门与明城墙水关":"assets/nanjing/xuanwuhu-img-063-480.webp"},"laomendong":{"箍桶巷":"assets/nanjing/laomendong-img-067-480.webp","骏惠书屋":"assets/nanjing/laomendong-img-065-480.webp","老门东牌坊":"assets/nanjing/laomendong-img-066-480.webp","箍桶巷与明清民居":"assets/nanjing/laomendong-img-067-480.webp","老门东牌坊与街巷格局":"assets/nanjing/laomendong-img-066-480.webp"},"zhanyuan":{"静妙堂":"assets/nanjing/zhanyuan-img-069-480.webp","扇亭":"assets/nanjing/zhanyuan-img-070-480.webp","历史陈列":"assets/nanjing/zhanyuan-img-071-480.webp","瞻园山水与静妙堂":"assets/nanjing/zhanyuan-img-069-480.webp","扇亭与铜亭遗址":"assets/nanjing/zhanyuan-img-070-480.webp","瞻园历史陈列":"assets/nanjing/zhanyuan-img-068-480.webp"},"baochuanchang":{"作塘遗址":"assets/nanjing/baochuanchang-img-073-480.webp","宝船模型":"assets/nanjing/baochuanchang-img-074-480.webp","青铜碑廊":"assets/nanjing/baochuanchang-img-075-480.webp","古船坞作塘遗址":"assets/nanjing/baochuanchang-img-076-480.webp","大舵杆与船用构件":"assets/nanjing/baochuanchang-img-077-480.webp","郑和宝船模型":"assets/nanjing/baochuanchang-img-078-480.webp"},"fangshan":{"定林寺塔":"assets/nanjing/fangshan-img-080-480.webp","文心院":"assets/nanjing/fangshan-img-079-480.webp","陆游题刻":"assets/nanjing/fangshan-img-079-480.webp","上定林寺遗址与《文心雕龙》":"assets/nanjing/fangshan-img-081-480.webp","陆游题刻与文人游踪":"assets/nanjing/fangshan-img-079-480.webp"},"zongtongfu":{"中轴线建筑群":"assets/nanjing/zongtongfu-img-085-480.webp","西区煦园":"assets/nanjing/zongtongfu-img-086-480.webp","东区旧址与东花园":"assets/nanjing/zongtongfu-img-087-480.webp","子超楼":"assets/nanjing/zongtongfu-img-088-480.webp","煦园":"assets/nanjing/zongtongfu-img-086-480.webp","天王府遗址与金龙殿":"assets/nanjing/zongtongfu-img-089-480.webp","孙中山临时大总统办公室旧址":"assets/nanjing/zongtongfu-img-090-480.webp"},"zhongshanling":{"博爱坊与墓道":"assets/nanjing/zhongshanling-img-094-480.webp","陵门与碑亭":"assets/nanjing/zhongshanling-img-095-480.webp","祭堂与墓室":"assets/nanjing/zhongshanling-img-096-480.webp","吕彦直与自由钟设计":"assets/nanjing/zhongshanling-img-097-480.webp","中山陵纪念建筑群":"assets/nanjing/zhongshanling-img-098-480.webp"},"meilinggong":{"主体建筑":"assets/nanjing/meilinggong-img-099-480.webp","内部陈设":"assets/nanjing/meilinggong-img-099-480.webp","梧桐项链景观":"assets/nanjing/meilinggong-img-099-480.webp","绿色琉璃瓦歇山顶":"assets/nanjing/meilinggong-img-099-480.webp","落地钢门窗":"assets/nanjing/meilinggong-img-099-480.webp"},"yinyuetai":{"半圆形舞台与照壁":"assets/nanjing/yinyuetai-img-100-480.webp","莲花池与扇形草坪":"assets/nanjing/yinyuetai-img-101-480.webp","汇音照壁":"assets/nanjing/yinyuetai-img-100-480.webp"},"yuhuatai":{"雨花台烈士纪念馆":"assets/nanjing/yuhuatai-img-103-480.webp","烈士纪念碑":"assets/nanjing/yuhuatai-img-104-480.webp","雨花石与文化景观":"assets/nanjing/yuhuatai-img-105-480.webp","雨花台烈士纪念碑":"assets/nanjing/yuhuatai-img-106-480.webp"},"yuejianglou":{"阅江楼主体":"assets/nanjing/yuejianglou-img-110-480.webp","静海寺":"assets/nanjing/yuejianglou-img-111-480.webp","天妃宫":"assets/nanjing/yuejianglou-img-112-480.webp","朱元璋《阅江楼记》":"assets/nanjing/yuejianglou-img-107-480.webp"},"yihelu":{"民国公馆建筑群":"assets/nanjing/yihelu-img-113-480.webp","梧桐林荫道":"assets/nanjing/yihelu-img-113-480.webp","片区保护与活化":"assets/nanjing/yihelu-img-113-480.webp","民国公馆建筑":"assets/nanjing/yihelu-img-113-480.webp"},"mochouhu":{"胜棋楼":"assets/nanjing/mochouhu-img-117-480.webp","莫愁女故居与莫愁水院":"assets/nanjing/mochouhu-img-118-480.webp","海棠精品园":"assets/nanjing/mochouhu-img-119-480.webp","郁金堂与莫愁水院":"assets/nanjing/mochouhu-img-120-480.webp","赏荷榭与抱月楼":"assets/nanjing/mochouhu-img-121-480.webp"},"hongshan":{"熊猫馆":"assets/nanjing/hongshan-img-123-480.webp","本土动物展区":"assets/nanjing/hongshan-img-122-480.webp","红山文创与科普":"assets/nanjing/hongshan-img-122-480.webp","栖息地式展区":"assets/nanjing/hongshan-img-122-480.webp"}};
+  var pairs = {"qixiashan":[["千佛岩造像","千佛岩"],["栖霞寺舍利塔","舍利塔"]],"ganxi":[["津逮楼藏书与《白下琐言》","津逮楼"]],"observatory":[["1903年天球仪","天球仪"]],"jiangningzhizao":[["云锦天衣与织机","云锦天衣"]],"minggugong":[["午门与金水桥遗存","金水桥"]],"linggusi":[["灵谷寺石龟","石龟"]],"xuanwuhu":[["梁洲与昭明读书台","梁洲"]],"laomendong":[["箍桶巷与明清民居","箍桶巷"],["老门东牌坊与街巷格局","老门东牌坊"]],"zhanyuan":[["瞻园山水与静妙堂","静妙堂"],["扇亭与铜亭遗址","扇亭"],["瞻园历史陈列","历史陈列"]],"baochuanchang":[["古船坞作塘遗址","作塘遗址"],["郑和宝船模型","宝船模型"]],"fangshan":[["陆游题刻与文人游踪","陆游题刻"]],"zongtongfu":[["煦园","西区煦园"]],"yuhuatai":[["雨花台烈士纪念碑","烈士纪念碑"]],"yihelu":[["民国公馆建筑群","民国公馆建筑"]],"钟楼":[["景云钟","仿制景云钟"]]};
+  function mergeInto(keep, drop) {
+    if (!keep || !drop || keep === drop) return;
+    if (String(drop.desc || '').length > String(keep.desc || '').length) keep.desc = drop.desc;
+    (drop.tags || []).forEach(function (t) { if ((keep.tags || []).indexOf(t) < 0) (keep.tags = keep.tags || []).push(t); });
+    (drop.figures || []).forEach(function (f) {
+      if (!(keep.figures || []).some(function (g) { return (g.name || g.title) === (f.name || f.title); })) (keep.figures = keep.figures || []).push(f);
+    });
+    (drop.stories || []).forEach(function (s) {
+      if (!(keep.stories || []).some(function (g) { return g.title === s.title; })) (keep.stories = keep.stories || []).push(s);
+    });
+  }
+  function score(item) { return (item.stories || []).length * 3 + (item.tags || []).length * 2 + String(item.desc || '').length / 50; }
+  function prune(spot) {
+    var byName = {};
+    ['subspots', 'relics'].forEach(function (key) {
+      (spot[key] || []).forEach(function (item) { (byName[item.name] = byName[item.name] || []).push({ item: item, key: key }); });
+    });
+    Object.keys(byName).forEach(function (name) {
+      var list = byName[name];
+      if (list.length < 2) return;
+      list.sort(function (a, b) { return score(b.item) - score(a.item); });
+      var keep = list[0].item;
+      for (var i = 1; i < list.length; i += 1) {
+        var drop = list[i].item, key = list[i].key;
+        mergeInto(keep, drop);
+        spot[key] = spot[key].filter(function (x) { return x !== drop; });
+      }
+    });
+    (pairs[spot.id] || []).forEach(function (pair) {
+      var keepItem = null, dropItem = null;
+      ['subspots', 'relics'].forEach(function (key) {
+        (spot[key] || []).forEach(function (item) {
+          if (item.name === pair[0]) keepItem = item;
+          if (item.name === pair[1]) dropItem = item;
+        });
+      });
+      if (keepItem && dropItem) {
+        mergeInto(keepItem, dropItem);
+        spot.subspots = (spot.subspots || []).filter(function (x) { return x !== dropItem; });
+        spot.relics = (spot.relics || []).filter(function (x) { return x !== dropItem; });
+      }
+    });
+  }
+  data.spots.forEach(function (spot) {
+    if (!hero[spot.id]) return;
+    prune(spot);
+    spot.image = hero[spot.id][0];
+    spot.images = hero[spot.id].slice();
+    var map = child[spot.id] || {};
+    (spot.subspots || []).concat(spot.relics || []).forEach(function (item) {
+      if (map[item.name]) item.images = [map[item.name]];
+    });
+  });
+})();
