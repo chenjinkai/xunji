@@ -355,82 +355,14 @@ window.DESTINATION_DATA.nanjing = {
           "天下文枢"
         ],
         "location": "南京市秦淮区秦淮河北岸",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Confucius_Temple_and_Qinhuai_River%2C_Nanjing_Night.jpg/960px-Confucius_Temple_and_Qinhuai_River%2C_Nanjing_Night.jpg",
+        "image": "assets/fuzimiao-qinhuai-960.webp",
         "images": [
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Confucius_Temple_and_Qinhuai_River%2C_Nanjing_Night.jpg/960px-Confucius_Temple_and_Qinhuai_River%2C_Nanjing_Night.jpg"
+          "assets/fuzimiao-qinhuai-960.webp"
         ],
         "level": "国家5A级旅游景区",
         "era": "始建于东晋咸康三年（337）",
         "intro": "南京夫子庙始建于东晋咸康三年，是中国四大文庙之一。孔庙、学宫与江南贡院共同构成『前庙后学』的文教格局。秦淮河穿境而过，画舫灯影、老街小吃与科举文化交织，素有『天下文枢』『秦淮风雅』之誉。",
-        "subspots": [
-          {
-            "name": "大成殿",
-            "type": "spot",
-            "tags": [
-              "小景点",
-              "夫子庙秦淮风光带"
-            ],
-            "desc": "大成殿是夫子庙主体建筑，现存为1984年后按明清形制复建，面阔七间、重檐歇山顶，殿内供奉孔子塑像，四壁彩绘展现其生平与教育思想。殿前月台与泮池构成传统文庙礼仪空间。",
-            "images": [
-              "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/The_Dacheng_Hall_of_Nanjing_Confucian_Temple.jpg/960px-The_Dacheng_Hall_of_Nanjing_Confucian_Temple.jpg"
-            ],
-            "figures": [
-              {
-                "name": "孔子",
-                "role": "春秋思想家、教育家",
-                "note": "被后世尊为「至圣先师」，历代文庙均以祭祀孔子为核心，南京夫子庙亦不例外。"
-              }
-            ],
-            "stories": [
-              {
-                "title": "四毁五建",
-                "detail": "夫子庙历经兵燹，多次毁建，最后一次严重破坏在20世纪战火中。1984年后逐步复建，才有了今日秦淮河畔的恢宏街景。"
-              },
-              {
-                "title": "活水泮池",
-                "detail": "一般文庙泮池为人工水塘，而南京夫子庙以天然秦淮河为泮池，形成全世界罕见的「活水泮池」景观。"
-              }
-            ]
-          },
-          {
-            "name": "天下文枢牌坊",
-            "type": "spot",
-            "tags": [
-              "小景点",
-              "夫子庙秦淮风光带"
-            ],
-            "desc": "『天下文枢』石坊立于秦淮河北岸，与全长110米的照壁相对。『枢』指枢纽，明清时期江南科举人才辈出，南京作为区域文教中心的地位由此四字点明，照壁上的双龙戏珠浮雕亦为秦淮地标。",
-            "images": [
-              "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tianxia_Wenshu_at_Nanjing_Fuzimiao.jpg/960px-Tianxia_Wenshu_at_Nanjing_Fuzimiao.jpg"
-            ],
-            "figures": [],
-            "stories": [
-              {
-                "title": "牌坊为何称文枢",
-                "detail": "「枢」本指门轴，引申为枢纽。明清两代江南科举兴盛，南京汇聚了大量书院、书坊与文人，牌坊四字正是对这座城市文教地位的历史概括。"
-              }
-            ]
-          },
-          {
-            "name": "明远楼",
-            "type": "spot",
-            "tags": [
-              "小景点",
-              "夫子庙秦淮风光带"
-            ],
-            "desc": "明远楼始建于明嘉靖年间，是江南贡院的中心建筑，用于瞭望考场、发布号令。江南贡院曾是中国规模最大的科举考场，号舍数以万计，登楼可想象当年数万士子应试的盛况。",
-            "images": [
-              "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Confucius_Temple_Examination_Museum_20260815.jpg/960px-Confucius_Temple_Examination_Museum_20260815.jpg"
-            ],
-            "figures": [],
-            "stories": [
-              {
-                "title": "号舍里的三天两夜",
-                "detail": "考生被分配到狭窄号舍，在其中答题、吃饭、过夜。明代江南贡院号舍鳞次栉比，堪称古代考场建筑群的极致，如今这里已成为中国科举博物馆。"
-              }
-            ]
-          }
-        ],
+        "subspots": [],
         "highlights": [
           "中国四大文庙之一",
           "以天然活水为泮池",
@@ -447,7 +379,7 @@ window.DESTINATION_DATA.nanjing = {
               "文庙",
               "孔子"
             ],
-            "desc": "夫子庙主体建筑，现存为1984年后按明清形制复建。殿面阔七间，重檐歇山顶，殿内供奉孔子塑像，四壁彩绘展现孔子生平与教育思想。大成殿前的月台与泮池构成传统文庙礼仪空间。",
+            "desc": "大成殿是夫子庙主体建筑，现存为1984年后按明清形制复建，面阔七间、重檐歇山顶，殿内供奉孔子塑像，四壁彩绘展现其生平与教育思想。殿前月台与泮池构成传统文庙礼仪空间。",
             "figures": [
               {
                 "name": "孔子",
@@ -469,7 +401,7 @@ window.DESTINATION_DATA.nanjing = {
           {
             "name": "天下文枢牌坊与照壁",
             "images": [
-              "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tianxia_Wenshu_at_Nanjing_Fuzimiao.jpg/960px-Tianxia_Wenshu_at_Nanjing_Fuzimiao.jpg"
+              "assets/fuzimiao-zhaobi-600.webp"
             ],
             "tags": [
               "明清",
@@ -4470,19 +4402,13 @@ window.DESTINATION_DATA.nanjing.spotImages = {
     "https://bkimg.cdn.bcebos.com/pic/e850352ac65c1038534346a3394c8413b07eca802306"
   ],
   "夫子庙秦淮风光带": [
-    "https://bkimg.cdn.bcebos.com/pic/9f2f070828381f30e924479eab5a5b086e061d955aca"
+    "assets/fuzimiao-qinhuai-960.webp"
   ],
   "大成殿": [
     "https://bkimg.cdn.bcebos.com/pic/b21c8701a18b87d6c023b6ce010828381e30fdfa"
   ],
-  "天下文枢牌坊": [
-    "https://bkimg.cdn.bcebos.com/pic/b8014a90f603738dc437b5abbe1bb051f819ec3e"
-  ],
-  "明远楼": [
-    "https://bkimg.cdn.bcebos.com/pic/cb8065380cd79123d487857cae345982b2b78056"
-  ],
   "天下文枢牌坊与照壁": [
-    "https://bkimg.cdn.bcebos.com/pic/9f2f070828381f30e924479eab5a5b086e061d955aca"
+    "assets/fuzimiao-zhaobi-600.webp"
   ],
   "江南贡院明远楼": [
     "https://bkimg.cdn.bcebos.com/pic/cb8065380cd79123d487857cae345982b2b78056"
@@ -5003,3 +4929,17 @@ window.DESTINATION_DATA.nanjing.spotImages = {
   });
 })(window.DESTINATION_DATA.nanjing.spotImages);
 /* === feature-spots:auto:end === */
+
+/* 夫子庙秦淮风光带：使用本地优化图片，避免自动块覆盖 */
+(function () {
+  var data = window.DESTINATION_DATA.nanjing;
+  var spot = data.spots.find(function (item) { return item.id === 'fuzimiao'; });
+  if (spot) spot.images = ['assets/fuzimiao-qinhuai-960.webp'];
+
+  var child = data.spots.reduce(function (found, item) {
+    return found || (item.subspots || []).concat(item.relics || []).find(function (sub) {
+      return sub.name === '天下文枢牌坊与照壁';
+    });
+  }, null);
+  if (child) child.images = ['assets/fuzimiao-zhaobi-600.webp'];
+})();

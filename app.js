@@ -78,6 +78,18 @@
           addCandidate(width, next.href);
         });
       }
+    } else if (url.hostname === window.location.hostname && /^\/assets\/.+-\d+\.webp$/.test(url.pathname)) {
+      const localMatch = url.pathname.match(/^(.*)-(\d+)\.webp$/);
+      if (localMatch) {
+        const base = localMatch[1];
+        const baseWidth = Number(localMatch[2]);
+        widths.forEach(function (width) {
+          if (width > baseWidth) return;
+          const next = new URL(url.href);
+          next.pathname = base + '-' + width + '.webp';
+          addCandidate(width, next.href);
+        });
+      }
     }
 
     return { src: src, srcset: candidates.join(', ') };
