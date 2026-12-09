@@ -12,8 +12,8 @@
   --line: rgba(95, 72, 92, 0.10);
   --white: #fffefb;
   --shadow: 0 18px 50px rgba(180, 110, 130, 0.12);
-  --hero-image: url("assets/nanjing-bg.webp");
-  --hero-image-mobile: url("assets/nanjing-bg-720.webp");
+  --hero-image: url("assets/nanjing/nanjing-bg.webp");
+  --hero-image-mobile: url("assets/nanjing/nanjing-bg-720.webp");
   --radius: 18px;
 }
 

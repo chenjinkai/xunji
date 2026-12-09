@@ -37,8 +37,8 @@ const server = http.createServer(function (req, res) {
   }
 
   if (req.method === 'POST' && req.url.indexOf('/save?name=') === 0) {
-    const name = path.basename(new URL(req.url, 'http://x').searchParams.get('name') || '');
-    if (!/^[a-z0-9][a-z0-9-]*\.webp$/.test(name)) {
+    const requestedName = (new URL(req.url, 'http://x').searchParams.get('name') || '').replace(/\\/g, '/');
+    if (!/^[a-z0-9][a-z0-9-]*(?:\/[a-z0-9][a-z0-9-]*)+\.webp$/.test(requestedName)) {
       return send(res, 400, 'invalid name');
     }
     const chunks = [];
@@ -46,10 +46,11 @@ const server = http.createServer(function (req, res) {
     req.on('end', function () {
       const raw = Buffer.concat(chunks).toString('utf8');
       const base64 = raw.replace(/^data:image\/webp;base64,/, '');
-      const target = path.join(assetsRoot, name);
-      if (path.dirname(target) !== assetsRoot) {
+      const target = path.join(assetsRoot, requestedName);
+      if (path.relative(assetsRoot, target).startsWith('..')) {
         return send(res, 400, 'invalid path');
       }
+      fs.mkdirSync(path.dirname(target), { recursive: true });
       fs.writeFileSync(target, Buffer.from(base64, 'base64'));
       return send(res, 200, 'ok');
     });

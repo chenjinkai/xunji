@@ -46,7 +46,7 @@ node <skill目录>/scripts/image_server.js 8125 <项目根目录>/assets
 ```
 
 - 用浏览器打开 `http://127.0.0.1:8125/`，按 `references/optimization-playbook.md` 中的 Canvas 脚本裁切并回传 WebP。
-- 命名约定：`assets/<语义化名称>-480.webp`、`-600.webp`、`-960.webp`；宽度档位须与 `app.js` 的 `RESPONSIVE_WIDTHS` 匹配，浏览器才能自动生成 `srcset`。
+- 命名约定：`assets/<目的地id>/<语义化名称>-480.webp`、`-600.webp`、`-960.webp`；本地图片必须保存到对应目的地子目录。宽度档位须与 `app.js` 的 `RESPONSIVE_WIDTHS` 匹配，浏览器才能自动生成 `srcset`。
 - 生成后用 `file` / `du -h` 核对尺寸和体积，并用截图确认视觉效果。
 
 ### 步骤 4：清理重复看点

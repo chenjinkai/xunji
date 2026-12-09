@@ -57,7 +57,7 @@ node <skill目录>/scripts/image_server.js 8125 assets
     const WIDTHS = [600, 480];
     const QUALITY = 0.84;
     const PORT = 8125;
-    const NAME_PREFIX = 'spot-feature';
+    const NAME_PREFIX = 'nanjing/spot-feature'; // 保存到 assets/<目的地id>/ 子目录
     const out = [];
 
     for (const w of WIDTHS) {
@@ -99,7 +99,7 @@ du -h assets/<NAME_PREFIX>-*.webp
 
 ## 4. 命名与响应式宽度
 
-`app.js` 的 `buildResponsiveSource` 会为本地 `assets/xxx-<数字>.webp` 自动生成同前缀的 `srcset`。常用档位：
+本地图片统一保存到 `assets/<目的地id>/` 子目录，例如 `assets/nanjing/citywall-gate-960.webp`。`app.js` 的 `buildResponsiveSource` 会为本地 `assets/<目的地id>/xxx-<数字>.webp` 自动生成同前缀的 `srcset`。常用档位：
 
 - 卡片小图：`-480.webp`
 - 中等内容图：`-600.webp`

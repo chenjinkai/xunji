@@ -16,11 +16,11 @@ window.DESTINATION_DATA.nanjing = {
           "南京博物院历史馆"
         ],
         "location": "南京市玄武区中山东路",
-        "image": "assets/njmuseum-exterior-960.webp",
+        "image": "assets/nanjing/njmuseum-exterior-960.webp",
         "images": [
-          "assets/njmuseum-exterior-960.webp",
-          "assets/njmuseum-history-hall-960.webp",
-          "assets/njmuseum-exhibition-960.webp"
+          "assets/nanjing/njmuseum-exterior-960.webp",
+          "assets/nanjing/njmuseum-history-hall-960.webp",
+          "assets/nanjing/njmuseum-exhibition-960.webp"
         ],
         "level": "国家一级博物馆 · 中国三大博物馆之一",
         "era": "1933年筹建，1936年开放",
@@ -35,7 +35,7 @@ window.DESTINATION_DATA.nanjing = {
             ],
             "desc": "历史馆以江苏地域文明为主线，从远古人类活动、商周青铜到六朝青瓷与明清器物，系统呈现南京及长江下游的历史脉络。馆内竹林七贤与荣启期砖画等重器按时代序列陈列，是理解六朝风度与江苏文脉的核心展厅。",
             "images": [
-              "assets/njmuseum-history-hall-960.webp"
+              "assets/nanjing/njmuseum-history-hall-960.webp"
             ],
             "figures": [
               {
@@ -60,7 +60,7 @@ window.DESTINATION_DATA.nanjing = {
             ],
             "desc": "民国馆以复原的民国街巷为展场，电车、邮局、照相馆与老商铺按原比例重建，观众穿行其间即可进入二十世纪南京的市井日常。展厅把文物嵌入生活场景，是南博最具沉浸感的展区。",
             "images": [
-              "assets/njmuseum-republic-street-960.webp"
+              "assets/nanjing/njmuseum-republic-street-960.webp"
             ],
             "figures": [],
             "stories": [
@@ -79,7 +79,7 @@ window.DESTINATION_DATA.nanjing = {
             ],
             "desc": "特展馆承接国内外专题临展与馆藏精品轮展，主题涵盖考古新发现、书画艺术与宫廷器物。灵活的展陈空间让同一件文物在不同策展语境中呈现新的解读，也使南博保持常看常新的观展体验。",
             "images": [
-              "assets/njmuseum-exhibition-960.webp"
+              "assets/nanjing/njmuseum-exhibition-960.webp"
             ],
             "figures": [],
             "stories": [
@@ -99,7 +99,7 @@ window.DESTINATION_DATA.nanjing = {
           {
             "name": "竹林七贤与荣启期砖画",
             "images": [
-              "assets/njmuseum-brick-painting-960.webp"
+              "assets/nanjing/njmuseum-brick-painting-960.webp"
             ],
             "tags": [
               "南朝",
@@ -133,7 +133,7 @@ window.DESTINATION_DATA.nanjing = {
           {
             "name": "西汉金兽",
             "images": [
-              "assets/njmuseum-gold-beast-480.webp"
+              "assets/nanjing/njmuseum-gold-beast-480.webp"
             ],
             "tags": [
               "西汉",
@@ -156,7 +156,7 @@ window.DESTINATION_DATA.nanjing = {
           {
             "name": "明洪武釉里红岁寒三友纹梅瓶",
             "images": [
-              "assets/njmuseum-plum-vase-480.webp"
+              "assets/nanjing/njmuseum-plum-vase-480.webp"
             ],
             "tags": [
               "明代",
@@ -188,11 +188,11 @@ window.DESTINATION_DATA.nanjing = {
           "神道石象路"
         ],
         "location": "南京市玄武区钟山南麓",
-        "image": "assets/mingxiaoling-fangcheng-hero-960.webp",
+        "image": "assets/nanjing/mingxiaoling-fangcheng-hero-960.webp",
         "images": [
-          "assets/mingxiaoling-fangcheng-hero-960.webp",
-          "assets/mingxiaoling-gate-960.webp",
-          "assets/mingxiaoling-arches-960.webp"
+          "assets/nanjing/mingxiaoling-fangcheng-hero-960.webp",
+          "assets/nanjing/mingxiaoling-gate-960.webp",
+          "assets/nanjing/mingxiaoling-arches-960.webp"
         ],
         "level": "世界文化遗产 · 全国重点文物保护单位",
         "era": "明洪武十四年（1381）始建",
@@ -207,7 +207,7 @@ window.DESTINATION_DATA.nanjing = {
             ],
             "desc": "梅花山位于神道东侧，相传为三国吴主孙权墓所在，明孝陵神道特意绕行其侧。山上遍植梅花，早春时节万株竞放，与陵寝红墙相映，是南京最负盛名的赏梅胜地。",
             "images": [
-              "assets/mingxiaoling-plum-hill-480.webp"
+              "assets/nanjing/mingxiaoling-plum-hill-480.webp"
             ],
             "figures": [
               {
@@ -233,7 +233,7 @@ window.DESTINATION_DATA.nanjing = {
           {
             "name": "神道石象路",
             "images": [
-              "assets/mingxiaoling-sacred-way-480.webp"
+              "assets/nanjing/mingxiaoling-sacred-way-480.webp"
             ],
             "tags": [
               "明代",
@@ -260,7 +260,7 @@ window.DESTINATION_DATA.nanjing = {
           {
             "name": "大明孝陵神功圣德碑",
             "images": [
-              "assets/mingxiaoling-stele-480.webp"
+              "assets/nanjing/mingxiaoling-stele-480.webp"
             ],
             "tags": [
               "明代",
@@ -289,7 +289,7 @@ window.DESTINATION_DATA.nanjing = {
           {
             "name": "方城明楼与宝顶",
             "images": [
-              "assets/mingxiaoling-fangcheng-480.webp"
+              "assets/nanjing/mingxiaoling-fangcheng-480.webp"
             ],
             "tags": [
               "明代",
@@ -321,9 +321,9 @@ window.DESTINATION_DATA.nanjing = {
           "天下文枢"
         ],
         "location": "南京市秦淮区秦淮河北岸",
-        "image": "assets/fuzimiao-qinhuai-960.webp",
+        "image": "assets/nanjing/fuzimiao-qinhuai-960.webp",
         "images": [
-          "assets/fuzimiao-qinhuai-960.webp"
+          "assets/nanjing/fuzimiao-qinhuai-960.webp"
         ],
         "level": "国家5A级旅游景区",
         "era": "始建于东晋咸康三年（337）",
@@ -367,7 +367,7 @@ window.DESTINATION_DATA.nanjing = {
           {
             "name": "天下文枢牌坊与照壁",
             "images": [
-              "assets/fuzimiao-zhaobi-600.webp"
+              "assets/nanjing/fuzimiao-zhaobi-600.webp"
             ],
             "tags": [
               "明清",
@@ -422,52 +422,15 @@ window.DESTINATION_DATA.nanjing = {
           "聚宝门"
         ],
         "location": "南京市秦淮区中华路、玄武区台城段",
-        "image": "https://pic.rmb.bdstatic.com/bjh/3f17b1430ce/260125/c8f3afbf8408d1b4adda1f874b1f2299.jpeg",
+        "image": "assets/nanjing/citywall-gate-960.webp",
         "images": [
-          "https://pic.rmb.bdstatic.com/bjh/3f17b1430ce/260125/c8f3afbf8408d1b4adda1f874b1f2299.jpeg"
+          "assets/nanjing/citywall-gate-960.webp",
+          "assets/nanjing/citywall-aerial-960.webp"
         ],
         "level": "全国重点文物保护单位 · 世界文化遗产预备名单",
         "era": "明洪武年间（1366—1393）营建",
         "intro": "南京明城墙始筑于1366年，历时约28年建成，原有京城城墙周长35.267公里，现存约25.1公里，是世界现存最长、保存原真性最好的砖石古城垣。中华门古称聚宝门，设三道瓮城、四道券门、千斤闸与藏兵洞，是古代军事防御建筑的杰作。",
         "subspots": [
-          {
-            "name": "中华门瓮城",
-            "type": "spot",
-            "tags": [
-              "小景点",
-              "南京城墙·中华门"
-            ],
-            "desc": "中华门古称聚宝门，是中国现存规模最大的古城门瓮城之一，三道瓮城、四道券门层层套叠，27个藏兵洞可藏兵三千，门洞内设千斤闸。城墙以条石为基、特制城砖砌筑，砖缝用石灰、糯米汁与桐油调浆灌筑。",
-            "images": [
-              "https://b0.bdstatic.com/0b6b204e0f218604d2ddc3b4ff511b8f.jpeg"
-            ],
-            "figures": [],
-            "stories": [
-              {
-                "title": "瓮城如何困敌",
-                "detail": "敌军攻入第一道门后，千斤闸落下，两侧藏兵洞伏兵齐出，形成「瓮中捉鳖」之势，是冷兵器时代城防智慧的集中体现。"
-              }
-            ]
-          },
-          {
-            "name": "台城段",
-            "type": "spot",
-            "tags": [
-              "小景点",
-              "南京城墙·中华门"
-            ],
-            "desc": "台城位于玄武湖西南岸，名称与六朝宫城有关，明代城墙在此与湖山相依。登临台城段可将玄武湖、紫金山与城市天际线尽收眼底，是体会南京『山水城林』格局的最佳地点之一。",
-            "images": [
-              "https://gips1.baidu.com/it/u=1093888062,4109557393&fm=3074&app=3074&f=JPEG"
-            ],
-            "figures": [],
-            "stories": [
-              {
-                "title": "台城名称之谜",
-                "detail": "后世常将台城与六朝皇宫禁城联系起来，但其确切范围与城墙遗存的关系历来众说纷纭，成为南京城史的一桩公案，也为这段城墙增添了层层想象。"
-              }
-            ]
-          },
           {
             "name": "玄武门",
             "type": "spot",
@@ -477,7 +440,7 @@ window.DESTINATION_DATA.nanjing = {
             ],
             "desc": "玄武门是通往玄武湖的城门，明代城墙沿湖而筑，以湖水为天然屏障，并通过水关调节水系。站在城台上，湖面、洲岛与紫金山层层展开，南京『山水城林』四字几乎可以一眼读懂。",
             "images": [
-              "https://pic.rmb.bdstatic.com/bjh/3f17b1430ce/260125/c8f3afbf8408d1b4adda1f874b1f2299.jpeg"
+              "assets/nanjing/citywall-xuanwumen-480.webp"
             ],
             "figures": [],
             "stories": [
@@ -497,7 +460,7 @@ window.DESTINATION_DATA.nanjing = {
           {
             "name": "中华门瓮城",
             "images": [
-              "https://b0.bdstatic.com/0b6b204e0f218604d2ddc3b4ff511b8f.jpeg"
+              "assets/nanjing/citywall-aerial-480.webp"
             ],
             "tags": [
               "明代",
@@ -520,7 +483,7 @@ window.DESTINATION_DATA.nanjing = {
           {
             "name": "明城砖与『物勒工名』",
             "images": [
-              "https://gips1.baidu.com/it/u=1093888062,4109557393&fm=3074&app=3074&f=JPEG"
+              "assets/nanjing/citywall-brick-400.webp"
             ],
             "tags": [
               "明代",
@@ -543,7 +506,7 @@ window.DESTINATION_DATA.nanjing = {
           {
             "name": "台城段与后湖城墙",
             "images": [
-              "https://pic.rmb.bdstatic.com/bjh/3f17b1430ce/260125/c8f3afbf8408d1b4adda1f874b1f2299.jpeg"
+              "assets/nanjing/citywall-taicheng-480.webp"
             ],
             "tags": [
               "六朝至明代",
@@ -4325,75 +4288,72 @@ window.DESTINATION_DATA.nanjing.featuredSpots = [
 // 由 destination-spot-list skill 自动生成：网络爬取景点、看点与图片，请勿手工编辑
 window.DESTINATION_DATA.nanjing.spotImages = {
   "南京博物院": [
-    "assets/njmuseum-exterior-960.webp",
-    "assets/njmuseum-history-hall-960.webp",
-    "assets/njmuseum-exhibition-960.webp"
+    "assets/nanjing/njmuseum-exterior-960.webp",
+    "assets/nanjing/njmuseum-history-hall-960.webp",
+    "assets/nanjing/njmuseum-exhibition-960.webp"
   ],
   "历史馆": [
-    "assets/njmuseum-history-hall-960.webp"
+    "assets/nanjing/njmuseum-history-hall-960.webp"
   ],
   "民国馆": [
-    "assets/njmuseum-republic-street-960.webp"
+    "assets/nanjing/njmuseum-republic-street-960.webp"
   ],
   "特展馆": [
-    "assets/njmuseum-exhibition-960.webp"
+    "assets/nanjing/njmuseum-exhibition-960.webp"
   ],
   "竹林七贤与荣启期砖画": [
-    "assets/njmuseum-brick-painting-960.webp"
+    "assets/nanjing/njmuseum-brick-painting-960.webp"
   ],
   "西汉金兽": [
-    "assets/njmuseum-gold-beast-480.webp"
+    "assets/nanjing/njmuseum-gold-beast-480.webp"
   ],
   "明洪武釉里红岁寒三友纹梅瓶": [
-    "assets/njmuseum-plum-vase-480.webp"
+    "assets/nanjing/njmuseum-plum-vase-480.webp"
   ],
   "明孝陵": [
-    "assets/mingxiaoling-fangcheng-hero-960.webp",
-    "assets/mingxiaoling-gate-960.webp",
-    "assets/mingxiaoling-arches-960.webp"
+    "assets/nanjing/mingxiaoling-fangcheng-hero-960.webp",
+    "assets/nanjing/mingxiaoling-gate-960.webp",
+    "assets/nanjing/mingxiaoling-arches-960.webp"
   ],
   "神道石象路": [
-    "assets/mingxiaoling-sacred-way-480.webp"
+    "assets/nanjing/mingxiaoling-sacred-way-480.webp"
   ],
   "梅花山": [
-    "assets/mingxiaoling-plum-hill-480.webp"
+    "assets/nanjing/mingxiaoling-plum-hill-480.webp"
   ],
   "大明孝陵神功圣德碑": [
-    "assets/mingxiaoling-stele-480.webp"
+    "assets/nanjing/mingxiaoling-stele-480.webp"
   ],
   "方城明楼与宝顶": [
-    "assets/mingxiaoling-fangcheng-480.webp"
+    "assets/nanjing/mingxiaoling-fangcheng-480.webp"
   ],
   "夫子庙秦淮风光带": [
-    "assets/fuzimiao-qinhuai-960.webp"
+    "assets/nanjing/fuzimiao-qinhuai-960.webp"
   ],
   "大成殿": [
     "https://bkimg.cdn.bcebos.com/pic/b21c8701a18b87d6c023b6ce010828381e30fdfa"
   ],
   "天下文枢牌坊与照壁": [
-    "assets/fuzimiao-zhaobi-600.webp"
+    "assets/nanjing/fuzimiao-zhaobi-600.webp"
   ],
   "江南贡院明远楼": [
     "https://bkimg.cdn.bcebos.com/pic/cb8065380cd79123d487857cae345982b2b78056"
   ],
   "南京城墙·中华门": [
-    "https://bkimg.cdn.bcebos.com/pic/fcfaaf51f3deb48fafa5f225f91f3a292cf57878",
-    "https://bkimg.cdn.bcebos.com/pic/48540923dd54564e8d58a83db8de9c82d1584ff0"
+    "assets/nanjing/citywall-gate-960.webp",
+    "assets/nanjing/citywall-aerial-960.webp"
   ],
   "中华门瓮城": [
-    "https://bkimg.cdn.bcebos.com/pic/4ec2d5628535e5dd99cd94b670c6a7efcf1b62f1"
-  ],
-  "台城段": [
-    "https://bkimg.cdn.bcebos.com/pic/11385343fbf2b2119313074b5edc72380cd79123203b"
+    "assets/nanjing/citywall-aerial-480.webp"
   ],
   "玄武门": [
-    "https://bkimg.cdn.bcebos.com/pic/7c1ed21b0ef41bd5aaac62805eda81cb38db3dc2"
+    "assets/nanjing/citywall-xuanwumen-480.webp"
   ],
   "明城砖与『物勒工名』": [
-    "https://bkimg.cdn.bcebos.com/pic/0d338744ebf81a4c510f6111ac767759252dd52a08ec"
+    "assets/nanjing/citywall-brick-400.webp"
   ],
   "台城段与后湖城墙": [
-    "https://bkimg.cdn.bcebos.com/pic/11385343fbf2b2119313074b5edc72380cd79123203b"
+    "assets/nanjing/citywall-taicheng-480.webp"
   ],
   "牛首山文化旅游区": [
     "https://bkimg.cdn.bcebos.com/pic/5ab5c9ea15ce36d3d539004cb0aa2d87e950352a1b0f"
@@ -4897,14 +4857,14 @@ window.DESTINATION_DATA.nanjing.spotImages = {
 (function () {
   var data = window.DESTINATION_DATA.nanjing;
   var spot = data.spots.find(function (item) { return item.id === 'fuzimiao'; });
-  if (spot) spot.images = ['assets/fuzimiao-qinhuai-960.webp'];
+  if (spot) spot.images = ['assets/nanjing/fuzimiao-qinhuai-960.webp'];
 
   var child = data.spots.reduce(function (found, item) {
     return found || (item.subspots || []).concat(item.relics || []).find(function (sub) {
       return sub.name === '天下文枢牌坊与照壁';
     });
   }, null);
-  if (child) child.images = ['assets/fuzimiao-zhaobi-600.webp'];
+  if (child) child.images = ['assets/nanjing/fuzimiao-zhaobi-600.webp'];
 })();
 
 /* 南京博物院：使用本地优化图片，避免自动块覆盖 */
@@ -4912,21 +4872,21 @@ window.DESTINATION_DATA.nanjing.spotImages = {
   var data = window.DESTINATION_DATA.nanjing;
   var spot = data.spots.find(function (item) { return item.id === 'njmuseum'; });
   if (spot) {
-    spot.image = 'assets/njmuseum-exterior-960.webp';
+    spot.image = 'assets/nanjing/njmuseum-exterior-960.webp';
     spot.images = [
-      'assets/njmuseum-exterior-960.webp',
-      'assets/njmuseum-history-hall-960.webp',
-      'assets/njmuseum-exhibition-960.webp'
+      'assets/nanjing/njmuseum-exterior-960.webp',
+      'assets/nanjing/njmuseum-history-hall-960.webp',
+      'assets/nanjing/njmuseum-exhibition-960.webp'
     ];
   }
 
   var overrides = {
-    '历史馆': ['assets/njmuseum-history-hall-960.webp'],
-    '民国馆': ['assets/njmuseum-republic-street-960.webp'],
-    '特展馆': ['assets/njmuseum-exhibition-960.webp'],
-    '竹林七贤与荣启期砖画': ['assets/njmuseum-brick-painting-960.webp'],
-    '西汉金兽': ['assets/njmuseum-gold-beast-480.webp'],
-    '明洪武釉里红岁寒三友纹梅瓶': ['assets/njmuseum-plum-vase-480.webp']
+    '历史馆': ['assets/nanjing/njmuseum-history-hall-960.webp'],
+    '民国馆': ['assets/nanjing/njmuseum-republic-street-960.webp'],
+    '特展馆': ['assets/nanjing/njmuseum-exhibition-960.webp'],
+    '竹林七贤与荣启期砖画': ['assets/nanjing/njmuseum-brick-painting-960.webp'],
+    '西汉金兽': ['assets/nanjing/njmuseum-gold-beast-480.webp'],
+    '明洪武釉里红岁寒三友纹梅瓶': ['assets/nanjing/njmuseum-plum-vase-480.webp']
   };
   data.spots.forEach(function (item) {
     (item.subspots || []).concat(item.relics || []).forEach(function (child) {
@@ -4940,19 +4900,44 @@ window.DESTINATION_DATA.nanjing.spotImages = {
   var data = window.DESTINATION_DATA.nanjing;
   var spot = data.spots.find(function (item) { return item.id === 'mingxiaoling'; });
   if (spot) {
-    spot.image = 'assets/mingxiaoling-fangcheng-hero-960.webp';
+    spot.image = 'assets/nanjing/mingxiaoling-fangcheng-hero-960.webp';
     spot.images = [
-      'assets/mingxiaoling-fangcheng-hero-960.webp',
-      'assets/mingxiaoling-gate-960.webp',
-      'assets/mingxiaoling-arches-960.webp'
+      'assets/nanjing/mingxiaoling-fangcheng-hero-960.webp',
+      'assets/nanjing/mingxiaoling-gate-960.webp',
+      'assets/nanjing/mingxiaoling-arches-960.webp'
     ];
   }
 
   var overrides = {
-    '神道石象路': ['assets/mingxiaoling-sacred-way-480.webp'],
-    '梅花山': ['assets/mingxiaoling-plum-hill-480.webp'],
-    '大明孝陵神功圣德碑': ['assets/mingxiaoling-stele-480.webp'],
-    '方城明楼与宝顶': ['assets/mingxiaoling-fangcheng-480.webp']
+    '神道石象路': ['assets/nanjing/mingxiaoling-sacred-way-480.webp'],
+    '梅花山': ['assets/nanjing/mingxiaoling-plum-hill-480.webp'],
+    '大明孝陵神功圣德碑': ['assets/nanjing/mingxiaoling-stele-480.webp'],
+    '方城明楼与宝顶': ['assets/nanjing/mingxiaoling-fangcheng-480.webp']
+  };
+  data.spots.forEach(function (item) {
+    (item.subspots || []).concat(item.relics || []).forEach(function (child) {
+      if (overrides[child.name]) child.images = overrides[child.name];
+    });
+  });
+})();
+
+/* 南京城墙·中华门：使用本地优化图片，避免自动块覆盖 */
+(function () {
+  var data = window.DESTINATION_DATA.nanjing;
+  var spot = data.spots.find(function (item) { return item.id === 'citywall'; });
+  if (spot) {
+    spot.image = 'assets/nanjing/citywall-gate-960.webp';
+    spot.images = [
+      'assets/nanjing/citywall-gate-960.webp',
+      'assets/nanjing/citywall-aerial-960.webp'
+    ];
+  }
+
+  var overrides = {
+    '中华门瓮城': ['assets/nanjing/citywall-aerial-480.webp'],
+    '玄武门': ['assets/nanjing/citywall-xuanwumen-480.webp'],
+    '明城砖与『物勒工名』': ['assets/nanjing/citywall-brick-400.webp'],
+    '台城段与后湖城墙': ['assets/nanjing/citywall-taicheng-480.webp']
   };
   data.spots.forEach(function (item) {
     (item.subspots || []).concat(item.relics || []).forEach(function (child) {

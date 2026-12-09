@@ -827,7 +827,7 @@
 
     const meta = getMeta(data.id);
     const root = document.documentElement;
-    const background = meta && meta.background ? meta.background : 'assets/nanjing-bg.webp';
+    const background = meta && meta.background ? meta.background : 'assets/nanjing/nanjing-bg.webp';
     const mobileBackground = meta && meta.backgroundMobile
       ? meta.backgroundMobile
       : background.replace(/(\.[a-z0-9]+)$/i, '-720$1');
