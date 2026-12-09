@@ -16,9 +16,11 @@ window.DESTINATION_DATA.nanjing = {
           "南京博物院历史馆"
         ],
         "location": "南京市玄武区中山东路",
-        "image": "https://pics1.baidu.com/feed/3b87e950352ac65c26cddde5622db10091138a48.jpeg@f_auto?token=5a75f7d9306aef29dc8bdb64b70eac5c",
+        "image": "assets/njmuseum-exterior-960.webp",
         "images": [
-          "https://pics1.baidu.com/feed/3b87e950352ac65c26cddde5622db10091138a48.jpeg@f_auto?token=5a75f7d9306aef29dc8bdb64b70eac5c"
+          "assets/njmuseum-exterior-960.webp",
+          "assets/njmuseum-history-hall-960.webp",
+          "assets/njmuseum-exhibition-960.webp"
         ],
         "level": "国家一级博物馆 · 中国三大博物馆之一",
         "era": "1933年筹建，1936年开放",
@@ -33,7 +35,7 @@ window.DESTINATION_DATA.nanjing = {
             ],
             "desc": "历史馆以江苏地域文明为主线，从远古人类活动、商周青铜到六朝青瓷与明清器物，系统呈现南京及长江下游的历史脉络。馆内竹林七贤与荣启期砖画等重器按时代序列陈列，是理解六朝风度与江苏文脉的核心展厅。",
             "images": [
-              "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Nanjing_Museum_big.jpg/960px-Nanjing_Museum_big.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              "assets/njmuseum-history-hall-960.webp"
             ],
             "figures": [
               {
@@ -58,7 +60,7 @@ window.DESTINATION_DATA.nanjing = {
             ],
             "desc": "民国馆以复原的民国街巷为展场，电车、邮局、照相馆与老商铺按原比例重建，观众穿行其间即可进入二十世纪南京的市井日常。展厅把文物嵌入生活场景，是南博最具沉浸感的展区。",
             "images": [
-              "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/1947_in_Nanjing%2C01.jpg/960px-1947_in_Nanjing%2C01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              "assets/njmuseum-republic-street-960.webp"
             ],
             "figures": [],
             "stories": [
@@ -77,7 +79,7 @@ window.DESTINATION_DATA.nanjing = {
             ],
             "desc": "特展馆承接国内外专题临展与馆藏精品轮展，主题涵盖考古新发现、书画艺术与宫廷器物。灵活的展陈空间让同一件文物在不同策展语境中呈现新的解读，也使南博保持常看常新的观展体验。",
             "images": [
-              "https://pics2.baidu.com/feed/b3b7d0a20cf431ad9b9b633bd5d4c3a02fdd985c.jpeg@f_auto?token=d5e7869b651267611d3ebcc3b24ba027"
+              "assets/njmuseum-exhibition-960.webp"
             ],
             "figures": [],
             "stories": [
@@ -97,7 +99,7 @@ window.DESTINATION_DATA.nanjing = {
           {
             "name": "竹林七贤与荣启期砖画",
             "images": [
-              "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Seven_Sages_of_the_Bamboo_Grove_1.Nanjing_Museum.jpg/960px-Seven_Sages_of_the_Bamboo_Grove_1.Nanjing_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              "assets/njmuseum-brick-painting-960.webp"
             ],
             "tags": [
               "南朝",
@@ -131,7 +133,7 @@ window.DESTINATION_DATA.nanjing = {
           {
             "name": "西汉金兽",
             "images": [
-              "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Gold_Beast%2C_Nanjing_Museum.jpg/960px-Gold_Beast%2C_Nanjing_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              "assets/njmuseum-gold-beast-480.webp"
             ],
             "tags": [
               "西汉",
@@ -154,7 +156,7 @@ window.DESTINATION_DATA.nanjing = {
           {
             "name": "明洪武釉里红岁寒三友纹梅瓶",
             "images": [
-              "https://pics1.baidu.com/feed/83025aafa40f4bfb530f36d917d1e1e0f536188a.jpeg@f_auto?token=0efd852a76e12142906be7f993f723ba"
+              "assets/njmuseum-plum-vase-480.webp"
             ],
             "tags": [
               "明代",
@@ -186,56 +188,16 @@ window.DESTINATION_DATA.nanjing = {
           "神道石象路"
         ],
         "location": "南京市玄武区钟山南麓",
-        "image": "https://pics5.baidu.com/feed/91ef76c6a7efce1b19977877f0ccd6cfb58f6579.jpeg@f_auto?token=ac35dbae4240eb75f06fe9aa963c2102",
+        "image": "assets/mingxiaoling-fangcheng-hero-960.webp",
         "images": [
-          "https://pics5.baidu.com/feed/91ef76c6a7efce1b19977877f0ccd6cfb58f6579.jpeg@f_auto?token=ac35dbae4240eb75f06fe9aa963c2102"
+          "assets/mingxiaoling-fangcheng-hero-960.webp",
+          "assets/mingxiaoling-gate-960.webp",
+          "assets/mingxiaoling-arches-960.webp"
         ],
         "level": "世界文化遗产 · 全国重点文物保护单位",
         "era": "明洪武十四年（1381）始建",
         "intro": "明孝陵坐落于钟山南麓独龙阜玩珠峰下，是明朝开国皇帝朱元璋与皇后马氏的合葬陵寝。始建于1381年，至1413年『大明孝陵神功圣德碑』建成，前后营建32年。它开创了明清皇家陵寝制度的先河，2003年作为『明清皇家陵寝』扩展项目列入《世界遗产名录》。",
         "subspots": [
-          {
-            "name": "神道石象路",
-            "type": "spot",
-            "tags": [
-              "小景点",
-              "明孝陵"
-            ],
-            "desc": "石象路是明孝陵神道最精华的一段，全长约600米，依次排列狮子、獬豸、骆驼、大象、麒麟、骏马六种石兽共十二对，均以整块巨石雕成。石兽形体巨大而神态温驯，秋日银杏与红枫夹道，被称为『南京最美600米』。",
-            "images": [
-              "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/%E6%98%8E%E5%AD%9D%E9%99%B5%E7%9F%B3%E8%B1%A1%E8%B7%AF%E7%A5%9E%E9%81%93.jpg/960px-%E6%98%8E%E5%AD%9D%E9%99%B5%E7%9F%B3%E8%B1%A1%E8%B7%AF%E7%A5%9E%E9%81%93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-            ],
-            "figures": [],
-            "stories": [
-              {
-                "title": "石兽为何用整石雕成",
-                "detail": "六百多年前没有大型吊装设备，工匠依山就势开采巨石，就地雕琢后再以滚木与土坡慢慢移位。每一对石兽的体量与姿态，都凝结着明初石作工艺的极高水准。"
-              },
-              {
-                "title": "石象路的四季",
-                "detail": "春日新绿衬石兽，夏日浓荫蔽神道，秋日银杏金黄、红枫似火，冬日雪落无声。四季变换让同一条石象路呈现截然不同的气质，也解释了它长盛不衰的摄影人气。"
-              }
-            ]
-          },
-          {
-            "name": "方城明楼",
-            "type": "spot",
-            "tags": [
-              "小景点",
-              "明孝陵"
-            ],
-            "desc": "方城是一座高大的砖石城台，台上重檐歇山顶明楼是明孝陵最具标志性的建筑。登楼北望宝顶山林苍翠，南望神道与石象路隐没林间，明清皇家陵寝『前朝后寝、依山为陵』的格局一目了然。",
-            "images": [
-              "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/%E5%8D%97%E4%BA%AC%E6%98%8E%E5%AD%9D%E9%99%B5%E6%99%AF%E5%8C%BA%E6%96%B9%E5%9F%8E%E6%98%8E%E6%A5%BC_-_panoramio.jpg/960px-%E5%8D%97%E4%BA%AC%E6%98%8E%E5%AD%9D%E9%99%B5%E6%99%AF%E5%8C%BA%E6%96%B9%E5%9F%8E%E6%98%8E%E6%A5%BC_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-            ],
-            "figures": [],
-            "stories": [
-              {
-                "title": "方城下的隧道券",
-                "detail": "方城中部设有南北向的隧道券，砖拱结构高大幽深，可供人穿行。这种将城台与通道结合的做法，既是建筑技术的体现，也为登临者营造出由暗入明、豁然开朗的空间序列。"
-              }
-            ]
-          },
           {
             "name": "梅花山",
             "type": "spot",
@@ -245,7 +207,7 @@ window.DESTINATION_DATA.nanjing = {
             ],
             "desc": "梅花山位于神道东侧，相传为三国吴主孙权墓所在，明孝陵神道特意绕行其侧。山上遍植梅花，早春时节万株竞放，与陵寝红墙相映，是南京最负盛名的赏梅胜地。",
             "images": [
-              "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/%E6%98%8E%E5%AD%9D%E9%99%B5-%E6%A2%85%E8%8A%B1%E5%B1%B1.jpg/960px-%E6%98%8E%E5%AD%9D%E9%99%B5-%E6%A2%85%E8%8A%B1%E5%B1%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              "assets/mingxiaoling-plum-hill-480.webp"
             ],
             "figures": [
               {
@@ -271,7 +233,7 @@ window.DESTINATION_DATA.nanjing = {
           {
             "name": "神道石象路",
             "images": [
-              "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/%E6%98%8E%E5%AD%9D%E9%99%B5%E7%9F%B3%E8%B1%A1%E8%B7%AF%E7%A5%9E%E9%81%93.jpg/960px-%E6%98%8E%E5%AD%9D%E9%99%B5%E7%9F%B3%E8%B1%A1%E8%B7%AF%E7%A5%9E%E9%81%93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+              "assets/mingxiaoling-sacred-way-480.webp"
             ],
             "tags": [
               "明代",
@@ -288,13 +250,17 @@ window.DESTINATION_DATA.nanjing = {
               {
                 "title": "六种石兽的寓意",
                 "detail": "狮子象征威武，獬豸代表公正，骆驼寓意远行，大象象征太平，麒麟为祥瑞，骏马则呼应帝王鞍马巡视，六种瑞兽共同护卫陵寝。"
+              },
+              {
+                "title": "石象路的四季",
+                "detail": "春日新绿衬石兽，夏日浓荫蔽神道，秋日银杏金黄、红枫似火，冬日雪落无声。四季变换让同一条石象路呈现截然不同的气质，也解释了它长盛不衰的摄影人气。"
               }
             ]
           },
           {
             "name": "大明孝陵神功圣德碑",
             "images": [
-              "https://upload.wikimedia.org/wikipedia/commons/0/0c/Stone_Sifangcheng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+              "assets/mingxiaoling-stele-480.webp"
             ],
             "tags": [
               "明代",
@@ -323,7 +289,7 @@ window.DESTINATION_DATA.nanjing = {
           {
             "name": "方城明楼与宝顶",
             "images": [
-              "https://pics6.baidu.com/feed/95eef01f3a292df5d6c523e74c68eb6f35a873a3.jpeg@f_auto?token=b9a39c37bcf6a9ec8a4b379e1302e33c"
+              "assets/mingxiaoling-fangcheng-480.webp"
             ],
             "tags": [
               "明代",
@@ -4359,47 +4325,44 @@ window.DESTINATION_DATA.nanjing.featuredSpots = [
 // 由 destination-spot-list skill 自动生成：网络爬取景点、看点与图片，请勿手工编辑
 window.DESTINATION_DATA.nanjing.spotImages = {
   "南京博物院": [
-    "https://bkimg.cdn.bcebos.com/pic/c2fdfc039245d6889ceb0662a1c27d1ed31b240e",
-    "https://bkimg.cdn.bcebos.com/pic/7a899e510fb30f2428dda210ca95d143ad4b0359",
-    "https://bkimg.cdn.bcebos.com/pic/7e3e6709c93d70cf2b1332eafadcd100bba12b6f"
+    "assets/njmuseum-exterior-960.webp",
+    "assets/njmuseum-history-hall-960.webp",
+    "assets/njmuseum-exhibition-960.webp"
   ],
   "历史馆": [
-    "https://bkimg.cdn.bcebos.com/pic/c2fdfc039245d6889ceb0662a1c27d1ed31b240e"
+    "assets/njmuseum-history-hall-960.webp"
   ],
   "民国馆": [
-    "https://bkimg.cdn.bcebos.com/pic/7a899e510fb30f2428dda210ca95d143ad4b0359"
+    "assets/njmuseum-republic-street-960.webp"
   ],
   "特展馆": [
-    "https://bkimg.cdn.bcebos.com/pic/7e3e6709c93d70cf2b1332eafadcd100bba12b6f"
+    "assets/njmuseum-exhibition-960.webp"
   ],
   "竹林七贤与荣启期砖画": [
-    "https://bkimg.cdn.bcebos.com/pic/7dd98d1001e93901213f5972f9b443e736d12f2e387c"
+    "assets/njmuseum-brick-painting-960.webp"
   ],
   "西汉金兽": [
-    "https://bkimg.cdn.bcebos.com/pic/d058ccbf6c81800a19d82275456f24fa828ba61ee90f"
+    "assets/njmuseum-gold-beast-480.webp"
   ],
   "明洪武釉里红岁寒三友纹梅瓶": [
-    "https://bkimg.cdn.bcebos.com/pic/54fbb2fb43166d224f4a0490bd791ef7905298227426"
+    "assets/njmuseum-plum-vase-480.webp"
   ],
   "明孝陵": [
-    "https://bkimg.cdn.bcebos.com/pic/6f061d950a7b02087bf43554a881e5d3572c11df6277",
-    "https://bkimg.cdn.bcebos.com/pic/08f790529822720e0cf38bbdb1931d46f21fbe097d79",
-    "https://bkimg.cdn.bcebos.com/pic/b58f8c5494eef01f3a299f8c2aa68e25bc315c60d77b"
+    "assets/mingxiaoling-fangcheng-hero-960.webp",
+    "assets/mingxiaoling-gate-960.webp",
+    "assets/mingxiaoling-arches-960.webp"
   ],
   "神道石象路": [
-    "https://bkimg.cdn.bcebos.com/pic/bf096b63f6246b60e0d1d74de7f81a4c510fa228"
-  ],
-  "方城明楼": [
-    "https://bkimg.cdn.bcebos.com/pic/e850352ac65c1038534346a3394c8413b07eca802306"
+    "assets/mingxiaoling-sacred-way-480.webp"
   ],
   "梅花山": [
-    "https://bkimg.cdn.bcebos.com/pic/0df3d7ca7bcb0a464f5dc3c26263f6246a60afca"
+    "assets/mingxiaoling-plum-hill-480.webp"
   ],
   "大明孝陵神功圣德碑": [
-    "https://bkimg.cdn.bcebos.com/pic/d788d43f8794a4c2dd11f74f02f41bd5ad6e39a7"
+    "assets/mingxiaoling-stele-480.webp"
   ],
   "方城明楼与宝顶": [
-    "https://bkimg.cdn.bcebos.com/pic/e850352ac65c1038534346a3394c8413b07eca802306"
+    "assets/mingxiaoling-fangcheng-480.webp"
   ],
   "夫子庙秦淮风光带": [
     "assets/fuzimiao-qinhuai-960.webp"
@@ -4942,4 +4905,58 @@ window.DESTINATION_DATA.nanjing.spotImages = {
     });
   }, null);
   if (child) child.images = ['assets/fuzimiao-zhaobi-600.webp'];
+})();
+
+/* 南京博物院：使用本地优化图片，避免自动块覆盖 */
+(function () {
+  var data = window.DESTINATION_DATA.nanjing;
+  var spot = data.spots.find(function (item) { return item.id === 'njmuseum'; });
+  if (spot) {
+    spot.image = 'assets/njmuseum-exterior-960.webp';
+    spot.images = [
+      'assets/njmuseum-exterior-960.webp',
+      'assets/njmuseum-history-hall-960.webp',
+      'assets/njmuseum-exhibition-960.webp'
+    ];
+  }
+
+  var overrides = {
+    '历史馆': ['assets/njmuseum-history-hall-960.webp'],
+    '民国馆': ['assets/njmuseum-republic-street-960.webp'],
+    '特展馆': ['assets/njmuseum-exhibition-960.webp'],
+    '竹林七贤与荣启期砖画': ['assets/njmuseum-brick-painting-960.webp'],
+    '西汉金兽': ['assets/njmuseum-gold-beast-480.webp'],
+    '明洪武釉里红岁寒三友纹梅瓶': ['assets/njmuseum-plum-vase-480.webp']
+  };
+  data.spots.forEach(function (item) {
+    (item.subspots || []).concat(item.relics || []).forEach(function (child) {
+      if (overrides[child.name]) child.images = overrides[child.name];
+    });
+  });
+})();
+
+/* 明孝陵：使用本地优化图片，避免自动块覆盖 */
+(function () {
+  var data = window.DESTINATION_DATA.nanjing;
+  var spot = data.spots.find(function (item) { return item.id === 'mingxiaoling'; });
+  if (spot) {
+    spot.image = 'assets/mingxiaoling-fangcheng-hero-960.webp';
+    spot.images = [
+      'assets/mingxiaoling-fangcheng-hero-960.webp',
+      'assets/mingxiaoling-gate-960.webp',
+      'assets/mingxiaoling-arches-960.webp'
+    ];
+  }
+
+  var overrides = {
+    '神道石象路': ['assets/mingxiaoling-sacred-way-480.webp'],
+    '梅花山': ['assets/mingxiaoling-plum-hill-480.webp'],
+    '大明孝陵神功圣德碑': ['assets/mingxiaoling-stele-480.webp'],
+    '方城明楼与宝顶': ['assets/mingxiaoling-fangcheng-480.webp']
+  };
+  data.spots.forEach(function (item) {
+    (item.subspots || []).concat(item.relics || []).forEach(function (child) {
+      if (overrides[child.name]) child.images = overrides[child.name];
+    });
+  });
 })();
