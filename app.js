@@ -26,6 +26,118 @@
   let carouselTimers = [];
   let lastHash = window.location.hash;
   const loadingDestinations = new Set();
+  const RESPONSIVE_WIDTHS = [480, 960, 1440];
+
+  function buildResponsiveSource(src, widths) {
+    if (!src) return { src: '', srcset: '' };
+
+    let url;
+    try { url = new URL(src, window.location.href); } catch (error) { return { src: src, srcset: '' }; }
+
+    const candidates = [];
+    const addCandidate = function (width, candidate) { candidates.push(candidate + ' ' + width + 'w'); };
+    const host = url.hostname;
+
+    if (/^ts\d+\.mm\.bing\.net$/.test(host) && url.searchParams.has('w')) {
+      const baseWidth = Number(url.searchParams.get('w')) || 1024;
+      const baseHeight = Number(url.searchParams.get('h')) || 0;
+      const ratio = baseHeight && baseWidth ? baseHeight / baseWidth : 0;
+      widths.forEach(function (width) {
+        if (width > baseWidth) return;
+        const next = new URL(url.href);
+        next.searchParams.set('w', String(width));
+        if (ratio) next.searchParams.set('h', String(Math.round(width * ratio)));
+        addCandidate(width, next.href);
+      });
+    } else if (host === 'bkimg.cdn.bcebos.com') {
+      const process = url.searchParams.get('x-bce-process') || '';
+      widths.forEach(function (width) {
+        let nextProcess;
+        if (/resize/.test(process)) {
+          const sizeMatch = process.match(/[wh]_(\d+)/);
+          const baseWidth = sizeMatch ? Number(sizeMatch[1]) : 1440;
+          if (width > baseWidth) return;
+          nextProcess = process.replace(/h_\d+/g, 'w_' + width);
+          nextProcess = nextProcess.replace(/w_(\d+),w_\d+/g, 'w_$1');
+          if (!/w_\d+/.test(nextProcess)) return;
+        } else {
+          nextProcess = 'image/resize,m_lfit,w_' + width + '/format,f_auto';
+        }
+        const next = new URL(url.href);
+        next.searchParams.set('x-bce-process', nextProcess);
+        addCandidate(width, next.href);
+      });
+    } else if (/^(thumb|upload)\.wikimedia\.org$/.test(host) && /\/thumb\//.test(url.pathname)) {
+      const thumbMatch = url.pathname.match(/\/(\d+)px-([^/]+)$/);
+      if (thumbMatch) {
+        const baseWidth = Number(thumbMatch[1]);
+        widths.forEach(function (width) {
+          if (width > baseWidth) return;
+          const next = new URL(url.href);
+          next.pathname = next.pathname.replace(/\/(\d+)px-([^/]+)$/, '/' + width + 'px-$2');
+          addCandidate(width, next.href);
+        });
+      }
+    }
+
+    return { src: src, srcset: candidates.join(', ') };
+  }
+
+  function loadImage(img) {
+    if (!img || img.dataset.loaded === '1' || !img.dataset.src) return;
+    img.dataset.loaded = '1';
+    if (img.dataset.srcset) img.srcset = img.dataset.srcset;
+    img.src = img.dataset.src;
+  }
+
+  const lazyImageObserver = 'IntersectionObserver' in window
+    ? new IntersectionObserver(function (entries, observer) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          observer.unobserve(entry.target);
+          loadImage(entry.target);
+        });
+      }, { rootMargin: '240px 0px' })
+    : null;
+
+  function observeImage(img) {
+    if (!img) return;
+    if (lazyImageObserver) lazyImageObserver.observe(img);
+    else loadImage(img);
+  }
+
+  function schedulePrefetch(callback) {
+    if (window.requestIdleCallback) window.requestIdleCallback(callback, { timeout: 1500 });
+    else window.setTimeout(callback, 300);
+  }
+
+  function configureImage(img, src, alt, options) {
+    const opts = options || {};
+    const responsive = buildResponsiveSource(src, opts.widths || RESPONSIVE_WIDTHS);
+
+    img.referrerPolicy = 'no-referrer';
+    img.alt = alt || '';
+    img.loading = opts.eager ? 'eager' : 'lazy';
+    img.decoding = 'async';
+    img.width = opts.width || 960;
+    img.height = opts.height || 720;
+    img.sizes = opts.sizes || '(max-width: 640px) 92vw, 640px';
+    img.classList.add('deferred-image');
+    if (!opts.eager) img.classList.add('is-loading');
+
+    img.addEventListener('load', function () { img.classList.remove('is-loading'); }, { once: true });
+    img.addEventListener('error', function () { img.classList.remove('is-loading'); }, { once: true });
+
+    if (opts.eager) {
+      if (responsive.srcset) img.srcset = responsive.srcset;
+      img.src = responsive.src;
+      img.dataset.loaded = '1';
+    } else {
+      if (responsive.srcset) img.dataset.srcset = responsive.srcset;
+      img.dataset.src = responsive.src;
+    }
+    return img;
+  }
 
   function el(tag, className, text) {
     const node = document.createElement(tag);
@@ -78,6 +190,7 @@
     resetSpeech();
     stopCarousel();
     hideDestinationMenu();
+    if (lazyImageObserver) lazyImageObserver.disconnect();
     detail.classList.add('is-hidden');
     detail.innerHTML = '';
     navDetail.hidden = true;
@@ -376,7 +489,13 @@
     let index = 0;
     let timer = null;
     const dotItems = Array.prototype.slice.call(dots.querySelectorAll('.carousel-dot'));
+    const activateImage = function (targetIndex) {
+      const slide = track.children[targetIndex];
+      loadImage(slide && slide.querySelector('img'));
+    };
     const render = function () {
+      activateImage(index);
+      schedulePrefetch(function () { activateImage((index + 1) % count); });
       track.style.transform = 'translateX(' + (-index * 100) + '%)';
       dotItems.forEach(function (dot, i) { dot.classList.toggle('is-active', i === index); });
     };
@@ -413,9 +532,9 @@
   function createSpotHero(spot, relicCount) {
     const hero = el('section', 'spot-hero');
 
-    const images = Array.isArray(spot.images) && spot.images.length
+    const images = (Array.isArray(spot.images) && spot.images.length
       ? spot.images
-      : (spot.image ? [spot.image] : []);
+      : (spot.image ? [spot.image] : [])).filter(function (src) { return !!src; });
 
     if (images.length) {
       const figure = el('figure', 'spot-figure');
@@ -423,11 +542,13 @@
 
       images.forEach(function (src, index) {
         const slide = el('div', 'spot-slide');
-        const image = document.createElement('img');
-        image.referrerPolicy = 'no-referrer';
-        image.loading = index === 0 ? 'eager' : 'lazy';
-        image.src = src;
-        image.alt = spot.name + ' 图片 ' + (index + 1);
+        const image = configureImage(document.createElement('img'), src, spot.name + ' 图片 ' + (index + 1), {
+          eager: index === 0,
+          width: 960,
+          height: 720,
+          sizes: '(max-width: 640px) 92vw, 640px'
+        });
+        if (index === 0) image.setAttribute('fetchpriority', 'high');
         slide.appendChild(image);
         track.appendChild(slide);
       });
@@ -519,15 +640,15 @@
     const src = Array.isArray(item.images) ? item.images[0] : '';
     if (src) {
       const slide = el('div', 'child-slide');
-        const image = document.createElement('img');
-        image.referrerPolicy = 'no-referrer';
-        image.loading = 'lazy';
-        image.src = src;
-        image.alt = item.name + ' 介绍图';
-        slide.appendChild(image);
-        figure.appendChild(slide);
-
-
+      const image = configureImage(document.createElement('img'), src, item.name + ' 介绍图', {
+        eager: false,
+        width: 480,
+        height: 360,
+        sizes: '(max-width: 600px) 45vw, 180px'
+      });
+      slide.appendChild(image);
+      figure.appendChild(slide);
+      observeImage(image);
     }
     return figure;
   }
@@ -694,7 +815,12 @@
 
     const meta = getMeta(data.id);
     const root = document.documentElement;
-    root.style.setProperty('--hero-image', 'url("' + (meta && meta.background ? meta.background : 'assets/nanjing-bg.webp') + '")');
+    const background = meta && meta.background ? meta.background : 'assets/nanjing-bg.webp';
+    const mobileBackground = meta && meta.backgroundMobile
+      ? meta.backgroundMobile
+      : background.replace(/(\.[a-z0-9]+)$/i, '-720$1');
+    root.style.setProperty('--hero-image', 'url("' + background + '")');
+    root.style.setProperty('--hero-image-mobile', 'url("' + mobileBackground + '")');
     root.style.setProperty('--accent', meta && meta.accent ? meta.accent : '#ff7a9c');
     root.style.setProperty('--accent-deep', meta && meta.accentDeep ? meta.accentDeep : '#e3577d');
     root.style.setProperty('--accent-soft', meta && meta.accentSoft ? meta.accentSoft : '#ffe6ee');
